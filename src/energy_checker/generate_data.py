@@ -37,14 +37,18 @@ PEOPLE = {
     "round-2": ["Rowena Castellano", "Tunde Bakare", "Mark Field", "Saoirse Ni Bhriain", "Anil Deshmukh", "Grace Summers", "Pawel Zielinski",
                "Yusuf Karim", "Eleanor Marsh", "Xin Yi Lau", "Dafydd Pugh", "Joy Price"],
     "round-3": ["Aoife O'Shea", "Marcus van der Berg", "Lucia de Souza", "Bill Sharpe", "Nkechi Obi", "April Winters", "Kwame Boateng",
-                "Ingrid Solheim", "Rhys ap Gwilym", "Min-jun Seo", "Charlotte Penny", "Teodor Balan"]}
+                "Ingrid Solheim", "Rhys ap Gwilym", "Min-jun Seo", "Charlotte Penny", "Teodor Balan"],
+    "round-4": ["Sipho Dlamini", "Caitlin Rowe", "Hugh Fairweather", "Amira Benali", "Dorothy Lamb", "Piotr Zawadzki", "Tamsin Hale",
+                "Lwazi Khumalo", "Frances Oakes", "Jin Park", "Una McAllister", "Leo Bright"]}
 STREETS = {"samples": ["14 Orchard Lane", "Unit 3, Wharf Road", "221 Station Road", "7 Mill Street", "Flat 2, 58 Albert Terrace", "9 Priory Close"],
            "round-1": ["36 Beacon Hill", "Unit 11, Foundry Way", "5a Church Walk", "102 Kingsway", "The Old Bakery, 3 Market Place", "88 Larch Avenue"],
            "round-2": ["The Granary, Nether Lees", "19 Saltmarsh", "Unit 7B, Tannery Business Park", "240 London Rd", "3 St Oswin's Quay", "63 Cedar Mount"],
-           "round-3": ["Lower Farm", "8-10 The Shambles", "Suite 4, Halyard House", "57 Curlew Mead", "2 Chandlers Row", "The Old Forge, Pound Lane"]}
+           "round-3": ["Lower Farm", "8-10 The Shambles", "Suite 4, Halyard House", "57 Curlew Mead", "2 Chandlers Row", "The Old Forge, Pound Lane"],
+           "round-4": ["31 Tinker's Croft", "Kiln Cottage", "Unit 9, Riverside Trading Estate", "118b Victoria Parade", "6 Dovecote", "77 Northgate"]}
 TOWNS = {"samples": ["Selwick", "Harrowmere", "Denby Vale", "Port Aldwyn"], "round-1": ["Kestrel Bay", "Upper Thornley", "Marlowe Green", "Ashcombe"],
          "round-2": ["Wexbourne", "Long Hallam", "Tarrant Regis", "Inverbrae"],
-         "round-3": ["Castlemere", "St Brannock", "Ferrybridge End", "Mossgate"]}
+         "round-3": ["Castlemere", "St Brannock", "Ferrybridge End", "Mossgate"],
+         "round-4": ["Aldermoor", "West Tolland", "Hexley", "Porthcarrow"]}
 
 
 @dataclass
@@ -87,8 +91,8 @@ def mpan(rng: random.Random) -> str:
 
 def contracts(kind: str) -> list[Contract]:
     rng = random.Random(f"contracts {kind}")
-    layouts = {"samples": "ABCABCABCABC", "round-1": "DDDDDDABCDDD", "round-2": "EFEFEFEFEFEF", "round-3": "GHGHGHGHGHGH"}[kind]
-    letter = {"samples": "C", "round-1": "S", "round-2": "U", "round-3": "V"}[kind]
+    layouts = {"samples": "ABCABCABCABC", "round-1": "DDDDDDABCDDD", "round-2": "EFEFEFEFEFEF", "round-3": "GHGHGHGHGHGH", "round-4": "IJIJIJIJIJIJ"}[kind]
+    letter = {"samples": "C", "round-1": "S", "round-2": "U", "round-3": "V", "round-4": "W"}[kind]
     made = []
     for n in range(1, 13):
         fuel = "gas" if n % 4 == 3 else "electricity"
@@ -141,9 +145,11 @@ def write_contract(c: Contract, kind: str, folder: Path) -> None:
         p |= {"signer": p["signer"].upper(), "site_contact": p["site_contact"].upper(), "home": p["home"].upper(), "mobile": p["mobile"].replace(" ", "-")}
     if c.layout == "G":         # An address block, and a phone number with dots
         p |= {"home": p["home"].replace(", ", "\n"), "mobile": p["mobile"].replace(" ", ".")}
+    if c.layout == "J":         # A web form that somebody has filled in with small letters
+        p |= {k: p[k].lower() for k in ("signer", "site_contact", "home")}
     types = {"signer": "PERSON", "manager": "PERSON", "site_contact": "PERSON", "signer_email": "EMAIL", "manager_email": "EMAIL", "mobile": "PHONE",
              "landline": "PHONE", "home": "ADDRESS", "site": "ADDRESS", "sort_code": "BANK", "account": "BANK", "born": "BIRTH_DATE"}
-    pages = {"A": layout_a, "B": layout_b, "C": layout_c, "D": layout_d, "E": layout_e, "F": layout_f, "G": layout_g, "H": layout_h}[c.layout](c, p)
+    pages = {"A": layout_a, "B": layout_b, "C": layout_c, "D": layout_d, "E": layout_e, "F": layout_f, "G": layout_g, "H": layout_h, "I": layout_i, "J": layout_j}[c.layout](c, p)
     text = "\n".join(cell for page in pages for line in page for cell in (line if isinstance(line, tuple) else (line,)))
     c.personal = [{"type": types[k], "text": v} for k, v in p.items() if v in text and (k != "born" or c.micro)]
     pdf = draw(pages)
@@ -291,6 +297,36 @@ def layout_h(c: Contract, p: dict) -> list[list]:
            (p["site_contact"], "Caretaker", p["mobile"]), "", f"Deliver paper to: {p['home']}", f"Premises: {p['site']}",
            f"Collection: s/c {p['sort_code']} acc {p['account']}", *([f"Guarantor's d.o.b. {p['born']}"] if c.micro else []), "",
            f"{p['manager_email']} answers questions about this order."]
+    return [one, two]
+
+
+def layout_i(c: Contract, p: dict) -> list[list]:
+    """Only in round 4: a heads of terms document in running text."""
+    one = [f"# Heads of terms, {c.number}", "", f"{c.supplier} and {c.customer} have settled the following.", "",
+           f"Term. {long_date(c.start)} through {long_date(c.end)}, {c.fuel} only.", ""]
+    for m in c.meters:
+        one += [f"Rate for {m.number}. Energy at {m.rate}p for a kilowatt hour; standing at {m.standing}p for a day.", ""]
+    one += [c.trick or "", f"Status. The customer {'qualifies' if c.micro else 'does not qualify'} as a micro business.",
+            f"Leaving. {c.notice} days' notice, in writing, to end on the last day of the term.", "",
+            f"People. {p['signer']} speaks for the customer and {p['manager']} for the supplier. Technicians ask {p['site_contact']}",
+            f"for the keys. {p['signer'].split()[0]} can be reached on {p['mobile']} or {p['signer_email']}, {p['manager'].split()[0]} on {p['landline']}."]
+    two = [f"Places. The meters are at {p['site']}. Letters go to", f"{p['home']}.", "",
+           f"Money. Collected on the 14th from sort code {p['sort_code']}, account {p['account']}.",
+           *([f"Identity. {p['signer']} showed a passport; born {p['born']}."] if c.micro else []), "", "Agreed by email:", p["signer_email"], p["manager_email"]]
+    return [one, two]
+
+
+def layout_j(c: Contract, p: dict) -> list[list]:
+    """Only in round 4: the printout of a web form."""
+    one = [f"# {c.supplier} online sign-up", "", ("quote_id", c.number), ("company", c.customer), ("your_name", p["signer"]), ("your_address", p["home"]),
+           ("your_phone", p["mobile"]), ("your_email", p["signer_email"]), ("product", f"{c.fuel}_fixed"), ("from", c.start.strftime("%d/%m/%Y")),
+           ("to", c.end.strftime("%d/%m/%Y")), ("is_micro_business", "true" if c.micro else "false"), ("notice_period_days", str(c.notice)), "",
+           ("meter", "p_per_kwh", "p_per_day")]
+    one += [(m.number, m.rate, m.standing) for m in c.meters]
+    one += ["", c.trick or ""]
+    two = ["## Page 2 of 2", "", ("bank_sort_code", p["sort_code"]), ("bank_account", p["account"]), ("site_address", p["site"]),
+           ("person_at_site", p["site_contact"]), *([("date_of_birth", p["born"])] if c.micro else []), "",
+           f"Your agent was {p['manager']} ({p['manager_email']}, {p['landline']})."]
     return [one, two]
 
 
@@ -478,7 +514,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 def main() -> None:
     truth: dict = {}
     for kind, folder in (("samples", ROOT / "data" / "contracts"), ("round-1", ROOT / "evals" / "round-1"), ("round-2", ROOT / "evals" / "round-2"),
-                         ("round-3", ROOT / "evals" / "round-3")):
+                         ("round-3", ROOT / "evals" / "round-3"), ("round-4", ROOT / "evals" / "round-4")):
         made = contracts(kind)
         for c in made:
             write_contract(c, kind, folder)

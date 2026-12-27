@@ -3568,5 +3568,869 @@
     ]
    }
   }
+ ],
+ "round-4": [
+  {
+   "id": "W01",
+   "file": "evals/round-4/W01.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Una McAllister"
+    },
+    {
+     "type": "PERSON",
+     "text": "Amira Benali"
+    },
+    {
+     "type": "PERSON",
+     "text": "Sipho Dlamini"
+    },
+    {
+     "type": "EMAIL",
+     "text": "una.mcallister@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "amira.benali@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900394"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0959"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "6 Dovecote, West Tolland, XQ13 7LY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "6 Dovecote, Porthcarrow, XQ6 7NT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-53"
+    },
+    {
+     "type": "BANK",
+     "text": "00005135"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4137",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9997549878940",
+      "unit_rate": "28.25",
+      "standing_charge": "111.89"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W02",
+   "file": "evals/round-4/W02.pdf",
+   "scan": false,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "tamsin hale"
+    },
+    {
+     "type": "PERSON",
+     "text": "Sipho Dlamini"
+    },
+    {
+     "type": "PERSON",
+     "text": "jin park"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tamsin.hale@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "sipho.dlamini@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900430"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0842"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 northgate, aldermoor, xq13 2bq"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Kiln Cottage, West Tolland, XQ16 5JP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-43"
+    },
+    {
+     "type": "BANK",
+     "text": "00005722"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "11 November 1980"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4174",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9905148239406",
+      "unit_rate": "27.88",
+      "standing_charge": "41.69"
+     },
+     {
+      "meter_number": "9944371627850",
+      "unit_rate": "22.77",
+      "standing_charge": "92.91"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W03",
+   "file": "evals/round-4/W03.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Leo Bright"
+    },
+    {
+     "type": "PERSON",
+     "text": "Amira Benali"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dorothy Lamb"
+    },
+    {
+     "type": "EMAIL",
+     "text": "leo.bright@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "amira.benali@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900638"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0272"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 Northgate, Porthcarrow, XQ26 8EX"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Kiln Cottage, West Tolland, XQ18 6EU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-16"
+    },
+    {
+     "type": "BANK",
+     "text": "00009041"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4211",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9945536057",
+      "unit_rate": "7.65",
+      "standing_charge": "133.88"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W04",
+   "file": "evals/round-4/W04.pdf",
+   "scan": true,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "leo bright"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dorothy Lamb"
+    },
+    {
+     "type": "PERSON",
+     "text": "amira benali"
+    },
+    {
+     "type": "EMAIL",
+     "text": "leo.bright@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "dorothy.lamb@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900766"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0454"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "6 dovecote, west tolland, xq13 4dw"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 9, Riverside Trading Estate, West Tolland, XQ8 9GU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-45"
+    },
+    {
+     "type": "BANK",
+     "text": "00007486"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4248",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9968618178514",
+      "unit_rate": "28.94",
+      "standing_charge": "84.13"
+     },
+     {
+      "meter_number": "9993197703907",
+      "unit_rate": "28.10",
+      "standing_charge": "67.89"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W05",
+   "file": "evals/round-4/W05.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Amira Benali"
+    },
+    {
+     "type": "PERSON",
+     "text": "Jin Park"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dorothy Lamb"
+    },
+    {
+     "type": "EMAIL",
+     "text": "amira.benali@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "jin.park@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900579"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960588"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "118b Victoria Parade, West Tolland, XQ24 7NT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "6 Dovecote, Aldermoor, XQ23 8GT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-34"
+    },
+    {
+     "type": "BANK",
+     "text": "00007914"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "7 January 1986"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4285",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9914525745882",
+      "unit_rate": "28.07",
+      "standing_charge": "96.71"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W06",
+   "file": "evals/round-4/W06.pdf",
+   "scan": true,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "piotr zawadzki"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tamsin Hale"
+    },
+    {
+     "type": "PERSON",
+     "text": "sipho dlamini"
+    },
+    {
+     "type": "EMAIL",
+     "text": "piotr.zawadzki@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tamsin.hale@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900924"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960273"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "unit 9, riverside trading estate, porthcarrow, xq26 5fx"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 9, Riverside Trading Estate, Hexley, XQ5 2DT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-15"
+    },
+    {
+     "type": "BANK",
+     "text": "00007999"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4322",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9976996069528",
+      "unit_rate": "24.77",
+      "standing_charge": "134.76"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W07",
+   "file": "evals/round-4/W07.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Leo Bright"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tamsin Hale"
+    },
+    {
+     "type": "PERSON",
+     "text": "Hugh Fairweather"
+    },
+    {
+     "type": "EMAIL",
+     "text": "leo.bright@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tamsin.hale@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900169"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960393"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Kiln Cottage, West Tolland, XQ21 6HT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 Northgate, Aldermoor, XQ13 8BZ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-72"
+    },
+    {
+     "type": "BANK",
+     "text": "00003484"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4359",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9993627669",
+      "unit_rate": "6.48",
+      "standing_charge": "64.29"
+     },
+     {
+      "meter_number": "9994145401",
+      "unit_rate": "6.60",
+      "standing_charge": "59.74"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W08",
+   "file": "evals/round-4/W08.pdf",
+   "scan": false,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "amira benali"
+    },
+    {
+     "type": "PERSON",
+     "text": "Lwazi Khumalo"
+    },
+    {
+     "type": "PERSON",
+     "text": "tamsin hale"
+    },
+    {
+     "type": "EMAIL",
+     "text": "amira.benali@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "lwazi.khumalo@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900536"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960545"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "kiln cottage, hexley, xq9 3dq"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Kiln Cottage, Aldermoor, XQ19 1EU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-45"
+    },
+    {
+     "type": "BANK",
+     "text": "00006398"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4396",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9958847130962",
+      "unit_rate": "30.13",
+      "standing_charge": "64.55"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W09",
+   "file": "evals/round-4/W09.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Piotr Zawadzki"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tamsin Hale"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dorothy Lamb"
+    },
+    {
+     "type": "EMAIL",
+     "text": "piotr.zawadzki@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tamsin.hale@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900802"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960285"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Kiln Cottage, Porthcarrow, XQ26 5BZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 9, Riverside Trading Estate, Aldermoor, XQ28 3FW"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-49"
+    },
+    {
+     "type": "BANK",
+     "text": "00003303"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "9 November 1989"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4433",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9906415740355",
+      "unit_rate": "23.29",
+      "standing_charge": "139.36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W10",
+   "file": "evals/round-4/W10.pdf",
+   "scan": true,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "frances oakes"
+    },
+    {
+     "type": "PERSON",
+     "text": "Amira Benali"
+    },
+    {
+     "type": "PERSON",
+     "text": "piotr zawadzki"
+    },
+    {
+     "type": "EMAIL",
+     "text": "frances.oakes@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "amira.benali@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900864"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960321"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "31 tinker's croft, west tolland, xq4 3lz"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 Northgate, West Tolland, XQ4 9GP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-55"
+    },
+    {
+     "type": "BANK",
+     "text": "00009600"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4470",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9992882840811",
+      "unit_rate": "26.50",
+      "standing_charge": "63.53"
+     },
+     {
+      "meter_number": "9994090803860",
+      "unit_rate": "27.48",
+      "standing_charge": "47.97"
+     },
+     {
+      "meter_number": "9937723363331",
+      "unit_rate": "27.72",
+      "standing_charge": "108.73"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W11",
+   "file": "evals/round-4/W11.pdf",
+   "scan": false,
+   "layout": "I",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Una McAllister"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tamsin Hale"
+    },
+    {
+     "type": "PERSON",
+     "text": "Frances Oakes"
+    },
+    {
+     "type": "EMAIL",
+     "text": "una.mcallister@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tamsin.hale@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900685"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960107"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 Northgate, Aldermoor, XQ6 9EZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "77 Northgate, Hexley, XQ16 1EU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-96"
+    },
+    {
+     "type": "BANK",
+     "text": "00002695"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "23 May 1963"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4507",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9917533285",
+      "unit_rate": "6.94",
+      "standing_charge": "126.54"
+     }
+    ]
+   }
+  },
+  {
+   "id": "W12",
+   "file": "evals/round-4/W12.pdf",
+   "scan": false,
+   "layout": "J",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "piotr zawadzki"
+    },
+    {
+     "type": "PERSON",
+     "text": "Frances Oakes"
+    },
+    {
+     "type": "PERSON",
+     "text": "sipho dlamini"
+    },
+    {
+     "type": "EMAIL",
+     "text": "piotr.zawadzki@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "frances.oakes@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900406"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960671"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "kiln cottage, hexley, xq29 8gt"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "6 Dovecote, Hexley, XQ2 3EZ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-73"
+    },
+    {
+     "type": "BANK",
+     "text": "00004579"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4544",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9965873807860",
+      "unit_rate": "23.64",
+      "standing_charge": "138.16"
+     },
+     {
+      "meter_number": "9968219265167",
+      "unit_rate": "24.56",
+      "standing_charge": "136.18"
+     }
+    ]
+   }
+  }
  ]
 }
