@@ -210,7 +210,7 @@ src/energy_checker/
 web/src/             React and TypeScript interface
 evals/               evaluation, rounds of new contracts and recorded results
 docs/                discovery brief, handover guide
-tests/               110 Python tests, no account needed
+tests/               111 Python tests, no account needed
 data/                simulated contracts, bills and meters
 ```
 

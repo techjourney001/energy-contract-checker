@@ -1,4 +1,7 @@
 """Uses the real name finder, so the first test takes some seconds."""
+import time
+from concurrent.futures import ThreadPoolExecutor
+
 import pytest
 from conftest import case, pdf
 
@@ -59,6 +62,14 @@ def test_a_scanned_contract_is_read_and_hidden():
     text = "\n".join(redact([p.text for p in pages])[0])
     assert all(m["meter_number"] in text and m["unit_rate"] in text for m in case("C04")["terms"]["meters"])
     assert not [i for i in case("C04")["personal"] if i["text"] in text]
+
+
+def test_several_scans_at_the_same_time():
+    """Without a limit on its threads, Tesseract needed more than a minute for this."""
+    start = time.perf_counter()
+    with ThreadPoolExecutor(3) as pool:
+        assert all(p.scanned and p.text for pages in pool.map(read_pdf, map(pdf, ("C04", "C06", "C10"))) for p in pages)
+    assert time.perf_counter() - start < 45
 
 
 def test_other_files_are_refused(monkeypatch):

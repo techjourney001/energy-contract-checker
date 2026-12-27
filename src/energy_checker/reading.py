@@ -1,6 +1,7 @@
 """Text from a PDF file. A page without text is a scan, and is read on this computer with Tesseract."""
 from __future__ import annotations
 
+import os
 import re
 from dataclasses import dataclass
 from threading import Lock
@@ -9,6 +10,8 @@ import pypdfium2 as pdfium
 
 from energy_checker import config
 
+# Tesseract starts several threads for each page. With several uploads at once they block each other, and pages take minutes
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")
 _lock = Lock()          # PDFium is not safe for several threads
 OCR_DPI = 200
 FEWEST_CHARACTERS = 20  # a scan can still have a stamp or a page number as text
