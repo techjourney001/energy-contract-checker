@@ -1,7 +1,11 @@
 """Hides personal data before a language model sees a contract.
 
-Presidio finds names, email addresses and phone numbers. The patterns below add what a British business contract needs:
-addresses, bank details and dates of birth. Each value becomes a code such as [PERSON_1]; the value itself is not kept.
+1. Presidio finds names, email addresses and phone numbers. The patterns below add what a British business contract needs:
+   addresses, bank details and dates of birth.
+2. Everything else that the words of a contract do not explain is hidden too. A list of things to hide is never complete, and
+   prices, dates and meter numbers do not need the rest.
+
+Each value becomes a code such as [PERSON_1]; the value itself is not kept.
 """
 from __future__ import annotations
 
@@ -29,8 +33,8 @@ PATTERNS = [
     ("BANK", re.compile(r"(?<![\d-])\d{2}[- ]\d{2}[- ]\d{2}(?![\d-])")),
     ("BANK", re.compile(r"\b[A-Z]{2}\d{2}(?: ?[A-Z0-9]{4}){3,7}(?: ?[A-Z0-9]{1,3})?\b")),
     ("BANK", re.compile(r"(?<![\w.£/-])\d{8}(?![\w/-]|\.\d)")),        # every British account number has 8 digits
-    ("BIRTH_DATE", re.compile(r"(?i:birth|born|DOB)[^\d\n]{0,30}(\d{1,2}[ /.-](?:\d{1,2}|[A-Z][a-z]+)[ /.-]\d{2,4})")),
-    ("PHONE", re.compile(r"(?<![\d.])(?:(?:\+|00) ?44[ -]?(?:\(0\) ?)?|\(?0)\d(?:[ )-]*\d){8,9}(?!\d)")),
+    ("BIRTH_DATE", re.compile(r"(?i:birth|born|d\.?o\.?b\.?)[^\d\n]{0,30}(\d{1,2}[ /.-](?:\d{1,2}|[A-Z][a-z]+)[ /.-]\d{2,4})")),
+    ("PHONE", re.compile(r"(?<![\d.])(?:(?:\+|00) ?44[ .-]?(?:\(0\) ?)?|\(?0)\d(?:[ ).-]*\d){8,9}(?!\d)")),
     ("PERSON", re.compile(rf"(?i:{LABELS})[ :]*\n?({NAME})")),
     ("PERSON", re.compile(r"(?m)^(?:Hi|Hello|Dear|Thanks|Regards|Best|Kind regards|Best wishes|Many thanks),?\s([A-Z][\w'’-]+)(?=,|$)")),
     ("PERSON", re.compile(rf"\b(?:Mr|Mrs|Ms|Miss|Dr)\.? (?!or\b)({NAME}|[A-Z][\w'’-]+)")),
@@ -39,11 +43,22 @@ PATTERNS = [
 NEVER = re.compile(r"\d|\b(?:ltd|limited|plc|energy|power|gas|electricity|supplier|customer|contract|agreement|meter|direct debit|climate|levy|vat|"
                    r"email|mobile|telephone|sort code|kwh|mpan|mprn|retail|shop)\b", re.I)
 CONTRACT_WORDS = set("""
-    account accepted address agreed all annual april august bill billing bills business change charge class clause commodity consumer
-    contact contacts correspondence daily date day days december details each end ending expiry february fee fixed for from fuel hello
-    january july june key large march may micro name no notice notices number october offer november our payment period please price
-    prices rate reference registered schedule september signature signed site standing start subject supply term terms thank thanks the
-    this to total unit units us we yes you your""".split())
+    accepted account act address after agreed all amount amounts annual annually any apr april are as at aug august authority because
+    before bill billing bills both british business buyer by cancellation ccl change charge class clause commencement commodity
+    conditions confirmation consumer contact contacts correspondence credit currency daily data date day days dear debit dec december
+    delivery details direct document documents duration during each either end ending england evening expiry faithfully feb february fee
+    first fixed for friday from fuel gbp general hello here how if in is it its jan january jul july jun june key kwh large last length
+    mar march may metering micro monday monthly mpan mprn mpxn name neither new next night no not notice notices nov november number oct
+    october of offer ofgem old ombudsman on only order other our page part payment pence period please point points pounds price prices
+    product quantity quarterly rate read readings reads reference regards registered renewal role saturday schedule scotland second
+    section seller sep sept september signature signatures signed sincerely single site standard standing start subject subtotal sum
+    sunday supplied supply table tax taxes term termination terms thank thanks the they this thursday to total tuesday type uk under
+    unit units us valid value variable wales we wednesday weekend what when who with without yearly yes you your yours""".split())
+
+
+DATE = re.compile(r"(?<!\d)\d{1,2}[/.-]\d{1,2}[/.-]\d{4}(?!\d)")
+PARTICLES = "ap|van|der|den|de|du|da|la|le|ni|al|bin|of|and|&"
+CAPITALS = re.compile(rf"(?<![\w\[@.-])[A-Z][\w'’-]+(?: (?:(?:{PARTICLES}) ){{0,2}}[A-Z][\w'’-]+)*(?![\w\]@])")
 
 
 @lru_cache(maxsize=1)
@@ -58,8 +73,10 @@ def name_finder():
     return AnalyzerEngine(nlp_engine=engine, registry=registry, supported_languages=["en"])
 
 
-def redact(pages: list[str]) -> tuple[list[str], dict[str, int]]:
-    """The pages with codes in place of personal data, and how many different values of each type were hidden."""
+def redact(pages: list[str], known: tuple[str, ...] = ()) -> tuple[list[str], dict[str, int]]:
+    """The pages with codes in place of personal data, and how many different values of each type were hidden.
+
+    known: names of suppliers, which stay visible."""
     codes: dict[tuple[str, str], str] = {}
     counts: dict[str, int] = {}
 
@@ -81,6 +98,11 @@ def redact(pages: list[str]) -> tuple[list[str], dict[str, int]]:
             text += [page[position:start], code(kind, page[start:end])]
             position = end
         result.append("".join(text) + page[position:])
+    allowed = {word.lower() for name in known for word in name.split()}
+    for n, page in enumerate(result):
+        for start, end in reversed(unexplained(page, allowed)):
+            page = page[:start] + code("OTHER", page[start:end]) + page[end:]
+        result[n] = page
     return result, counts
 
 
@@ -91,22 +113,29 @@ def hide(pages: list[str], words: str, number: int) -> tuple[list[str], int]:
     return [text for text, _ in changed], sum(count for _, count in changed)
 
 
-def suspects(page: str) -> list[str]:
-    """What is still visible and could be personal: words with capital letters and long numbers that a contract does not explain.
+def unexplained(page: str, allowed: set[str] = frozenset(), first_words: bool = False) -> list[tuple[int, int]]:
+    """Words with capital letters and long numbers that the vocabulary of a contract does not explain.
 
-    The person who releases the text sees them marked. This list is allowed to be too long; the redaction is not.
+    A single word at the start of a sentence has a capital letter anyway. It is only listed with first_words, to mark it for a person.
     """
-    keep = meters.positions(page)
-    found = [m[0] for m in re.finditer(r"(?<![\w\[-])\d[\d /-]{4,}\d(?![\w-])", page)
-             if len(meters.digits(m[0])) >= 6 and not any(m.start() < e and b < m.end() for b, e in keep) and not re.search(r"[/.]\d{4}$", m[0])]
-    for m in re.finditer(r"(?<![\w\[@.-])[A-Z][\w'’-]+(?:[ ][A-Z][\w'’-]+)*(?![\w\]@])", page):
+    keep = meters.positions(page) + [m.span() for m in DATE.finditer(page)]
+    found = [m.span() for m in re.finditer(r"(?<![\w\[+-])\+?\d(?:[ ./()-]{0,2}\d){5,}(?![\w-])", page)
+             if not any(m.start() < e and b < m.end() for b, e in keep) and not re.fullmatch(r"\d+\.\d+", m[0])]
+    for m in CAPITALS.finditer(page):
         words = m[0].split()
-        starts_line = m.start() == 0 or page[m.start() - 1] == "\n" or page[max(0, m.start() - 2):m.start()] in (". ", ": ")
-        alone = page[m.end():m.end() + 1] in ("", "\n", ",") and starts_line
-        unknown = [w for w in words if w.lower().strip("'’-") not in CONTRACT_WORDS and not NEVER.search(w)]
-        if unknown and not NEVER.search(m[0]) and (len(words) > 1 or not starts_line or alone):
-            found.append(m[0])
-    return list(dict.fromkeys(found))
+        unknown = [w for w in words if w.lower().strip("'’-") not in CONTRACT_WORDS | allowed and not w.islower() and not NEVER.search(w)]
+        if not unknown or NEVER.search(m[0]):
+            continue
+        first = m.start() == 0 or page[m.start() - 1] == "\n" or page[max(0, m.start() - 2):m.start()] in (". ", ": ", "- ")
+        alone = page[m.end():m.end() + 1] in ("", "\n", ",")
+        if len(words) > 1 or not first or alone or first_words:
+            found.append(m.span())
+    return sorted(found)
+
+
+def marks(page: str) -> list[str]:
+    """What a person should look at before the text is sent: words that could still be a name."""
+    return list(dict.fromkeys(page[s:e] for s, e in unexplained(page, first_words=True)))
 
 
 def _is_name(text: str) -> bool:
@@ -115,6 +144,7 @@ def _is_name(text: str) -> bool:
 
 def _find(page: str) -> list[tuple[int, int, str]]:
     keep = meters.positions(page)
+    dates = [m.span() for m in DATE.finditer(page)]
     spans = []
     for kind, pattern in PATTERNS:
         for m in pattern.finditer(page):
@@ -127,9 +157,11 @@ def _find(page: str) -> list[tuple[int, int, str]]:
     for r in [r for text in {page, calm} for r in name_finder().analyze(text, language="en", entities=list(kinds))]:
         # A name does not continue on the next line
         start, end = _shorten(page, (r.start, r.start + len(page[r.start:r.end].split("\n")[0])))
+        if r.entity_type == "PERSON" and (before := re.search(rf"[A-Z][\w'’-]+ (?:(?:{PARTICLES}) )+$", page[:start])):
+            start = before.start()
         if start < end and (r.entity_type != "PERSON" or _is_name(page[start:end])):
             spans.append((start, end, kinds[r.entity_type]))
-    return [s for s in spans if not any(s[0] < e and b < s[1] for b, e in keep)]
+    return [s for s in spans if not any(s[0] < e and b < s[1] for b, e in (keep if s[2] == "BIRTH_DATE" else keep + dates))]
 
 
 def _shorten(page: str, span: tuple[int, int]) -> tuple[int, int]:
@@ -142,10 +174,10 @@ def _shorten(page: str, span: tuple[int, int]) -> tuple[int, int]:
 def _repeated(page: str, names: set[str]) -> list[tuple[int, int, str]]:
     """A name that was found once is hidden everywhere: in full also in capital letters, and its parts alone."""
     whole = [m for n in names if len(n.split()) > 1 for m in re.finditer(rf"(?<!\w){r'[ ]+'.join(map(re.escape, n.split()))}(?!\w)", page, re.I)]
-    parts = {form for n in names for w in n.split() if len(w) > 1 and w.lower() not in CONTRACT_WORDS and not NEVER.search(w)
+    parts = {form for n in names for w in n.split() if len(w) > 1 and not NEVER.search(w) and w not in PARTICLES.split("|")
              for form in (w[0].upper() + w[1:], w.upper())}
     return [(m.start(), m.end(), "PERSON") for m in whole] + \
-        [(m.start(), m.end(), "PERSON") for w in parts for m in re.finditer(rf"(?<!\w){re.escape(w)}(?!\w)", page)]
+        [(m.start(), m.end(), "PERSON") for w in parts for m in re.finditer(rf"(?<!\w)(?<!\d ){re.escape(w)}(?!\w| \d)", page)]  # not 1 April 2025
 
 
 def _merge(spans: list[tuple[int, int, str]]) -> list[tuple[int, int, str]]:

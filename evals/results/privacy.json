@@ -5,7 +5,7 @@
   "by_type": {},
   "missed": [],
   "missed_but_marked": 0,
-  "marks_per_contract": 0.1,
+  "marks_per_contract": 0.7,
   "contract_values": 42,
   "hidden_by_mistake": []
  },
@@ -366,8 +366,8 @@
     "text": "00-00-12"
    }
   ],
-  "missed_but_marked": 28,
-  "marks_per_contract": 3.6,
+  "missed_but_marked": 30,
+  "marks_per_contract": 4.8,
   "contract_values": 42,
   "hidden_by_mistake": [
    "C01: Ostrevale Energy Ltd",
@@ -413,7 +413,7 @@
   "by_type": {},
   "missed": [],
   "missed_but_marked": 0,
-  "marks_per_contract": 1.6,
+  "marks_per_contract": 1.9,
   "contract_values": 42,
   "hidden_by_mistake": []
  },
@@ -674,7 +674,7 @@
    }
   ],
   "missed_but_marked": 22,
-  "marks_per_contract": 3.9,
+  "marks_per_contract": 6.2,
   "contract_values": 42,
   "hidden_by_mistake": [
    "S01: Quorvane Energy Ltd",
@@ -705,29 +705,11 @@
  },
  "round-2, this project": {
   "values": 130,
-  "still_visible": 3,
-  "by_type": {
-   "PERSON": 3
-  },
-  "missed": [
-   {
-    "contract": "U05",
-    "type": "PERSON",
-    "text": "ANIL DESHMUKH"
-   },
-   {
-    "contract": "U08",
-    "type": "PERSON",
-    "text": "Anil Deshmukh"
-   },
-   {
-    "contract": "U11",
-    "type": "PERSON",
-    "text": "TUNDE BAKARE"
-   }
-  ],
-  "missed_but_marked": 3,
-  "marks_per_contract": 1.6,
+  "still_visible": 0,
+  "by_type": {},
+  "missed": [],
+  "missed_but_marked": 0,
+  "marks_per_contract": 5.2,
   "contract_values": 42,
   "hidden_by_mistake": []
  },
@@ -978,7 +960,7 @@
    }
   ],
   "missed_but_marked": 35,
-  "marks_per_contract": 6.2,
+  "marks_per_contract": 10.6,
   "contract_values": 42,
   "hidden_by_mistake": [
    "U01: Quorvane Energy Ltd",
@@ -1011,6 +993,380 @@
    "U12: Haldemere Power Ltd",
    "U12: 9931227160430",
    "U12: 9941514749623"
+  ]
+ },
+ "round-3, this project": {
+  "values": 136,
+  "still_visible": 8,
+  "by_type": {
+   "BIRTH_DATE": 1,
+   "PERSON": 7
+  },
+  "missed": [
+   {
+    "contract": "V02",
+    "type": "BIRTH_DATE",
+    "text": "25 July 1958"
+   },
+   {
+    "contract": "V03",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V05",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V06",
+    "type": "PERSON",
+    "text": "Rhys ap Gwilym"
+   },
+   {
+    "contract": "V07",
+    "type": "PERSON",
+    "text": "Bill Sharpe"
+   },
+   {
+    "contract": "V09",
+    "type": "PERSON",
+    "text": "Bill Sharpe"
+   },
+   {
+    "contract": "V09",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V10",
+    "type": "PERSON",
+    "text": "Lucia de Souza"
+   }
+  ],
+  "missed_but_marked": 2,
+  "marks_per_contract": 1.2,
+  "contract_values": 42,
+  "hidden_by_mistake": []
+ },
+ "round-3, Presidio alone": {
+  "values": 136,
+  "still_visible": 54,
+  "by_type": {
+   "PERSON": 14,
+   "EMAIL": 5,
+   "ADDRESS": 23,
+   "BANK": 12
+  },
+  "missed": [
+   {
+    "contract": "V01",
+    "type": "PERSON",
+    "text": "Charlotte Penny"
+   },
+   {
+    "contract": "V01",
+    "type": "PERSON",
+    "text": "Aoife O'Shea"
+   },
+   {
+    "contract": "V01",
+    "type": "EMAIL",
+    "text": "aoife.oshea@quorvane.example"
+   },
+   {
+    "contract": "V01",
+    "type": "ADDRESS",
+    "text": "2 Chandlers Row\nCastlemere\nXQ23 4FZ"
+   },
+   {
+    "contract": "V01",
+    "type": "ADDRESS",
+    "text": "Lower Farm, Castlemere, XQ16 7JY"
+   },
+   {
+    "contract": "V01",
+    "type": "BANK",
+    "text": "00-00-56"
+   },
+   {
+    "contract": "V02",
+    "type": "ADDRESS",
+    "text": "Lower Farm, Mossgate, XQ1 6NY"
+   },
+   {
+    "contract": "V02",
+    "type": "ADDRESS",
+    "text": "Suite 4, Halyard House, Ferrybridge End, XQ19 4HP"
+   },
+   {
+    "contract": "V02",
+    "type": "BANK",
+    "text": "00-00-64"
+   },
+   {
+    "contract": "V03",
+    "type": "PERSON",
+    "text": "Min-jun Seo"
+   },
+   {
+    "contract": "V03",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V03",
+    "type": "EMAIL",
+    "text": "april.winters@tidewick.example"
+   },
+   {
+    "contract": "V03",
+    "type": "ADDRESS",
+    "text": "8-10 The Shambles\nMossgate\nXQ24 9FY"
+   },
+   {
+    "contract": "V03",
+    "type": "ADDRESS",
+    "text": "8-10 The Shambles, Mossgate, XQ18 9NZ"
+   },
+   {
+    "contract": "V03",
+    "type": "BANK",
+    "text": "00-00-66"
+   },
+   {
+    "contract": "V04",
+    "type": "PERSON",
+    "text": "Min-jun Seo"
+   },
+   {
+    "contract": "V04",
+    "type": "ADDRESS",
+    "text": "57 Curlew Mead, Mossgate, XQ5 1JT"
+   },
+   {
+    "contract": "V04",
+    "type": "ADDRESS",
+    "text": "2 Chandlers Row, Ferrybridge End, XQ12 9HP"
+   },
+   {
+    "contract": "V04",
+    "type": "BANK",
+    "text": "00-00-91"
+   },
+   {
+    "contract": "V05",
+    "type": "PERSON",
+    "text": "Teodor Balan"
+   },
+   {
+    "contract": "V05",
+    "type": "ADDRESS",
+    "text": "57 Curlew Mead\nSt Brannock\nXQ13 5DU"
+   },
+   {
+    "contract": "V05",
+    "type": "ADDRESS",
+    "text": "2 Chandlers Row, Castlemere, XQ29 1NX"
+   },
+   {
+    "contract": "V05",
+    "type": "BANK",
+    "text": "00-00-66"
+   },
+   {
+    "contract": "V06",
+    "type": "PERSON",
+    "text": "Rhys ap Gwilym"
+   },
+   {
+    "contract": "V06",
+    "type": "ADDRESS",
+    "text": "Suite 4, Halyard House, Mossgate, XQ3 5DT"
+   },
+   {
+    "contract": "V06",
+    "type": "ADDRESS",
+    "text": "57 Curlew Mead, Mossgate, XQ5 1JR"
+   },
+   {
+    "contract": "V06",
+    "type": "BANK",
+    "text": "00-00-33"
+   },
+   {
+    "contract": "V07",
+    "type": "ADDRESS",
+    "text": "Lower Farm\nSt Brannock\nXQ16 1FW"
+   },
+   {
+    "contract": "V07",
+    "type": "ADDRESS",
+    "text": "Lower Farm, Mossgate, XQ1 9EU"
+   },
+   {
+    "contract": "V07",
+    "type": "BANK",
+    "text": "00-00-23"
+   },
+   {
+    "contract": "V08",
+    "type": "ADDRESS",
+    "text": "57 Curlew Mead, Castlemere, XQ14 8NX"
+   },
+   {
+    "contract": "V08",
+    "type": "ADDRESS",
+    "text": "The Old Forge, Pound Lane, Mossgate, XQ26 9HR"
+   },
+   {
+    "contract": "V08",
+    "type": "BANK",
+    "text": "00-00-60"
+   },
+   {
+    "contract": "V09",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V09",
+    "type": "EMAIL",
+    "text": "april.winters@quorvane.example"
+   },
+   {
+    "contract": "V09",
+    "type": "ADDRESS",
+    "text": "Suite 4\nHalyard House\nFerrybridge End\nXQ24 5DY"
+   },
+   {
+    "contract": "V09",
+    "type": "BANK",
+    "text": "00-00-87"
+   },
+   {
+    "contract": "V10",
+    "type": "PERSON",
+    "text": "Lucia de Souza"
+   },
+   {
+    "contract": "V10",
+    "type": "PERSON",
+    "text": "Teodor Balan"
+   },
+   {
+    "contract": "V10",
+    "type": "ADDRESS",
+    "text": "8-10 The Shambles, Ferrybridge End, XQ8 9LU"
+   },
+   {
+    "contract": "V10",
+    "type": "ADDRESS",
+    "text": "Lower Farm, Castlemere, XQ25 7FU"
+   },
+   {
+    "contract": "V10",
+    "type": "BANK",
+    "text": "00-00-39"
+   },
+   {
+    "contract": "V11",
+    "type": "PERSON",
+    "text": "Min-jun Seo"
+   },
+   {
+    "contract": "V11",
+    "type": "PERSON",
+    "text": "Nkechi Obi"
+   },
+   {
+    "contract": "V11",
+    "type": "EMAIL",
+    "text": "nkechi.obi@tidewick.example"
+   },
+   {
+    "contract": "V11",
+    "type": "ADDRESS",
+    "text": "Suite 4\nHalyard House\nFerrybridge End\nXQ9 4NU"
+   },
+   {
+    "contract": "V11",
+    "type": "ADDRESS",
+    "text": "8-10 The Shambles, St Brannock, XQ28 3HY"
+   },
+   {
+    "contract": "V11",
+    "type": "BANK",
+    "text": "00-00-36"
+   },
+   {
+    "contract": "V12",
+    "type": "PERSON",
+    "text": "April Winters"
+   },
+   {
+    "contract": "V12",
+    "type": "PERSON",
+    "text": "Nkechi Obi"
+   },
+   {
+    "contract": "V12",
+    "type": "EMAIL",
+    "text": "april.winters@fennimoor.example"
+   },
+   {
+    "contract": "V12",
+    "type": "ADDRESS",
+    "text": "2 Chandlers Row, Mossgate, XQ29 4NZ"
+   },
+   {
+    "contract": "V12",
+    "type": "ADDRESS",
+    "text": "2 Chandlers Row, St Brannock, XQ17 8JY"
+   },
+   {
+    "contract": "V12",
+    "type": "BANK",
+    "text": "00-00-63"
+   }
+  ],
+  "missed_but_marked": 34,
+  "marks_per_contract": 6.6,
+  "contract_values": 42,
+  "hidden_by_mistake": [
+   "V01: Quorvane Energy Ltd",
+   "V01: 9970970063881",
+   "V02: Ostrevale Energy Ltd",
+   "V02: 9912219977128",
+   "V02: 9905963523589",
+   "V03: TID-2025-4211",
+   "V03: Tidewick Gas & Power Ltd",
+   "V03: 9957930411",
+   "V04: Haldemere Power Ltd",
+   "V04: 9940068741866",
+   "V04: 9934943932874",
+   "V05: QUO-2025-4285",
+   "V05: Quorvane Energy Ltd",
+   "V05: 9967324131682",
+   "V06: Ostrevale Energy Ltd",
+   "V06: 9999741909017",
+   "V07: TID-2025-4359",
+   "V07: Tidewick Gas & Power Ltd",
+   "V07: 9989463349",
+   "V07: 9962181615",
+   "V08: Haldemere Power Ltd",
+   "V08: 9974154913621",
+   "V09: Quorvane Energy Ltd",
+   "V09: 9995906348391",
+   "V10: Ostrevale Energy Ltd",
+   "V10: 9960972375933",
+   "V10: 9900742531404",
+   "V10: 9914259514700",
+   "V11: Tidewick Gas & Power Ltd",
+   "V11: 9941417289",
+   "V12: Haldemere Power Ltd",
+   "V12: 9933676785319",
+   "V12: 9953918374930"
   ]
  }
 }

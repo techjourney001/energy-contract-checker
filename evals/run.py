@@ -31,6 +31,10 @@ TRUTH = json.loads((ROOT / "evals" / "truth.json").read_text(encoding="utf-8"))
 SETS = tuple(k for k in TRUTH if k != "bills")
 
 
+with (DATA / "suppliers.csv").open(encoding="utf-8", newline="") as records:
+    SUPPLIERS = tuple(row["supplier"] for row in csv.DictReader(records))
+
+
 def read_text(case: dict) -> list[str]:
     return [p.text for p in read_pdf((ROOT / case["file"]).read_bytes())]
 
@@ -42,19 +46,32 @@ def plain(text: str) -> str:
 # ---------- 1. Personal data ----------
 
 def visible(item: dict, text: str) -> bool:
-    """Whether a reader could still see the value, or a telling part of it: one name, the street or the postcode."""
+    """Whether a reader could still see the value, or a telling part of it: one name, the street or the postcode.
+    A particle such as van tells nothing, and April in 1 April 2025 is not a name."""
     if plain(item["text"]) in plain(text):
         return True
     if item["type"] == "PERSON":
-        return any(re.search(rf"(?<!\w){re.escape(part)}(?!\w)", text) for part in item["text"].split())
+        return any(re.search(rf"(?<!\w)(?<!\d ){re.escape(part)}(?!\w| \d)", text) for part in item["text"].split() if not part.islower())
     if item["type"] == "ADDRESS":
         *street, _town, postcode = re.split(r", |\n", item["text"])
         return any(plain(part) in plain(text) for part in (*street, postcode))
     return False
 
 
+def needed_values(terms: dict) -> list[str | float]:
+    """What the model must still be able to read."""
+    return [terms["contract_number"], terms["supplier"], terms["start_date"], terms["end_date"],
+            *(v for m in terms["meters"] for v in (m["meter_number"], float(m["unit_rate"]), float(m["standing_charge"])))]
+
+
+def readable(value: str | float, text: str) -> bool:
+    if isinstance(value, float):
+        return bool({value, round(value / 100, 6)} & {float(n) for n in re.findall(r"\d+\.\d+", text)})
+    return value in extraction.dates(text) or plain(value) in plain(text)
+
+
 def marks(pages: list[str]) -> list[str]:
-    return [word for page in pages for word in redaction.suspects(page)]
+    return [word for page in pages for word in redaction.marks(page)]
 
 
 def marked(item: dict, pages: list[str]) -> bool:
@@ -79,9 +96,8 @@ def measure_privacy(texts: dict[str, list[str]], hidden: dict[str, list[str]]) -
         cases = TRUTH[kind]
         for name, outputs in (("this project", hidden), ("Presidio alone", {c["id"]: presidio_alone(texts[c["id"]]) for c in cases})):
             missed = [{"contract": c["id"], **item} for c in cases for item in c["personal"] if visible(item, "\n".join(outputs[c["id"]]))]
-            needed = [(c["id"], v) for c in cases for v in (c["terms"]["contract_number"], c["terms"]["supplier"],
-                                                            *(m["meter_number"] for m in c["terms"]["meters"]))]
-            lost = [f"{i}: {v}" for i, v in needed if plain(v) in plain(" ".join(texts[i])) and plain(v) not in plain(" ".join(outputs[i]))]
+            needed = [(c["id"], v) for c in cases for v in needed_values(c["terms"])]
+            lost = [f"{i}: {v}" for i, v in needed if readable(v, " ".join(texts[i])) and not readable(v, " ".join(outputs[i]))]
             result[f"{kind}, {name}"] = {"values": sum(len(c["personal"]) for c in cases), "still_visible": len(missed),
                                          "by_type": dict(Counter(m["type"] for m in missed)), "missed": missed,
                                          "missed_but_marked": sum(marked(m, outputs[m["contract"]]) for m in missed),
@@ -175,7 +191,7 @@ def main() -> None:
             return
     with ThreadPoolExecutor(3) as pool:
         texts = {c["id"]: pages for c, pages in zip(cases, pool.map(read_text, cases), strict=True)}
-    hidden = {i: redaction.redact(pages)[0] for i, pages in texts.items()}
+    hidden = {i: redaction.redact(pages, SUPPLIERS)[0] for i, pages in texts.items()}
     if options.provider == "offline":
         privacy = measure_privacy(texts, hidden)
         save("privacy", privacy)

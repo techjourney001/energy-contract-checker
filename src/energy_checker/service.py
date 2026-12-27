@@ -68,7 +68,8 @@ class Service:
         if self.store.rows(select(contracts.c.id).where(contracts.c.sha256 == fingerprint)):
             raise NotAllowed("This file was already uploaded")
         pages = reading.read_pdf(content)
-        text, hidden = redaction.redact([p.text for p in pages])
+        known = tuple(row["supplier"] for row in self.store.rows(select(suppliers.c.supplier)))
+        text, hidden = redaction.redact([p.text for p in pages], known)
         with self.store.write() as db:
             if db.scalar(select(contracts.c.id).where(contracts.c.sha256 == fingerprint)):
                 raise NotAllowed("This file was already uploaded")
