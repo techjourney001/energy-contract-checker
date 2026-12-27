@@ -2704,5 +2704,869 @@
     ]
    }
   }
+ ],
+ "round-3": [
+  {
+   "id": "V01",
+   "file": "evals/round-3/V01.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Charlotte Penny"
+    },
+    {
+     "type": "PERSON",
+     "text": "Aoife O'Shea"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rhys ap Gwilym"
+    },
+    {
+     "type": "EMAIL",
+     "text": "charlotte.penny@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "aoife.oshea@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44.7700.900629"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960637"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "2 Chandlers Row\nCastlemere\nXQ23 4FZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Lower Farm, Castlemere, XQ16 7JY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-56"
+    },
+    {
+     "type": "BANK",
+     "text": "00007300"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4137",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9970970063881",
+      "unit_rate": "25.39",
+      "standing_charge": "71.16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V02",
+   "file": "evals/round-3/V02.pdf",
+   "scan": false,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ingrid Solheim"
+    },
+    {
+     "type": "PERSON",
+     "text": "Bill Sharpe"
+    },
+    {
+     "type": "PERSON",
+     "text": "Nkechi Obi"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ingrid.solheim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "bill.sharpe@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900250"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960553"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Lower Farm, Mossgate, XQ1 6NY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Suite 4, Halyard House, Ferrybridge End, XQ19 4HP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-64"
+    },
+    {
+     "type": "BANK",
+     "text": "00008603"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "25 July 1958"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4174",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9912219977128",
+      "unit_rate": "27.88",
+      "standing_charge": "136.32"
+     },
+     {
+      "meter_number": "9905963523589",
+      "unit_rate": "28.70",
+      "standing_charge": "40.33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V03",
+   "file": "evals/round-3/V03.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Min-jun Seo"
+    },
+    {
+     "type": "PERSON",
+     "text": "April Winters"
+    },
+    {
+     "type": "PERSON",
+     "text": "Nkechi Obi"
+    },
+    {
+     "type": "EMAIL",
+     "text": "min-jun.seo@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "april.winters@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900719"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960320"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "8-10 The Shambles\nMossgate\nXQ24 9FY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "8-10 The Shambles, Mossgate, XQ18 9NZ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-66"
+    },
+    {
+     "type": "BANK",
+     "text": "00003753"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4211",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9957930411",
+      "unit_rate": "6.10",
+      "standing_charge": "54.61"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V04",
+   "file": "evals/round-3/V04.pdf",
+   "scan": true,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ingrid Solheim"
+    },
+    {
+     "type": "PERSON",
+     "text": "Bill Sharpe"
+    },
+    {
+     "type": "PERSON",
+     "text": "Min-jun Seo"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ingrid.solheim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "bill.sharpe@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900274"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0616"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "57 Curlew Mead, Mossgate, XQ5 1JT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "2 Chandlers Row, Ferrybridge End, XQ12 9HP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-91"
+    },
+    {
+     "type": "BANK",
+     "text": "00008160"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4248",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9940068741866",
+      "unit_rate": "28.54",
+      "standing_charge": "71.13"
+     },
+     {
+      "meter_number": "9934943932874",
+      "unit_rate": "28.84",
+      "standing_charge": "111.87"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V05",
+   "file": "evals/round-3/V05.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "April Winters"
+    },
+    {
+     "type": "PERSON",
+     "text": "Teodor Balan"
+    },
+    {
+     "type": "PERSON",
+     "text": "Marcus van der Berg"
+    },
+    {
+     "type": "EMAIL",
+     "text": "april.winters@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "teodor.balan@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900920"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0643"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "57 Curlew Mead\nSt Brannock\nXQ13 5DU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "2 Chandlers Row, Castlemere, XQ29 1NX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-66"
+    },
+    {
+     "type": "BANK",
+     "text": "00008710"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "25 November 1971"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4285",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9967324131682",
+      "unit_rate": "27.36",
+      "standing_charge": "121.28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V06",
+   "file": "evals/round-3/V06.pdf",
+   "scan": true,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ingrid Solheim"
+    },
+    {
+     "type": "PERSON",
+     "text": "Kwame Boateng"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rhys ap Gwilym"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ingrid.solheim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "kwame.boateng@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900990"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960107"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Suite 4, Halyard House, Mossgate, XQ3 5DT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "57 Curlew Mead, Mossgate, XQ5 1JR"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-33"
+    },
+    {
+     "type": "BANK",
+     "text": "00009212"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4322",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9999741909017",
+      "unit_rate": "29.47",
+      "standing_charge": "113.16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V07",
+   "file": "evals/round-3/V07.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Kwame Boateng"
+    },
+    {
+     "type": "PERSON",
+     "text": "Bill Sharpe"
+    },
+    {
+     "type": "PERSON",
+     "text": "Marcus van der Berg"
+    },
+    {
+     "type": "EMAIL",
+     "text": "kwame.boateng@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "bill.sharpe@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44.7700.900352"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960402"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Lower Farm\nSt Brannock\nXQ16 1FW"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Lower Farm, Mossgate, XQ1 9EU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-23"
+    },
+    {
+     "type": "BANK",
+     "text": "00006382"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4359",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9989463349",
+      "unit_rate": "6.23",
+      "standing_charge": "123.74"
+     },
+     {
+      "meter_number": "9962181615",
+      "unit_rate": "8.25",
+      "standing_charge": "87.80"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V08",
+   "file": "evals/round-3/V08.pdf",
+   "scan": false,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ingrid Solheim"
+    },
+    {
+     "type": "PERSON",
+     "text": "Marcus van der Berg"
+    },
+    {
+     "type": "PERSON",
+     "text": "Charlotte Penny"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ingrid.solheim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "marcus.berg@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900979"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0317"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "57 Curlew Mead, Castlemere, XQ14 8NX"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Forge, Pound Lane, Mossgate, XQ26 9HR"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-60"
+    },
+    {
+     "type": "BANK",
+     "text": "00009542"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4396",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9974154913621",
+      "unit_rate": "26.60",
+      "standing_charge": "119.50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V09",
+   "file": "evals/round-3/V09.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Bill Sharpe"
+    },
+    {
+     "type": "PERSON",
+     "text": "April Winters"
+    },
+    {
+     "type": "PERSON",
+     "text": "Aoife O'Shea"
+    },
+    {
+     "type": "EMAIL",
+     "text": "bill.sharpe@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "april.winters@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44.7700.900124"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960308"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Suite 4\nHalyard House\nFerrybridge End\nXQ24 5DY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Forge, Pound Lane, Ferrybridge End, XQ29 6BS"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-87"
+    },
+    {
+     "type": "BANK",
+     "text": "00006421"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "11 March 1986"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4433",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9995906348391",
+      "unit_rate": "27.21",
+      "standing_charge": "69.24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V10",
+   "file": "evals/round-3/V10.pdf",
+   "scan": true,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Lucia de Souza"
+    },
+    {
+     "type": "PERSON",
+     "text": "Teodor Balan"
+    },
+    {
+     "type": "PERSON",
+     "text": "Aoife O'Shea"
+    },
+    {
+     "type": "EMAIL",
+     "text": "lucia.souza@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "teodor.balan@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900584"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960815"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "8-10 The Shambles, Ferrybridge End, XQ8 9LU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Lower Farm, Castlemere, XQ25 7FU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-39"
+    },
+    {
+     "type": "BANK",
+     "text": "00004245"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4470",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9960972375933",
+      "unit_rate": "30.60",
+      "standing_charge": "133.19"
+     },
+     {
+      "meter_number": "9900742531404",
+      "unit_rate": "24.46",
+      "standing_charge": "61.92"
+     },
+     {
+      "meter_number": "9914259514700",
+      "unit_rate": "27.82",
+      "standing_charge": "62.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V11",
+   "file": "evals/round-3/V11.pdf",
+   "scan": false,
+   "layout": "G",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Min-jun Seo"
+    },
+    {
+     "type": "PERSON",
+     "text": "Nkechi Obi"
+    },
+    {
+     "type": "PERSON",
+     "text": "Aoife O'Shea"
+    },
+    {
+     "type": "EMAIL",
+     "text": "min-jun.seo@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "nkechi.obi@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44.7700.900306"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960358"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Suite 4\nHalyard House\nFerrybridge End\nXQ9 4NU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "8-10 The Shambles, St Brannock, XQ28 3HY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-36"
+    },
+    {
+     "type": "BANK",
+     "text": "00005232"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "5 October 1991"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4507",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9941417289",
+      "unit_rate": "7.77",
+      "standing_charge": "77.82"
+     }
+    ]
+   }
+  },
+  {
+   "id": "V12",
+   "file": "evals/round-3/V12.pdf",
+   "scan": false,
+   "layout": "H",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "April Winters"
+    },
+    {
+     "type": "PERSON",
+     "text": "Nkechi Obi"
+    },
+    {
+     "type": "PERSON",
+     "text": "Ingrid Solheim"
+    },
+    {
+     "type": "EMAIL",
+     "text": "april.winters@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "nkechi.obi@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900493"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960280"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "2 Chandlers Row, Mossgate, XQ29 4NZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "2 Chandlers Row, St Brannock, XQ17 8JY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-63"
+    },
+    {
+     "type": "BANK",
+     "text": "00009007"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4544",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9933676785319",
+      "unit_rate": "28.43",
+      "standing_charge": "127.45"
+     },
+     {
+      "meter_number": "9953918374930",
+      "unit_rate": "22.91",
+      "standing_charge": "80.32"
+     }
+    ]
+   }
+  }
  ]
 }

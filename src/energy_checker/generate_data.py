@@ -35,12 +35,16 @@ PEOPLE = {
     "round-1": ["Niamh Gallagher", "Arjun Venkataraman", "Zofia Wisniewska", "Desmond Achebe", "Beatrice Fairclough", "Mei Hua Zhou",
                "Callum Drummond", "Leila Haddad", "Ieuan Prosser", "Ngozi Eze", "Viktor Lindqvist", "Harriet Blythe-Jones"],
     "round-2": ["Rowena Castellano", "Tunde Bakare", "Mark Field", "Saoirse Ni Bhriain", "Anil Deshmukh", "Grace Summers", "Pawel Zielinski",
-               "Yusuf Karim", "Eleanor Marsh", "Xin Yi Lau", "Dafydd Pugh", "Joy Price"]}
+               "Yusuf Karim", "Eleanor Marsh", "Xin Yi Lau", "Dafydd Pugh", "Joy Price"],
+    "round-3": ["Aoife O'Shea", "Marcus van der Berg", "Lucia de Souza", "Bill Sharpe", "Nkechi Obi", "April Winters", "Kwame Boateng",
+                "Ingrid Solheim", "Rhys ap Gwilym", "Min-jun Seo", "Charlotte Penny", "Teodor Balan"]}
 STREETS = {"samples": ["14 Orchard Lane", "Unit 3, Wharf Road", "221 Station Road", "7 Mill Street", "Flat 2, 58 Albert Terrace", "9 Priory Close"],
            "round-1": ["36 Beacon Hill", "Unit 11, Foundry Way", "5a Church Walk", "102 Kingsway", "The Old Bakery, 3 Market Place", "88 Larch Avenue"],
-           "round-2": ["The Granary, Nether Lees", "19 Saltmarsh", "Unit 7B, Tannery Business Park", "240 London Rd", "3 St Oswin's Quay", "63 Cedar Mount"]}
+           "round-2": ["The Granary, Nether Lees", "19 Saltmarsh", "Unit 7B, Tannery Business Park", "240 London Rd", "3 St Oswin's Quay", "63 Cedar Mount"],
+           "round-3": ["Lower Farm", "8-10 The Shambles", "Suite 4, Halyard House", "57 Curlew Mead", "2 Chandlers Row", "The Old Forge, Pound Lane"]}
 TOWNS = {"samples": ["Selwick", "Harrowmere", "Denby Vale", "Port Aldwyn"], "round-1": ["Kestrel Bay", "Upper Thornley", "Marlowe Green", "Ashcombe"],
-         "round-2": ["Wexbourne", "Long Hallam", "Tarrant Regis", "Inverbrae"]}
+         "round-2": ["Wexbourne", "Long Hallam", "Tarrant Regis", "Inverbrae"],
+         "round-3": ["Castlemere", "St Brannock", "Ferrybridge End", "Mossgate"]}
 
 
 @dataclass
@@ -83,8 +87,8 @@ def mpan(rng: random.Random) -> str:
 
 def contracts(kind: str) -> list[Contract]:
     rng = random.Random(f"contracts {kind}")
-    layouts = {"samples": "ABCABCABCABC", "round-1": "DDDDDDABCDDD", "round-2": "EFEFEFEFEFEF"}[kind]
-    letter = {"samples": "C", "round-1": "S", "round-2": "U"}[kind]
+    layouts = {"samples": "ABCABCABCABC", "round-1": "DDDDDDABCDDD", "round-2": "EFEFEFEFEFEF", "round-3": "GHGHGHGHGHGH"}[kind]
+    letter = {"samples": "C", "round-1": "S", "round-2": "U", "round-3": "V"}[kind]
     made = []
     for n in range(1, 13):
         fuel = "gas" if n % 4 == 3 else "electricity"
@@ -135,9 +139,11 @@ def write_contract(c: Contract, kind: str, folder: Path) -> None:
          "born": long_date(date(rng.randrange(1958, 1996), rng.randrange(1, 13), rng.randrange(1, 28)))}
     if c.layout == "E":         # Forms are often filled in with capital letters
         p |= {"signer": p["signer"].upper(), "site_contact": p["site_contact"].upper(), "home": p["home"].upper(), "mobile": p["mobile"].replace(" ", "-")}
+    if c.layout == "G":         # An address block, and a phone number with dots
+        p |= {"home": p["home"].replace(", ", "\n"), "mobile": p["mobile"].replace(" ", ".")}
     types = {"signer": "PERSON", "manager": "PERSON", "site_contact": "PERSON", "signer_email": "EMAIL", "manager_email": "EMAIL", "mobile": "PHONE",
              "landline": "PHONE", "home": "ADDRESS", "site": "ADDRESS", "sort_code": "BANK", "account": "BANK", "born": "BIRTH_DATE"}
-    pages = {"A": layout_a, "B": layout_b, "C": layout_c, "D": layout_d, "E": layout_e, "F": layout_f}[c.layout](c, p)
+    pages = {"A": layout_a, "B": layout_b, "C": layout_c, "D": layout_d, "E": layout_e, "F": layout_f, "G": layout_g, "H": layout_h}[c.layout](c, p)
     text = "\n".join(cell for page in pages for line in page for cell in (line if isinstance(line, tuple) else (line,)))
     c.personal = [{"type": types[k], "text": v} for k, v in p.items() if v in text and (k != "born" or c.micro)]
     pdf = draw(pages)
@@ -254,6 +260,37 @@ def layout_f(c: Contract, p: dict) -> list[list]:
     two = [f"From: {p['signer']}", "", f"Hello {manager},", "", f"Agreed. Please take the money from {p['sort_code']} {p['account']}.",
            f"{p['site_contact']} is at the site every day ({p['mobile']}). The address is", f"{p['site']}.",
            f"Post for me goes to {p['home']}.", *([f"You asked for my birthday: {p['born']}."] if c.micro else []), "", "Best,", signer]
+    return [one, two]
+
+
+def layout_g(c: Contract, p: dict) -> list[list]:
+    """Only in round 3: a renewal letter with an address block and a signature part."""
+    first, manager = p["signer"].split()[0], p["manager"].split()[0]
+    one = [f"# {c.supplier}", "", c.customer, f"FAO {p['signer']}", *p["home"].split("\n"), "", f"{first}, your renewal is ready", "",
+           f"Your new {c.fuel} deal carries the number {c.number}. It begins on {c.start:%A} {long_date(c.start)} and",
+           f"finishes on {long_date(c.end)}. Here is what we will bill you:", "", ("Meter point", "Units", "Each day")]
+    one += [(m.number, f"{m.rate} pence", f"{m.standing} pence") for m in c.meters]
+    one += ["", c.trick or "", f"{'Because you are' if c.micro else 'You told us that you are not'} a micro business"
+            f"{', extra rules protect you' if c.micro else ', so the standard rules apply'}.",
+            f"To leave us at the finish date, say so {c.notice} days ahead.", "", f"{manager} (your adviser) is happy to help on {p['landline']}."]
+    two = ["## Please check what we hold about you", "", f"We ring {p['mobile']} and write to {p['signer_email']}.",
+           f"On site we speak to {p['site_contact']}, {p['site']}.", f"We collect from {p['account']} at sort code {p['sort_code']}.",
+           *([f"{p['signer']}, born {p['born']}, passed our credit check."] if c.micro else []), "",
+           ("Signature", "Signature"), (p["signer"], p["manager"]), ("Owner", "Head of small business sales"), "", p["manager_email"]]
+    return [one, two]
+
+
+def layout_h(c: Contract, p: dict) -> list[list]:
+    """Only in round 3: a framework order with a contact list in columns."""
+    one = [f"# Order form {c.number}", f"Seller: {c.supplier}. Buyer: {c.customer}.", "", ("Product", f"Fixed {c.fuel}, single rate"),
+           ("Valid", f"{c.start:%d/%m/%Y} to {c.end:%d/%m/%Y}"), ("Micro enterprise", "Y" if c.micro else "N"), ("Termination", f"{c.notice} calendar days"), "",
+           ("Metering point", "GBP/kWh", "GBP/day")]
+    one += [(m.number, pounds_per_kwh(m.rate), pounds_per_kwh(m.standing)) for m in c.meters]
+    one += ["", c.trick or "", "Taxes come on top. The seller may not change these amounts while the order is valid."]
+    two = ["## Contact list", "", ("Who", "Role", "Reach"), (p["signer"], "Buyer", p["signer_email"]), (p["manager"], "Seller", p["landline"]),
+           (p["site_contact"], "Caretaker", p["mobile"]), "", f"Deliver paper to: {p['home']}", f"Premises: {p['site']}",
+           f"Collection: s/c {p['sort_code']} acc {p['account']}", *([f"Guarantor's d.o.b. {p['born']}"] if c.micro else []), "",
+           f"{p['manager_email']} answers questions about this order."]
     return [one, two]
 
 
@@ -440,7 +477,8 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 
 def main() -> None:
     truth: dict = {}
-    for kind, folder in (("samples", ROOT / "data" / "contracts"), ("round-1", ROOT / "evals" / "round-1"), ("round-2", ROOT / "evals" / "round-2")):
+    for kind, folder in (("samples", ROOT / "data" / "contracts"), ("round-1", ROOT / "evals" / "round-1"), ("round-2", ROOT / "evals" / "round-2"),
+                         ("round-3", ROOT / "evals" / "round-3")):
         made = contracts(kind)
         for c in made:
             write_contract(c, kind, folder)
