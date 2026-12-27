@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python (${{ matrix.database }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        database: [sqlite, postgresql]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends tesseract-ocr
+      - run: pip install -e ".[dev]" -r names-model.txt
+      - if: matrix.database == 'postgresql'
+        name: Start PostgreSQL
+        run: |
+          docker run --detach --publish 127.0.0.1:5432:5432 --env POSTGRES_PASSWORD=test --name pg postgres:18-alpine
+          timeout 60 bash -c 'until docker exec pg pg_isready -h 127.0.0.1 -U postgres; do sleep 1; done'
+          echo "TEST_DATABASE_URL=postgresql+psycopg://postgres:test@127.0.0.1:5432/postgres" >> "$GITHUB_ENV"
+      - run: pytest
+      - if: matrix.database == 'sqlite'
+        run: ruff check .
+      - if: matrix.database == 'sqlite'
+        name: Evaluation without cost, compared with the recorded results
+        run: python evals/run.py --check
+
+  web:
+    name: React interface
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  docker:
+    name: Docker starts with PostgreSQL
+    runs-on: ubuntu-latest
+    env:
+      DEMO_SIGN_IN: "0"
+      API_KEYS: CI:analyst:not-a-secret
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up --build --detach --wait --wait-timeout 240
+      - name: The page opens, a scan is read, and a request without a key is refused
+        run: |
+          curl --fail --silent http://127.0.0.1:8000/ | grep --quiet "Energy bill desk"
+          curl --fail --silent -H "Authorization: Bearer not-a-secret" -F file=@data/contracts/C04.pdf http://127.0.0.1:8000/api/contracts |
+            jq --exit-status '.status == "to_send" and .scanned == 2 and .hidden.PERSON == 3'
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' -H 'X-Demo-Person: Ben' http://127.0.0.1:8000/api/bills)" = 401
+      - if: failure()
+        run: docker compose logs

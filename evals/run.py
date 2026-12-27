@@ -179,6 +179,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--provider", choices=list(MODELS), default="offline")
     parser.add_argument("--yes", action="store_true", help="make the paid calls")
+    parser.add_argument("--check", action="store_true", help="fail if the free results are worse than the recorded ones")
     options = parser.parse_args()
     model = MODELS[options.provider]
     cases = [c for kind in SETS for c in TRUTH[kind]]
@@ -194,6 +195,10 @@ def main() -> None:
     hidden = {i: redaction.redact(pages, SUPPLIERS)[0] for i, pages in texts.items()}
     if options.provider == "offline":
         privacy = measure_privacy(texts, hidden)
+        recorded = json.loads((RESULTS / "privacy.json").read_text(encoding="utf-8")) if options.check else {}
+        for name, r in recorded.items():
+            if "Presidio" not in name and any(len(privacy[name][k]) > len(r[k]) for k in ("missed", "hidden_by_mistake")):
+                raise SystemExit(f"Worse than the recorded result: {name}: {privacy[name]}")
         save("privacy", privacy)
         for name, r in privacy.items():
             print(f"{name:<26} {r['still_visible']:>3} of {r['values']} still visible {r['by_type']}, {r['missed_but_marked']} of them marked, "
@@ -209,6 +214,8 @@ def main() -> None:
         result[kind] = {"right": sum(r["right"] for r in part), "of": sum(r["of"] for r in part),
                         "wrong_without_a_warning": sum(len(r.get("wrong_without_a_warning", [])) for r in part)}
     result["bills"] = measure_bills([r["terms"] for r, c in zip(rows, cases, strict=True) if c in TRUTH["samples"] and "terms" in r])
+    if options.check and (result["samples"]["right"] < result["samples"]["of"] or result["bills"]["missed"] or result["bills"]["false_alarms"]):
+        raise SystemExit(f"Worse than the recorded result: {result}")
     print(json.dumps(result, indent=1, ensure_ascii=False))
     for r in rows:
         if r["wrong"] or r.get("error"):

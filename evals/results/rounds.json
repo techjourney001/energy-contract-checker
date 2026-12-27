@@ -1,0 +1,33 @@
+{
+ "about": "The first measurement of each round, before its contracts were used to improve the rules. Presidio alone: see privacy.json.",
+ "rounds": [
+  {
+   "round": 1,
+   "values": 135,
+   "still_visible": 0,
+   "found": "8 suppliers and meter numbers were hidden by mistake",
+   "changed": "Meter numbers in groups, and company names after a comma"
+  },
+  {
+   "round": 2,
+   "values": 130,
+   "still_visible": 33,
+   "found": "Names in capital letters, names such as Joy Price, account numbers without a label",
+   "changed": "More general rules, and marks for a person"
+  },
+  {
+   "round": 3,
+   "values": 136,
+   "still_visible": 22,
+   "found": "Phone numbers with dots, address blocks, uncommon names. Only 9 of the first 23 were marked",
+   "changed": "Everything that the words of a contract do not explain is hidden"
+  },
+  {
+   "round": 4,
+   "values": 136,
+   "still_visible": 11,
+   "found": "All 11 are in a web form that was filled in with small letters",
+   "changed": "Nothing: this is the version in this repository"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+%%{init: {"flowchart": {"wrappingWidth": 420, "nodeSpacing": 45, "rankSpacing": 38}, "themeVariables": {"edgeLabelBackground": "#ffffff"}}}%%
+flowchart TB
+    pdf["Contract as PDF or scan"] --> hide["<b>On your own server:</b> read the text (PDFium, Tesseract)<br/>and hide personal data (Presidio and own rules)"]
+    hide --> look["<b>A person</b> reads the text and can hide more"]
+    look -- "only this text leaves the server" --> model["<b>AI</b> copies the terms,<br/>each with its page and quote"]
+    model --> proof["<b>Code</b> compares every value with its quote"]
+    proof --> confirm["<b>A person</b> confirms the terms, once for each contract"]
+    confirm --> rules["<b>Rules</b> calculate every bill again:<br/>readings, prices, levy and VAT"]
+    bills["Bills (CSV),<br/>meters, suppliers"] --> rules
+    rules --> approver["<b>Another person</b> approves the claim"]
+    approver --> save[("<b>One transaction:</b> decision,<br/>email in the outbox, audit log")]
+    classDef ai fill:#fdf0d5,stroke:#b7791f,color:#17242b
+    classDef code fill:#cfeaee,stroke:#0b5f6b,color:#17242b
+    classDef people fill:#dff1e6,stroke:#1c6240,color:#17242b
+    classDef plain fill:#ffffff,stroke:#89979e,color:#17242b
+    class model ai
+    class hide,proof,rules,save code
+    class look,confirm,approver people
+    class pdf,bills plain

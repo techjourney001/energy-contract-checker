@@ -5,8 +5,8 @@
   "by_type": {},
   "missed": [],
   "missed_but_marked": 0,
-  "marks_per_contract": 0.7,
-  "contract_values": 42,
+  "marks_per_contract": 1.3,
+  "contract_values": 102,
   "hidden_by_mistake": []
  },
  "samples, Presidio alone": {
@@ -368,43 +368,92 @@
   ],
   "missed_but_marked": 30,
   "marks_per_contract": 4.8,
-  "contract_values": 42,
+  "contract_values": 102,
   "hidden_by_mistake": [
    "C01: Ostrevale Energy Ltd",
+   "C01: 2025-04-01",
+   "C01: 2027-03-31",
    "C01: 9900851237710",
+   "C01: 29.18",
+   "C01: 44.91",
    "C02: TID-2025-4174",
    "C02: Tidewick Gas & Power Ltd",
+   "C02: 2025-07-01",
+   "C02: 2028-06-30",
    "C02: 9964953933243",
+   "C02: 28.51",
    "C02: 9980761831969",
+   "C02: 25.13",
    "C03: Haldemere Power Ltd",
+   "C03: 2025-10-01",
+   "C03: 2027-09-30",
    "C03: 9907560156",
+   "C03: 8.08",
+   "C03: 40.41",
    "C04: QUO-2025-4248",
    "C04: Quorvane Energy Ltd",
+   "C04: 2025-01-01",
+   "C04: 2027-12-31",
    "C04: 9966200058238",
+   "C04: 24.41",
+   "C04: 84.19",
    "C04: 9929984209650",
+   "C04: 24.23",
    "C05: Ostrevale Energy Ltd",
+   "C05: 2025-04-01",
+   "C05: 2027-03-31",
    "C05: 9958384502710",
+   "C05: 23.17",
    "C06: Tidewick Gas & Power Ltd",
+   "C06: 2025-07-01",
+   "C06: 2028-06-30",
    "C06: 9906661084900",
+   "C06: 29.27",
    "C07: Haldemere Power Ltd",
+   "C07: 2025-10-01",
+   "C07: 2027-09-30",
    "C07: 9991281691",
+   "C07: 6.14",
+   "C07: 71.84",
    "C07: 9990572711",
+   "C07: 5.94",
+   "C07: 111.77",
    "C08: QUO-2025-4396",
    "C08: Quorvane Energy Ltd",
+   "C08: 2025-09-01",
+   "C08: 2026-08-31",
    "C08: 9938494993094",
+   "C08: 29.98",
    "C09: Ostrevale Energy Ltd",
+   "C09: 2025-04-01",
+   "C09: 2027-03-31",
    "C09: 9920904241455",
+   "C09: 22.14",
    "C10: TID-2025-4470",
    "C10: Tidewick Gas & Power Ltd",
+   "C10: 2025-07-01",
+   "C10: 2028-06-30",
    "C10: 9931330103926",
+   "C10: 24.09",
    "C10: 9988088438460",
+   "C10: 23.26",
    "C10: 9995093608781",
+   "C10: 23.27",
+   "C10: 39.49",
    "C11: Haldemere Power Ltd",
+   "C11: 2025-10-01",
+   "C11: 2027-09-30",
    "C11: 9978197513",
+   "C11: 6.1",
    "C12: QUO-2025-4544",
    "C12: Quorvane Energy Ltd",
+   "C12: 2025-01-01",
+   "C12: 2027-12-31",
    "C12: 9960011262483",
-   "C12: 9946690552989"
+   "C12: 30.47",
+   "C12: 9946690552989",
+   "C12: 24.67",
+   "C12: 71.83"
   ]
  },
  "round-1, this project": {
@@ -413,8 +462,8 @@
   "by_type": {},
   "missed": [],
   "missed_but_marked": 0,
-  "marks_per_contract": 1.9,
-  "contract_values": 42,
+  "marks_per_contract": 3.6,
+  "contract_values": 102,
   "hidden_by_mistake": []
  },
  "round-1, Presidio alone": {
@@ -675,31 +724,49 @@
   ],
   "missed_but_marked": 22,
   "marks_per_contract": 6.2,
-  "contract_values": 42,
+  "contract_values": 102,
   "hidden_by_mistake": [
    "S01: Quorvane Energy Ltd",
+   "S01: 2025-04-01",
    "S02: Ostrevale Energy Ltd",
    "S02: 9918526997367",
    "S03: Tidewick Gas & Power Ltd",
+   "S03: 2025-10-01",
    "S03: 9918204349",
    "S04: HAL-2025-4248",
    "S04: Haldemere Power Ltd",
+   "S04: 2025-01-01",
    "S04: 9995807978210",
    "S05: Quorvane Energy Ltd",
+   "S05: 2025-04-01",
    "S05: 9947057727449",
    "S06: Ostrevale Energy Ltd",
    "S07: TID-2025-4359",
    "S07: Tidewick Gas & Power Ltd",
+   "S07: 2025-10-01",
+   "S07: 2027-09-30",
    "S07: 9983422558",
+   "S07: 7.06",
+   "S07: 82.01",
    "S07: 9984816277",
+   "S07: 8.35",
+   "S07: 128.91",
    "S08: Haldemere Power Ltd",
+   "S08: 2025-09-01",
+   "S08: 2026-08-31",
    "S08: 9942663394303",
+   "S08: 22.57",
    "S09: Quorvane Energy Ltd",
+   "S09: 2025-04-01",
+   "S09: 2027-03-31",
    "S09: 9950673859081",
+   "S09: 23.45",
    "S10: Ostrevale Energy Ltd",
    "S11: Tidewick Gas & Power Ltd",
+   "S11: 2025-10-01",
    "S11: 9901453071",
    "S12: Haldemere Power Ltd",
+   "S12: 2025-01-01",
    "S12: 9915688393519"
   ]
  },
@@ -710,7 +777,7 @@
   "missed": [],
   "missed_but_marked": 0,
   "marks_per_contract": 5.2,
-  "contract_values": 42,
+  "contract_values": 102,
   "hidden_by_mistake": []
  },
  "round-2, Presidio alone": {
@@ -961,99 +1028,99 @@
   ],
   "missed_but_marked": 35,
   "marks_per_contract": 10.6,
-  "contract_values": 42,
+  "contract_values": 102,
   "hidden_by_mistake": [
    "U01: Quorvane Energy Ltd",
+   "U01: 2025-04-01",
+   "U01: 2027-03-31",
    "U01: 9947774466519",
+   "U01: 24.94",
+   "U01: 94.53",
    "U02: Ostrevale Energy Ltd",
+   "U02: 2025-07-01",
+   "U02: 2028-06-30",
    "U02: 9930604946573",
+   "U02: 26.54",
    "U02: 9995150695430",
+   "U02: 23.32",
    "U03: Tidewick Gas & Power Ltd",
+   "U03: 2025-10-01",
+   "U03: 2027-09-30",
    "U03: 9927384954",
+   "U03: 106.75",
    "U04: Haldemere Power Ltd",
+   "U04: 2025-01-01",
+   "U04: 2027-12-31",
    "U04: 9987396601259",
+   "U04: 25.44",
    "U04: 9953825904596",
+   "U04: 26.28",
    "U05: Quorvane Energy Ltd",
+   "U05: 2025-04-01",
+   "U05: 2027-03-31",
    "U05: 9994457891918",
+   "U05: 103.21",
    "U06: Ostrevale Energy Ltd",
+   "U06: 2025-07-01",
+   "U06: 2028-06-30",
    "U06: 9922440897095",
+   "U06: 29.8",
    "U07: Tidewick Gas & Power Ltd",
+   "U07: 2025-10-01",
+   "U07: 2027-09-30",
    "U07: 9905349972",
+   "U07: 77.53",
    "U07: 9928683406",
+   "U07: 47.85",
    "U08: Haldemere Power Ltd",
+   "U08: 2025-09-01",
+   "U08: 2026-08-31",
    "U08: 9957345417817",
+   "U08: 26.39",
    "U09: Quorvane Energy Ltd",
+   "U09: 2025-04-01",
+   "U09: 2027-03-31",
    "U09: 9936104567075",
+   "U09: 28.82",
+   "U09: 92.39",
    "U10: Ostrevale Energy Ltd",
+   "U10: 2025-07-01",
+   "U10: 2028-06-30",
    "U10: 9968352066802",
+   "U10: 27.67",
    "U10: 9999347655490",
+   "U10: 22.86",
    "U10: 9989764543218",
+   "U10: 27.65",
    "U11: Tidewick Gas & Power Ltd",
+   "U11: 2025-10-01",
+   "U11: 2027-09-30",
    "U11: 9979162579",
+   "U11: 91.72",
    "U12: Haldemere Power Ltd",
+   "U12: 2025-01-01",
+   "U12: 2027-12-31",
    "U12: 9931227160430",
-   "U12: 9941514749623"
+   "U12: 26.5",
+   "U12: 9941514749623",
+   "U12: 28.69"
   ]
  },
  "round-3, this project": {
   "values": 136,
-  "still_visible": 8,
-  "by_type": {
-   "BIRTH_DATE": 1,
-   "PERSON": 7
-  },
-  "missed": [
-   {
-    "contract": "V02",
-    "type": "BIRTH_DATE",
-    "text": "25 July 1958"
-   },
-   {
-    "contract": "V03",
-    "type": "PERSON",
-    "text": "April Winters"
-   },
-   {
-    "contract": "V05",
-    "type": "PERSON",
-    "text": "April Winters"
-   },
-   {
-    "contract": "V06",
-    "type": "PERSON",
-    "text": "Rhys ap Gwilym"
-   },
-   {
-    "contract": "V07",
-    "type": "PERSON",
-    "text": "Bill Sharpe"
-   },
-   {
-    "contract": "V09",
-    "type": "PERSON",
-    "text": "Bill Sharpe"
-   },
-   {
-    "contract": "V09",
-    "type": "PERSON",
-    "text": "April Winters"
-   },
-   {
-    "contract": "V10",
-    "type": "PERSON",
-    "text": "Lucia de Souza"
-   }
-  ],
-  "missed_but_marked": 2,
-  "marks_per_contract": 1.2,
-  "contract_values": 42,
+  "still_visible": 0,
+  "by_type": {},
+  "missed": [],
+  "missed_but_marked": 0,
+  "marks_per_contract": 2.1,
+  "contract_values": 102,
   "hidden_by_mistake": []
  },
  "round-3, Presidio alone": {
   "values": 136,
-  "still_visible": 54,
+  "still_visible": 53,
   "by_type": {
-   "PERSON": 14,
+   "PERSON": 13,
    "EMAIL": 5,
    "ADDRESS": 23,
    "BANK": 12
@@ -1173,11 +1240,6 @@
     "contract": "V05",
     "type": "BANK",
     "text": "00-00-66"
-   },
-   {
-    "contract": "V06",
-    "type": "PERSON",
-    "text": "Rhys ap Gwilym"
    },
    {
     "contract": "V06",
@@ -1332,41 +1394,542 @@
   ],
   "missed_but_marked": 34,
   "marks_per_contract": 6.6,
-  "contract_values": 42,
+  "contract_values": 102,
   "hidden_by_mistake": [
    "V01: Quorvane Energy Ltd",
+   "V01: 2025-04-01",
+   "V01: 2027-03-31",
    "V01: 9970970063881",
+   "V01: 25.39",
    "V02: Ostrevale Energy Ltd",
+   "V02: 2025-07-01",
+   "V02: 2028-06-30",
    "V02: 9912219977128",
+   "V02: 27.88",
+   "V02: 136.32",
    "V02: 9905963523589",
+   "V02: 28.7",
+   "V02: 40.33",
    "V03: TID-2025-4211",
    "V03: Tidewick Gas & Power Ltd",
+   "V03: 2025-10-01",
+   "V03: 2027-09-30",
    "V03: 9957930411",
+   "V03: 6.1",
+   "V03: 54.61",
    "V04: Haldemere Power Ltd",
+   "V04: 2025-01-01",
+   "V04: 2027-12-31",
    "V04: 9940068741866",
+   "V04: 28.54",
+   "V04: 71.13",
    "V04: 9934943932874",
+   "V04: 28.84",
+   "V04: 111.87",
    "V05: QUO-2025-4285",
    "V05: Quorvane Energy Ltd",
+   "V05: 2025-04-01",
+   "V05: 2027-03-31",
    "V05: 9967324131682",
+   "V05: 27.36",
    "V06: Ostrevale Energy Ltd",
+   "V06: 2025-07-01",
+   "V06: 2028-06-30",
    "V06: 9999741909017",
+   "V06: 29.47",
+   "V06: 113.16",
    "V07: TID-2025-4359",
    "V07: Tidewick Gas & Power Ltd",
+   "V07: 2025-10-01",
+   "V07: 2027-09-30",
    "V07: 9989463349",
+   "V07: 6.23",
+   "V07: 123.74",
    "V07: 9962181615",
+   "V07: 8.25",
+   "V07: 87.8",
    "V08: Haldemere Power Ltd",
+   "V08: 2025-09-01",
+   "V08: 2026-08-31",
    "V08: 9974154913621",
+   "V08: 26.6",
+   "V08: 119.5",
    "V09: Quorvane Energy Ltd",
+   "V09: 2025-04-01",
+   "V09: 2027-03-31",
    "V09: 9995906348391",
+   "V09: 27.21",
    "V10: Ostrevale Energy Ltd",
+   "V10: 2025-07-01",
+   "V10: 2028-06-30",
    "V10: 9960972375933",
+   "V10: 30.6",
+   "V10: 133.19",
    "V10: 9900742531404",
+   "V10: 24.46",
+   "V10: 61.92",
    "V10: 9914259514700",
+   "V10: 27.82",
+   "V10: 62.0",
    "V11: Tidewick Gas & Power Ltd",
+   "V11: 2025-10-01",
+   "V11: 2027-09-30",
    "V11: 9941417289",
+   "V11: 7.77",
+   "V11: 77.82",
    "V12: Haldemere Power Ltd",
+   "V12: 2025-01-01",
+   "V12: 2027-12-31",
    "V12: 9933676785319",
-   "V12: 9953918374930"
+   "V12: 28.43",
+   "V12: 127.45",
+   "V12: 9953918374930",
+   "V12: 22.91",
+   "V12: 80.32"
+  ]
+ },
+ "round-4, this project": {
+  "values": 136,
+  "still_visible": 11,
+  "by_type": {
+   "PERSON": 4,
+   "ADDRESS": 7
+  },
+  "missed": [
+   {
+    "contract": "W02",
+    "type": "PERSON",
+    "text": "jin park"
+   },
+   {
+    "contract": "W02",
+    "type": "ADDRESS",
+    "text": "77 northgate, aldermoor, xq13 2bq"
+   },
+   {
+    "contract": "W04",
+    "type": "ADDRESS",
+    "text": "6 dovecote, west tolland, xq13 4dw"
+   },
+   {
+    "contract": "W06",
+    "type": "PERSON",
+    "text": "sipho dlamini"
+   },
+   {
+    "contract": "W06",
+    "type": "ADDRESS",
+    "text": "unit 9, riverside trading estate, porthcarrow, xq26 5fx"
+   },
+   {
+    "contract": "W06",
+    "type": "ADDRESS",
+    "text": "Unit 9, Riverside Trading Estate, Hexley, XQ5 2DT"
+   },
+   {
+    "contract": "W08",
+    "type": "ADDRESS",
+    "text": "kiln cottage, hexley, xq9 3dq"
+   },
+   {
+    "contract": "W08",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, Aldermoor, XQ19 1EU"
+   },
+   {
+    "contract": "W10",
+    "type": "PERSON",
+    "text": "piotr zawadzki"
+   },
+   {
+    "contract": "W12",
+    "type": "PERSON",
+    "text": "sipho dlamini"
+   },
+   {
+    "contract": "W12",
+    "type": "ADDRESS",
+    "text": "kiln cottage, hexley, xq29 8gt"
+   }
+  ],
+  "missed_but_marked": 0,
+  "marks_per_contract": 4.8,
+  "contract_values": 102,
+  "hidden_by_mistake": []
+ },
+ "round-4, Presidio alone": {
+  "values": 136,
+  "still_visible": 54,
+  "by_type": {
+   "PERSON": 12,
+   "ADDRESS": 23,
+   "BANK": 12,
+   "EMAIL": 7
+  },
+  "missed": [
+   {
+    "contract": "W01",
+    "type": "PERSON",
+    "text": "Una McAllister"
+   },
+   {
+    "contract": "W01",
+    "type": "ADDRESS",
+    "text": "6 Dovecote, West Tolland, XQ13 7LY"
+   },
+   {
+    "contract": "W01",
+    "type": "ADDRESS",
+    "text": "6 Dovecote, Porthcarrow, XQ6 7NT"
+   },
+   {
+    "contract": "W01",
+    "type": "BANK",
+    "text": "00-00-53"
+   },
+   {
+    "contract": "W02",
+    "type": "PERSON",
+    "text": "Sipho Dlamini"
+   },
+   {
+    "contract": "W02",
+    "type": "EMAIL",
+    "text": "sipho.dlamini@ostrevale.example"
+   },
+   {
+    "contract": "W02",
+    "type": "ADDRESS",
+    "text": "77 northgate, aldermoor, xq13 2bq"
+   },
+   {
+    "contract": "W02",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, West Tolland, XQ16 5JP"
+   },
+   {
+    "contract": "W02",
+    "type": "BANK",
+    "text": "00-00-43"
+   },
+   {
+    "contract": "W03",
+    "type": "ADDRESS",
+    "text": "77 Northgate, Porthcarrow, XQ26 8EX"
+   },
+   {
+    "contract": "W03",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, West Tolland, XQ18 6EU"
+   },
+   {
+    "contract": "W03",
+    "type": "BANK",
+    "text": "00-00-16"
+   },
+   {
+    "contract": "W04",
+    "type": "PERSON",
+    "text": "leo bright"
+   },
+   {
+    "contract": "W04",
+    "type": "ADDRESS",
+    "text": "6 dovecote, west tolland, xq13 4dw"
+   },
+   {
+    "contract": "W04",
+    "type": "ADDRESS",
+    "text": "Unit 9, Riverside Trading Estate, West Tolland, XQ8 9GU"
+   },
+   {
+    "contract": "W04",
+    "type": "BANK",
+    "text": "00-00-45"
+   },
+   {
+    "contract": "W05",
+    "type": "ADDRESS",
+    "text": "118b Victoria Parade, West Tolland, XQ24 7NT"
+   },
+   {
+    "contract": "W05",
+    "type": "ADDRESS",
+    "text": "6 Dovecote, Aldermoor, XQ23 8GT"
+   },
+   {
+    "contract": "W05",
+    "type": "BANK",
+    "text": "00-00-34"
+   },
+   {
+    "contract": "W06",
+    "type": "PERSON",
+    "text": "Tamsin Hale"
+   },
+   {
+    "contract": "W06",
+    "type": "EMAIL",
+    "text": "tamsin.hale@ostrevale.example"
+   },
+   {
+    "contract": "W06",
+    "type": "ADDRESS",
+    "text": "unit 9, riverside trading estate, porthcarrow, xq26 5fx"
+   },
+   {
+    "contract": "W06",
+    "type": "ADDRESS",
+    "text": "Unit 9, Riverside Trading Estate, Hexley, XQ5 2DT"
+   },
+   {
+    "contract": "W06",
+    "type": "BANK",
+    "text": "00-00-15"
+   },
+   {
+    "contract": "W07",
+    "type": "PERSON",
+    "text": "Tamsin Hale"
+   },
+   {
+    "contract": "W07",
+    "type": "EMAIL",
+    "text": "tamsin.hale@tidewick.example"
+   },
+   {
+    "contract": "W07",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, West Tolland, XQ21 6HT"
+   },
+   {
+    "contract": "W07",
+    "type": "ADDRESS",
+    "text": "77 Northgate, Aldermoor, XQ13 8BZ"
+   },
+   {
+    "contract": "W07",
+    "type": "BANK",
+    "text": "00-00-72"
+   },
+   {
+    "contract": "W08",
+    "type": "ADDRESS",
+    "text": "kiln cottage, hexley, xq9 3dq"
+   },
+   {
+    "contract": "W08",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, Aldermoor, XQ19 1EU"
+   },
+   {
+    "contract": "W08",
+    "type": "BANK",
+    "text": "00-00-45"
+   },
+   {
+    "contract": "W09",
+    "type": "PERSON",
+    "text": "Piotr Zawadzki"
+   },
+   {
+    "contract": "W09",
+    "type": "PERSON",
+    "text": "Tamsin Hale"
+   },
+   {
+    "contract": "W09",
+    "type": "EMAIL",
+    "text": "tamsin.hale@quorvane.example"
+   },
+   {
+    "contract": "W09",
+    "type": "ADDRESS",
+    "text": "Kiln Cottage, Porthcarrow, XQ26 5BZ"
+   },
+   {
+    "contract": "W09",
+    "type": "ADDRESS",
+    "text": "Unit 9, Riverside Trading Estate, Aldermoor, XQ28 3FW"
+   },
+   {
+    "contract": "W09",
+    "type": "BANK",
+    "text": "00-00-49"
+   },
+   {
+    "contract": "W10",
+    "type": "PERSON",
+    "text": "frances oakes"
+   },
+   {
+    "contract": "W10",
+    "type": "EMAIL",
+    "text": "frances.oakes@fennimoor.example"
+   },
+   {
+    "contract": "W10",
+    "type": "ADDRESS",
+    "text": "77 Northgate, West Tolland, XQ4 9GP"
+   },
+   {
+    "contract": "W10",
+    "type": "BANK",
+    "text": "00-00-55"
+   },
+   {
+    "contract": "W11",
+    "type": "PERSON",
+    "text": "Una McAllister"
+   },
+   {
+    "contract": "W11",
+    "type": "PERSON",
+    "text": "Tamsin Hale"
+   },
+   {
+    "contract": "W11",
+    "type": "EMAIL",
+    "text": "tamsin.hale@tidewick.example"
+   },
+   {
+    "contract": "W11",
+    "type": "ADDRESS",
+    "text": "77 Northgate, Aldermoor, XQ6 9EZ"
+   },
+   {
+    "contract": "W11",
+    "type": "ADDRESS",
+    "text": "77 Northgate, Hexley, XQ16 1EU"
+   },
+   {
+    "contract": "W11",
+    "type": "BANK",
+    "text": "00-00-96"
+   },
+   {
+    "contract": "W12",
+    "type": "PERSON",
+    "text": "Frances Oakes"
+   },
+   {
+    "contract": "W12",
+    "type": "PERSON",
+    "text": "sipho dlamini"
+   },
+   {
+    "contract": "W12",
+    "type": "EMAIL",
+    "text": "frances.oakes@haldemere.example"
+   },
+   {
+    "contract": "W12",
+    "type": "ADDRESS",
+    "text": "kiln cottage, hexley, xq29 8gt"
+   },
+   {
+    "contract": "W12",
+    "type": "ADDRESS",
+    "text": "6 Dovecote, Hexley, XQ2 3EZ"
+   },
+   {
+    "contract": "W12",
+    "type": "BANK",
+    "text": "00-00-73"
+   }
+  ],
+  "missed_but_marked": 16,
+  "marks_per_contract": 6.2,
+  "contract_values": 102,
+  "hidden_by_mistake": [
+   "W01: Quorvane Energy Ltd",
+   "W01: 2025-04-01",
+   "W01: 2027-03-31",
+   "W01: 9997549878940",
+   "W01: 28.25",
+   "W02: OST-2025-4174",
+   "W02: Ostrevale Energy Ltd",
+   "W02: 2025-07-01",
+   "W02: 2028-06-30",
+   "W02: 9905148239406",
+   "W02: 27.88",
+   "W02: 41.69",
+   "W02: 9944371627850",
+   "W02: 22.77",
+   "W02: 92.91",
+   "W03: TID-2025-4211",
+   "W03: Tidewick Gas & Power Ltd",
+   "W03: 2025-10-01",
+   "W03: 2027-09-30",
+   "W03: 9945536057",
+   "W03: 7.65",
+   "W04: Haldemere Power Ltd",
+   "W04: 2025-01-01",
+   "W04: 2027-12-31",
+   "W04: 9968618178514",
+   "W04: 28.94",
+   "W04: 84.13",
+   "W04: 9993197703907",
+   "W04: 28.1",
+   "W04: 67.89",
+   "W05: Quorvane Energy Ltd",
+   "W05: 2025-04-01",
+   "W05: 2027-03-31",
+   "W05: 9914525745882",
+   "W05: 28.07",
+   "W06: Ostrevale Energy Ltd",
+   "W06: 2025-07-01",
+   "W06: 2028-06-30",
+   "W06: 9976996069528",
+   "W06: 24.77",
+   "W06: 134.76",
+   "W07: TID-2025-4359",
+   "W07: Tidewick Gas & Power Ltd",
+   "W07: 2025-10-01",
+   "W07: 2027-09-30",
+   "W07: 9993627669",
+   "W07: 6.48",
+   "W07: 9994145401",
+   "W07: 6.6",
+   "W08: HAL-2025-4396",
+   "W08: Haldemere Power Ltd",
+   "W08: 2025-09-01",
+   "W08: 2026-08-31",
+   "W08: 9958847130962",
+   "W08: 30.13",
+   "W08: 64.55",
+   "W09: Quorvane Energy Ltd",
+   "W09: 2025-04-01",
+   "W09: 2027-03-31",
+   "W09: 9906415740355",
+   "W09: 23.29",
+   "W10: Ostrevale Energy Ltd",
+   "W10: 2025-07-01",
+   "W10: 2028-06-30",
+   "W10: 9992882840811",
+   "W10: 26.5",
+   "W10: 63.53",
+   "W10: 9994090803860",
+   "W10: 27.48",
+   "W10: 47.97",
+   "W10: 9937723363331",
+   "W10: 27.72",
+   "W10: 108.73",
+   "W11: Tidewick Gas & Power Ltd",
+   "W11: 2025-10-01",
+   "W11: 2027-09-30",
+   "W11: 9917533285",
+   "W11: 6.94",
+   "W12: HAL-2025-4544",
+   "W12: Haldemere Power Ltd",
+   "W12: 2025-01-01",
+   "W12: 2027-12-31",
+   "W12: 9965873807860",
+   "W12: 23.64",
+   "W12: 138.16",
+   "W12: 9968219265167",
+   "W12: 24.56",
+   "W12: 136.18"
   ]
  }
 }
