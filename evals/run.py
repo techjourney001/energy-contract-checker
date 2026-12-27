@@ -4,7 +4,7 @@
     python evals/run.py --provider openai                # shows the estimated cost and stops
     python evals/run.py --provider openai --yes          # makes the paid calls
 
-The 12 contracts in evals/unseen were written after the last change of the rules. They have other names, wording and layouts.
+The contracts of each round were written after the last change of the rules. They have other names, wording and layouts.
 """
 from __future__ import annotations
 
@@ -48,9 +48,19 @@ def visible(item: dict, text: str) -> bool:
     if item["type"] == "PERSON":
         return any(re.search(rf"(?<!\w){re.escape(part)}(?!\w)", text) for part in item["text"].split())
     if item["type"] == "ADDRESS":
-        *street, _town, postcode = item["text"].split(", ")
+        *street, _town, postcode = re.split(r", |\n", item["text"])
         return any(plain(part) in plain(text) for part in (*street, postcode))
     return False
+
+
+def marks(pages: list[str]) -> list[str]:
+    return [word for page in pages for word in redaction.suspects(page)]
+
+
+def marked(item: dict, pages: list[str]) -> bool:
+    """Whether the person who releases the text gets a mark on the value, or on a part of it."""
+    parts = [plain(p) for p in ([item["text"]] if item["type"] == "BANK" else re.split(r"[ ,]+", item["text"]))]
+    return any(p in plain(word) for word in marks(pages) for p in parts if len(p) > 1)
 
 
 def presidio_alone(pages: list[str]) -> list[str]:
@@ -74,6 +84,8 @@ def measure_privacy(texts: dict[str, list[str]], hidden: dict[str, list[str]]) -
             lost = [f"{i}: {v}" for i, v in needed if plain(v) in plain(" ".join(texts[i])) and plain(v) not in plain(" ".join(outputs[i]))]
             result[f"{kind}, {name}"] = {"values": sum(len(c["personal"]) for c in cases), "still_visible": len(missed),
                                          "by_type": dict(Counter(m["type"] for m in missed)), "missed": missed,
+                                         "missed_but_marked": sum(marked(m, outputs[m["contract"]]) for m in missed),
+                                         "marks_per_contract": round(statistics.mean(len(marks(outputs[c["id"]])) for c in cases), 1),
                                          "contract_values": len(needed), "hidden_by_mistake": lost}
     return result
 
@@ -168,7 +180,8 @@ def main() -> None:
         privacy = measure_privacy(texts, hidden)
         save("privacy", privacy)
         for name, r in privacy.items():
-            print(f"{name:<26} {r['still_visible']:>3} of {r['values']} still visible {r['by_type']}, hidden by mistake: {r['hidden_by_mistake']}")
+            print(f"{name:<26} {r['still_visible']:>3} of {r['values']} still visible {r['by_type']}, {r['missed_but_marked']} of them marked, "
+                  f"{r['marks_per_contract']} marks per contract, {len(r['hidden_by_mistake'])} hidden by mistake")
     with ThreadPoolExecutor(6) as pool:
         rows = list(pool.map(lambda c: read_contract(c, hidden[c["id"]], get_model(options.provider)), cases))
     if options.provider == "offline":

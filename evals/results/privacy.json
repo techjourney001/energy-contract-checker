@@ -4,6 +4,8 @@
   "still_visible": 0,
   "by_type": {},
   "missed": [],
+  "missed_but_marked": 0,
+  "marks_per_contract": 0.1,
   "contract_values": 42,
   "hidden_by_mistake": []
  },
@@ -364,6 +366,8 @@
     "text": "00-00-12"
    }
   ],
+  "missed_but_marked": 28,
+  "marks_per_contract": 3.6,
   "contract_values": 42,
   "hidden_by_mistake": [
    "C01: Ostrevale Energy Ltd",
@@ -403,15 +407,17 @@
    "C12: 9946690552989"
   ]
  },
- "second, this project": {
+ "round-1, this project": {
   "values": 135,
   "still_visible": 0,
   "by_type": {},
   "missed": [],
+  "missed_but_marked": 0,
+  "marks_per_contract": 1.6,
   "contract_values": 42,
   "hidden_by_mistake": []
  },
- "second, Presidio alone": {
+ "round-1, Presidio alone": {
   "values": 135,
   "still_visible": 49,
   "by_type": {
@@ -667,30 +673,344 @@
     "text": "00-00-44"
    }
   ],
+  "missed_but_marked": 22,
+  "marks_per_contract": 3.9,
   "contract_values": 42,
   "hidden_by_mistake": [
    "S01: Quorvane Energy Ltd",
    "S02: Ostrevale Energy Ltd",
+   "S02: 9918526997367",
    "S03: Tidewick Gas & Power Ltd",
-   "S03: 9992131986",
+   "S03: 9918204349",
    "S04: HAL-2025-4248",
    "S04: Haldemere Power Ltd",
+   "S04: 9995807978210",
    "S05: Quorvane Energy Ltd",
+   "S05: 9947057727449",
    "S06: Ostrevale Energy Ltd",
    "S07: TID-2025-4359",
    "S07: Tidewick Gas & Power Ltd",
-   "S07: 9921013283",
-   "S07: 9945746580",
+   "S07: 9983422558",
+   "S07: 9984816277",
    "S08: Haldemere Power Ltd",
-   "S08: 9969100418987",
+   "S08: 9942663394303",
    "S09: Quorvane Energy Ltd",
-   "S09: 9986059832273",
+   "S09: 9950673859081",
    "S10: Ostrevale Energy Ltd",
-   "S10: 9957779170999",
    "S11: Tidewick Gas & Power Ltd",
-   "S11: 9988584612",
+   "S11: 9901453071",
    "S12: Haldemere Power Ltd",
-   "S12: 9911656478491"
+   "S12: 9915688393519"
+  ]
+ },
+ "round-2, this project": {
+  "values": 130,
+  "still_visible": 3,
+  "by_type": {
+   "PERSON": 3
+  },
+  "missed": [
+   {
+    "contract": "U05",
+    "type": "PERSON",
+    "text": "ANIL DESHMUKH"
+   },
+   {
+    "contract": "U08",
+    "type": "PERSON",
+    "text": "Anil Deshmukh"
+   },
+   {
+    "contract": "U11",
+    "type": "PERSON",
+    "text": "TUNDE BAKARE"
+   }
+  ],
+  "missed_but_marked": 3,
+  "marks_per_contract": 1.6,
+  "contract_values": 42,
+  "hidden_by_mistake": []
+ },
+ "round-2, Presidio alone": {
+  "values": 130,
+  "still_visible": 47,
+  "by_type": {
+   "PERSON": 14,
+   "ADDRESS": 23,
+   "EMAIL": 4,
+   "BANK": 6
+  },
+  "missed": [
+   {
+    "contract": "U01",
+    "type": "PERSON",
+    "text": "GRACE SUMMERS"
+   },
+   {
+    "contract": "U01",
+    "type": "PERSON",
+    "text": "JOY PRICE"
+   },
+   {
+    "contract": "U01",
+    "type": "ADDRESS",
+    "text": "19 SALTMARSH, WEXBOURNE, XQ2 3EU"
+   },
+   {
+    "contract": "U01",
+    "type": "ADDRESS",
+    "text": "3 St Oswin's Quay, Tarrant Regis, XQ27 3DY"
+   },
+   {
+    "contract": "U02",
+    "type": "PERSON",
+    "text": "Yusuf Karim"
+   },
+   {
+    "contract": "U02",
+    "type": "PERSON",
+    "text": "Anil Deshmukh"
+   },
+   {
+    "contract": "U02",
+    "type": "EMAIL",
+    "text": "yusuf.karim@fennimoor.example"
+   },
+   {
+    "contract": "U02",
+    "type": "ADDRESS",
+    "text": "Unit 7B, Tannery Business Park, Long Hallam, XQ17 2BW"
+   },
+   {
+    "contract": "U02",
+    "type": "ADDRESS",
+    "text": "The Granary, Nether Lees, Long Hallam, XQ16 4FP"
+   },
+   {
+    "contract": "U02",
+    "type": "BANK",
+    "text": "00-00-49"
+   },
+   {
+    "contract": "U03",
+    "type": "PERSON",
+    "text": "YUSUF KARIM"
+   },
+   {
+    "contract": "U03",
+    "type": "EMAIL",
+    "text": "yusuf.karim@fennimoor.example"
+   },
+   {
+    "contract": "U03",
+    "type": "ADDRESS",
+    "text": "63 CEDAR MOUNT, TARRANT REGIS, XQ13 8JP"
+   },
+   {
+    "contract": "U03",
+    "type": "ADDRESS",
+    "text": "The Granary, Nether Lees, Tarrant Regis, XQ6 5DS"
+   },
+   {
+    "contract": "U04",
+    "type": "PERSON",
+    "text": "Xin Yi Lau"
+   },
+   {
+    "contract": "U04",
+    "type": "PERSON",
+    "text": "Anil Deshmukh"
+   },
+   {
+    "contract": "U04",
+    "type": "ADDRESS",
+    "text": "The Granary, Nether Lees, Tarrant Regis, XQ17 1HT"
+   },
+   {
+    "contract": "U04",
+    "type": "ADDRESS",
+    "text": "The Granary, Nether Lees, Long Hallam, XQ24 7EY"
+   },
+   {
+    "contract": "U04",
+    "type": "BANK",
+    "text": "00-00-98"
+   },
+   {
+    "contract": "U05",
+    "type": "PERSON",
+    "text": "SAOIRSE NI BHRIAIN"
+   },
+   {
+    "contract": "U05",
+    "type": "ADDRESS",
+    "text": "63 CEDAR MOUNT, LONG HALLAM, XQ20 7NP"
+   },
+   {
+    "contract": "U05",
+    "type": "ADDRESS",
+    "text": "240 London Rd, Long Hallam, XQ3 1FX"
+   },
+   {
+    "contract": "U06",
+    "type": "PERSON",
+    "text": "Grace Summers"
+   },
+   {
+    "contract": "U06",
+    "type": "PERSON",
+    "text": "Xin Yi Lau"
+   },
+   {
+    "contract": "U06",
+    "type": "ADDRESS",
+    "text": "63 Cedar Mount, Wexbourne, XQ29 1DP"
+   },
+   {
+    "contract": "U06",
+    "type": "ADDRESS",
+    "text": "63 Cedar Mount, Inverbrae, XQ4 2DT"
+   },
+   {
+    "contract": "U06",
+    "type": "BANK",
+    "text": "00-00-13"
+   },
+   {
+    "contract": "U07",
+    "type": "PERSON",
+    "text": "MARK FIELD"
+   },
+   {
+    "contract": "U07",
+    "type": "ADDRESS",
+    "text": "3 ST OSWIN'S QUAY, LONG HALLAM, XQ26 8DR"
+   },
+   {
+    "contract": "U07",
+    "type": "ADDRESS",
+    "text": "19 Saltmarsh, Tarrant Regis, XQ25 7LR"
+   },
+   {
+    "contract": "U08",
+    "type": "PERSON",
+    "text": "Pawel Zielinski"
+   },
+   {
+    "contract": "U08",
+    "type": "EMAIL",
+    "text": "pawel.zielinski@fennimoor.example"
+   },
+   {
+    "contract": "U08",
+    "type": "ADDRESS",
+    "text": "19 Saltmarsh, Inverbrae, XQ11 9GU"
+   },
+   {
+    "contract": "U08",
+    "type": "ADDRESS",
+    "text": "63 Cedar Mount, Inverbrae, XQ7 2BP"
+   },
+   {
+    "contract": "U08",
+    "type": "BANK",
+    "text": "00-00-25"
+   },
+   {
+    "contract": "U09",
+    "type": "ADDRESS",
+    "text": "63 CEDAR MOUNT, WEXBOURNE, XQ19 5JX"
+   },
+   {
+    "contract": "U09",
+    "type": "ADDRESS",
+    "text": "63 Cedar Mount, Inverbrae, XQ26 9NU"
+   },
+   {
+    "contract": "U10",
+    "type": "ADDRESS",
+    "text": "3 St Oswin's Quay, Inverbrae, XQ4 3NY"
+   },
+   {
+    "contract": "U10",
+    "type": "ADDRESS",
+    "text": "Unit 7B, Tannery Business Park, Long Hallam, XQ16 2HP"
+   },
+   {
+    "contract": "U10",
+    "type": "BANK",
+    "text": "00-00-26"
+   },
+   {
+    "contract": "U11",
+    "type": "PERSON",
+    "text": "SAOIRSE NI BHRIAIN"
+   },
+   {
+    "contract": "U11",
+    "type": "ADDRESS",
+    "text": "UNIT 7B, TANNERY BUSINESS PARK, LONG HALLAM, XQ8 7AW"
+   },
+   {
+    "contract": "U11",
+    "type": "ADDRESS",
+    "text": "The Granary, Nether Lees, Wexbourne, XQ17 3FX"
+   },
+   {
+    "contract": "U12",
+    "type": "PERSON",
+    "text": "Pawel Zielinski"
+   },
+   {
+    "contract": "U12",
+    "type": "EMAIL",
+    "text": "pawel.zielinski@haldemere.example"
+   },
+   {
+    "contract": "U12",
+    "type": "ADDRESS",
+    "text": "3 St Oswin's Quay, Wexbourne, XQ22 4AY"
+   },
+   {
+    "contract": "U12",
+    "type": "BANK",
+    "text": "00-00-62"
+   }
+  ],
+  "missed_but_marked": 35,
+  "marks_per_contract": 6.2,
+  "contract_values": 42,
+  "hidden_by_mistake": [
+   "U01: Quorvane Energy Ltd",
+   "U01: 9947774466519",
+   "U02: Ostrevale Energy Ltd",
+   "U02: 9930604946573",
+   "U02: 9995150695430",
+   "U03: Tidewick Gas & Power Ltd",
+   "U03: 9927384954",
+   "U04: Haldemere Power Ltd",
+   "U04: 9987396601259",
+   "U04: 9953825904596",
+   "U05: Quorvane Energy Ltd",
+   "U05: 9994457891918",
+   "U06: Ostrevale Energy Ltd",
+   "U06: 9922440897095",
+   "U07: Tidewick Gas & Power Ltd",
+   "U07: 9905349972",
+   "U07: 9928683406",
+   "U08: Haldemere Power Ltd",
+   "U08: 9957345417817",
+   "U09: Quorvane Energy Ltd",
+   "U09: 9936104567075",
+   "U10: Ostrevale Energy Ltd",
+   "U10: 9968352066802",
+   "U10: 9999347655490",
+   "U10: 9989764543218",
+   "U11: Tidewick Gas & Power Ltd",
+   "U11: 9979162579",
+   "U12: Haldemere Power Ltd",
+   "U12: 9931227160430",
+   "U12: 9941514749623"
   ]
  }
 }

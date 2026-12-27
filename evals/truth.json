@@ -1005,10 +1005,10 @@
    "amount": null
   }
  },
- "second": [
+ "round-1": [
   {
    "id": "S01",
-   "file": "evals/second/S01.pdf",
+   "file": "evals/round-1/S01.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1067,16 +1067,16 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9904920611070",
-      "unit_rate": "29.87",
-      "standing_charge": "137.77"
+      "meter_number": "9948849639067",
+      "unit_rate": "22.78",
+      "standing_charge": "47.10"
      }
     ]
    }
   },
   {
    "id": "S02",
-   "file": "evals/second/S02.pdf",
+   "file": "evals/round-1/S02.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1136,24 +1136,24 @@
     "start_date": "2025-07-01",
     "end_date": "2028-06-30",
     "micro_business": true,
-    "notice_days": 90,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9947447859405",
-      "unit_rate": "27.20",
-      "standing_charge": "139.50"
+      "meter_number": "9918526997367",
+      "unit_rate": "23.22",
+      "standing_charge": "64.05"
      },
      {
-      "meter_number": "9920979213807",
-      "unit_rate": "24.75",
-      "standing_charge": "62.00"
+      "meter_number": "9906933297137",
+      "unit_rate": "23.28",
+      "standing_charge": "76.68"
      }
     ]
    }
   },
   {
    "id": "S03",
-   "file": "evals/second/S03.pdf",
+   "file": "evals/round-1/S03.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1212,16 +1212,16 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9992131986",
-      "unit_rate": "7.06",
-      "standing_charge": "103.64"
+      "meter_number": "9918204349",
+      "unit_rate": "6.31",
+      "standing_charge": "90.56"
      }
     ]
    }
   },
   {
    "id": "S04",
-   "file": "evals/second/S04.pdf",
+   "file": "evals/round-1/S04.pdf",
    "scan": true,
    "layout": "D",
    "personal": [
@@ -1277,24 +1277,24 @@
     "start_date": "2025-01-01",
     "end_date": "2027-12-31",
     "micro_business": false,
-    "notice_days": 30,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9913944427275",
-      "unit_rate": "28.19",
-      "standing_charge": "40.85"
+      "meter_number": "9995807978210",
+      "unit_rate": "23.77",
+      "standing_charge": "113.66"
      },
      {
-      "meter_number": "9959505242133",
-      "unit_rate": "23.03",
-      "standing_charge": "46.76"
+      "meter_number": "9960296256970",
+      "unit_rate": "26.00",
+      "standing_charge": "73.55"
      }
     ]
    }
   },
   {
    "id": "S05",
-   "file": "evals/second/S05.pdf",
+   "file": "evals/round-1/S05.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1357,16 +1357,16 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9910092510278",
-      "unit_rate": "23.36",
-      "standing_charge": "126.60"
+      "meter_number": "9947057727449",
+      "unit_rate": "22.83",
+      "standing_charge": "75.90"
      }
     ]
    }
   },
   {
    "id": "S06",
-   "file": "evals/second/S06.pdf",
+   "file": "evals/round-1/S06.pdf",
    "scan": true,
    "layout": "D",
    "personal": [
@@ -1422,19 +1422,19 @@
     "start_date": "2025-07-01",
     "end_date": "2028-06-30",
     "micro_business": false,
-    "notice_days": 90,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9933077406859",
-      "unit_rate": "25.09",
-      "standing_charge": "118.98"
+      "meter_number": "9935108731296",
+      "unit_rate": "30.13",
+      "standing_charge": "138.46"
      }
     ]
    }
   },
   {
    "id": "S07",
-   "file": "evals/second/S07.pdf",
+   "file": "evals/round-1/S07.pdf",
    "scan": false,
    "layout": "A",
    "personal": [
@@ -1490,24 +1490,24 @@
     "start_date": "2025-10-01",
     "end_date": "2027-09-30",
     "micro_business": false,
-    "notice_days": 60,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9921013283",
-      "unit_rate": "7.79",
-      "standing_charge": "118.28"
+      "meter_number": "9983422558",
+      "unit_rate": "7.06",
+      "standing_charge": "82.01"
      },
      {
-      "meter_number": "9945746580",
-      "unit_rate": "6.78",
-      "standing_charge": "85.69"
+      "meter_number": "9984816277",
+      "unit_rate": "8.35",
+      "standing_charge": "128.91"
      }
     ]
    }
   },
   {
    "id": "S08",
-   "file": "evals/second/S08.pdf",
+   "file": "evals/round-1/S08.pdf",
    "scan": false,
    "layout": "B",
    "personal": [
@@ -1562,16 +1562,16 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9969100418987",
-      "unit_rate": "25.45",
-      "standing_charge": "71.53"
+      "meter_number": "9942663394303",
+      "unit_rate": "22.57",
+      "standing_charge": "78.20"
      }
     ]
    }
   },
   {
    "id": "S09",
-   "file": "evals/second/S09.pdf",
+   "file": "evals/round-1/S09.pdf",
    "scan": false,
    "layout": "C",
    "personal": [
@@ -1634,16 +1634,16 @@
     "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9986059832273",
-      "unit_rate": "26.95",
-      "standing_charge": "116.50"
+      "meter_number": "9950673859081",
+      "unit_rate": "23.45",
+      "standing_charge": "48.90"
      }
     ]
    }
   },
   {
    "id": "S10",
-   "file": "evals/second/S10.pdf",
+   "file": "evals/round-1/S10.pdf",
    "scan": true,
    "layout": "D",
    "personal": [
@@ -1699,29 +1699,29 @@
     "start_date": "2025-07-01",
     "end_date": "2028-06-30",
     "micro_business": false,
-    "notice_days": 30,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9957779170999",
-      "unit_rate": "30.79",
-      "standing_charge": "59.82"
+      "meter_number": "9956251501155",
+      "unit_rate": "30.64",
+      "standing_charge": "134.42"
      },
      {
-      "meter_number": "9976900405324",
-      "unit_rate": "30.84",
-      "standing_charge": "102.39"
+      "meter_number": "9950232169250",
+      "unit_rate": "22.92",
+      "standing_charge": "116.01"
      },
      {
-      "meter_number": "9922425459795",
-      "unit_rate": "22.09",
-      "standing_charge": "137.87"
+      "meter_number": "9968297449962",
+      "unit_rate": "27.07",
+      "standing_charge": "118.11"
      }
     ]
    }
   },
   {
    "id": "S11",
-   "file": "evals/second/S11.pdf",
+   "file": "evals/round-1/S11.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1784,16 +1784,16 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9988584612",
-      "unit_rate": "7.93",
-      "standing_charge": "118.38"
+      "meter_number": "9901453071",
+      "unit_rate": "7.54",
+      "standing_charge": "136.07"
      }
     ]
    }
   },
   {
    "id": "S12",
-   "file": "evals/second/S12.pdf",
+   "file": "evals/round-1/S12.pdf",
    "scan": false,
    "layout": "D",
    "personal": [
@@ -1849,26 +1849,26 @@
     "start_date": "2025-01-01",
     "end_date": "2027-12-31",
     "micro_business": false,
-    "notice_days": 90,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9920828906388",
-      "unit_rate": "25.70",
-      "standing_charge": "54.44"
+      "meter_number": "9939571192150",
+      "unit_rate": "25.25",
+      "standing_charge": "95.73"
      },
      {
-      "meter_number": "9911656478491",
-      "unit_rate": "23.39",
-      "standing_charge": "87.39"
+      "meter_number": "9915688393519",
+      "unit_rate": "29.41",
+      "standing_charge": "138.96"
      }
     ]
    }
   }
  ],
- "unseen": [
+ "round-2": [
   {
    "id": "U01",
-   "file": "evals/unseen/U01.pdf",
+   "file": "evals/round-2/U01.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -1920,19 +1920,19 @@
     "start_date": "2025-04-01",
     "end_date": "2027-03-31",
     "micro_business": false,
-    "notice_days": 30,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9928716609575",
-      "unit_rate": "27.16",
-      "standing_charge": "128.99"
+      "meter_number": "9947774466519",
+      "unit_rate": "24.94",
+      "standing_charge": "94.53"
      }
     ]
    }
   },
   {
    "id": "U02",
-   "file": "evals/unseen/U02.pdf",
+   "file": "evals/round-2/U02.pdf",
    "scan": false,
    "layout": "F",
    "personal": [
@@ -1992,24 +1992,24 @@
     "start_date": "2025-07-01",
     "end_date": "2028-06-30",
     "micro_business": true,
-    "notice_days": 30,
+    "notice_days": 60,
     "meters": [
      {
-      "meter_number": "9993001051459",
-      "unit_rate": "22.77",
-      "standing_charge": "95.84"
+      "meter_number": "9930604946573",
+      "unit_rate": "26.54",
+      "standing_charge": "49.57"
      },
      {
-      "meter_number": "9937620342157",
-      "unit_rate": "28.62",
-      "standing_charge": "101.46"
+      "meter_number": "9995150695430",
+      "unit_rate": "23.32",
+      "standing_charge": "122.48"
      }
     ]
    }
   },
   {
    "id": "U03",
-   "file": "evals/unseen/U03.pdf",
+   "file": "evals/round-2/U03.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -2061,19 +2061,19 @@
     "start_date": "2025-10-01",
     "end_date": "2027-09-30",
     "micro_business": false,
-    "notice_days": 30,
+    "notice_days": 60,
     "meters": [
      {
-      "meter_number": "9970461251",
-      "unit_rate": "6.66",
-      "standing_charge": "121.58"
+      "meter_number": "9927384954",
+      "unit_rate": "7.83",
+      "standing_charge": "106.75"
      }
     ]
    }
   },
   {
    "id": "U04",
-   "file": "evals/unseen/U04.pdf",
+   "file": "evals/round-2/U04.pdf",
    "scan": true,
    "layout": "F",
    "personal": [
@@ -2129,24 +2129,24 @@
     "start_date": "2025-01-01",
     "end_date": "2027-12-31",
     "micro_business": false,
-    "notice_days": 60,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9906455674143",
-      "unit_rate": "27.63",
-      "standing_charge": "76.94"
+      "meter_number": "9987396601259",
+      "unit_rate": "25.44",
+      "standing_charge": "69.64"
      },
      {
-      "meter_number": "9969326719730",
-      "unit_rate": "26.45",
-      "standing_charge": "106.64"
+      "meter_number": "9953825904596",
+      "unit_rate": "26.28",
+      "standing_charge": "66.89"
      }
     ]
    }
   },
   {
    "id": "U05",
-   "file": "evals/unseen/U05.pdf",
+   "file": "evals/round-2/U05.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -2202,19 +2202,19 @@
     "start_date": "2025-04-01",
     "end_date": "2027-03-31",
     "micro_business": true,
-    "notice_days": 30,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9970371017094",
-      "unit_rate": "24.35",
-      "standing_charge": "40.70"
+      "meter_number": "9994457891918",
+      "unit_rate": "30.89",
+      "standing_charge": "103.21"
      }
     ]
    }
   },
   {
    "id": "U06",
-   "file": "evals/unseen/U06.pdf",
+   "file": "evals/round-2/U06.pdf",
    "scan": true,
    "layout": "F",
    "personal": [
@@ -2270,19 +2270,19 @@
     "start_date": "2025-07-01",
     "end_date": "2028-06-30",
     "micro_business": false,
-    "notice_days": 60,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9968333006330",
-      "unit_rate": "24.33",
-      "standing_charge": "104.89"
+      "meter_number": "9922440897095",
+      "unit_rate": "29.80",
+      "standing_charge": "102.41"
      }
     ]
    }
   },
   {
    "id": "U07",
-   "file": "evals/unseen/U07.pdf",
+   "file": "evals/round-2/U07.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -2337,21 +2337,21 @@
     "notice_days": 60,
     "meters": [
      {
-      "meter_number": "9996280374",
-      "unit_rate": "6.94",
-      "standing_charge": "51.80"
+      "meter_number": "9905349972",
+      "unit_rate": "7.65",
+      "standing_charge": "77.53"
      },
      {
-      "meter_number": "9924192036",
-      "unit_rate": "6.93",
-      "standing_charge": "50.99"
+      "meter_number": "9928683406",
+      "unit_rate": "7.02",
+      "standing_charge": "47.85"
      }
     ]
    }
   },
   {
    "id": "U08",
-   "file": "evals/unseen/U08.pdf",
+   "file": "evals/round-2/U08.pdf",
    "scan": false,
    "layout": "F",
    "personal": [
@@ -2407,19 +2407,19 @@
     "start_date": "2025-09-01",
     "end_date": "2026-08-31",
     "micro_business": false,
-    "notice_days": 60,
+    "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9948300473024",
-      "unit_rate": "24.28",
-      "standing_charge": "136.92"
+      "meter_number": "9957345417817",
+      "unit_rate": "26.39",
+      "standing_charge": "98.39"
      }
     ]
    }
   },
   {
    "id": "U09",
-   "file": "evals/unseen/U09.pdf",
+   "file": "evals/round-2/U09.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -2478,16 +2478,16 @@
     "notice_days": 60,
     "meters": [
      {
-      "meter_number": "9904238599289",
-      "unit_rate": "27.88",
-      "standing_charge": "90.78"
+      "meter_number": "9936104567075",
+      "unit_rate": "28.82",
+      "standing_charge": "92.39"
      }
     ]
    }
   },
   {
    "id": "U10",
-   "file": "evals/unseen/U10.pdf",
+   "file": "evals/round-2/U10.pdf",
    "scan": true,
    "layout": "F",
    "personal": [
@@ -2546,26 +2546,26 @@
     "notice_days": 90,
     "meters": [
      {
-      "meter_number": "9984328985582",
-      "unit_rate": "28.27",
-      "standing_charge": "50.07"
+      "meter_number": "9968352066802",
+      "unit_rate": "27.67",
+      "standing_charge": "91.12"
      },
      {
-      "meter_number": "9928735291851",
-      "unit_rate": "30.83",
-      "standing_charge": "83.68"
+      "meter_number": "9999347655490",
+      "unit_rate": "22.86",
+      "standing_charge": "110.73"
      },
      {
-      "meter_number": "9912219413860",
-      "unit_rate": "29.83",
-      "standing_charge": "51.79"
+      "meter_number": "9989764543218",
+      "unit_rate": "27.65",
+      "standing_charge": "65.32"
      }
     ]
    }
   },
   {
    "id": "U11",
-   "file": "evals/unseen/U11.pdf",
+   "file": "evals/round-2/U11.pdf",
    "scan": false,
    "layout": "E",
    "personal": [
@@ -2621,19 +2621,19 @@
     "start_date": "2025-10-01",
     "end_date": "2027-09-30",
     "micro_business": true,
-    "notice_days": 30,
+    "notice_days": 60,
     "meters": [
      {
-      "meter_number": "9948661485",
-      "unit_rate": "8.18",
-      "standing_charge": "119.75"
+      "meter_number": "9979162579",
+      "unit_rate": "6.21",
+      "standing_charge": "91.72"
      }
     ]
    }
   },
   {
    "id": "U12",
-   "file": "evals/unseen/U12.pdf",
+   "file": "evals/round-2/U12.pdf",
    "scan": false,
    "layout": "F",
    "personal": [
@@ -2689,17 +2689,17 @@
     "start_date": "2025-01-01",
     "end_date": "2027-12-31",
     "micro_business": false,
-    "notice_days": 60,
+    "notice_days": 30,
     "meters": [
      {
-      "meter_number": "9908970211014",
-      "unit_rate": "24.27",
-      "standing_charge": "79.99"
+      "meter_number": "9931227160430",
+      "unit_rate": "26.50",
+      "standing_charge": "42.27"
      },
      {
-      "meter_number": "9914047888739",
-      "unit_rate": "30.66",
-      "standing_charge": "82.75"
+      "meter_number": "9941514749623",
+      "unit_rate": "28.69",
+      "standing_charge": "107.55"
      }
     ]
    }
