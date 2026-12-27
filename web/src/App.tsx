@@ -65,7 +65,7 @@ function Desk({ call, me, refreshMe, signOut }: { call: Call; me: Me; refreshMe:
         </a>
         <nav aria-label="Pages">
           {Object.entries(PAGES).map(([name, title]) => (
-            <a key={name} href={`#/${name}`} aria-current={page === name ? "page" : undefined}>
+            <a key={name} href={`#/${name}`} aria-current={page === name || (page === "contract" && name === "contracts") ? "page" : undefined}>
               {title}
             </a>
           ))}

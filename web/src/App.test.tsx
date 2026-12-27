@@ -5,6 +5,7 @@ import type { Answer, CheckedBill, Claim, Contract } from "./api";
 import { App } from "./App";
 import { BillRow } from "./BillsPage";
 import { Paper } from "./ContractPage";
+import { endText } from "./words";
 
 const quoted = <T,>(value: T) => ({ value, page: 1, quote: `quote ${value}` });
 const answer: Answer = {
@@ -45,6 +46,14 @@ test("codes and words that could be personal are marked in the text", () => {
   const { container } = render(<Paper pages={["Dear [PERSON_1], ask Ann (x) or Annabel"]} marks={[["Ann (x)", "Ann"]]} />);
   expect([...container.querySelectorAll("mark")].map((m) => [m.textContent, m.className])).toEqual([["[PERSON_1]", "code"], ["Ann (x)", "look"]]);
   expect(container.querySelector("pre")!.textContent).toBe("Dear [PERSON_1], ask Ann (x) or Annabel");
+});
+
+test.each([
+  ["2026-12-01", "Give notice by 1 Jan 2027"],
+  ["2027-01-15", "Ends on 31 Jan 2027, too late for notice"],
+  ["2027-02-01", "Ended on 31 Jan 2027"],
+])("the end of a contract seen on %s", (today, text) => {
+  expect(endText({ end: "2027-01-31", notice_by: "2027-01-01" }, today)).toBe(text);
 });
 
 test("nothing is sent until the person presses the button", async () => {

@@ -4,7 +4,7 @@ import { Tag } from "./Tag";
 import { TermsForm } from "./TermsForm";
 import { useAction } from "./useAction";
 import { useLoad } from "./useLoad";
-import { day, hiddenText, pounds, STATUS } from "./words";
+import { day, endText, hiddenText, pounds, STATUS } from "./words";
 
 const STEPS = { to_send: "Check what is sent", to_confirm: "Confirm the terms", confirmed: "Check the bills" };
 
@@ -103,7 +103,7 @@ function Confirmed({ call, contract }: { call: Call; contract: Contract }) {
       <section>
         <h2>Confirmed terms</h2>
         <p>{terms.supplier}, {terms.fuel}, {day(terms.start_date)} to {day(terms.end_date)}. {terms.micro_business ? "Micro business." : "Not a micro business."} Confirmed by {contract.confirmed_by}.</p>
-        {contract.renewal && <p><strong>Give notice by {day(contract.renewal.notice_by)}</strong>, {terms.notice_days} days before the end.</p>}
+        {contract.renewal && <p><strong>{endText(contract.renewal)}</strong>. The notice period is {terms.notice_days} days.</p>}
         <div className="scroll">
           <table>
             <thead><tr><th>Meter</th><th className="number">Pence per kWh</th><th className="number">Pence per day</th></tr></thead>

@@ -3,7 +3,7 @@ import type { Call, Contract, ContractLine } from "./api";
 import { Tag } from "./Tag";
 import { useAction } from "./useAction";
 import { useLoad } from "./useLoad";
-import { day, STATUS } from "./words";
+import { endText, STATUS, words } from "./words";
 
 export function ContractsPage({ call }: { call: Call }) {
   const { data, problem } = useLoad<ContractLine[]>(call, "/contracts");
@@ -49,12 +49,12 @@ export function ContractsPage({ call }: { call: Call }) {
           {data.map((c) => (
             <li key={c.id}>
               <a href={`#/contract/${c.id}`}>
-                <span className="kind">{c.terms ? c.terms.fuel : "New"}</span>
+                <span className="kind">{c.terms ? words(c.terms.fuel) : "New"}</span>
                 <span className="what">
                   <strong>{c.terms ? `${c.terms.contract_number}, ${c.terms.supplier}` : c.file_name}</strong>
                   <span>{c.terms ? `${c.terms.meters.length} ${c.terms.meters.length === 1 ? "meter" : "meters"}, confirmed by ${c.confirmed_by}` : `Uploaded by ${c.uploaded_by}`}</span>
                 </span>
-                <span className="when">{c.renewal && `Give notice by ${day(c.renewal.notice_by)}`}</span>
+                <span className="when">{endText(c.renewal)}</span>
                 <Tag of={STATUS[c.status]} />
               </a>
             </li>

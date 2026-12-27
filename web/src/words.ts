@@ -14,6 +14,13 @@ export const time = (iso: string) =>
 
 export const day = (iso: string) => new Date(`${iso}T00:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 
+/** What to do about the end of a contract, seen from today. */
+export function endText(renewal: { end: string; notice_by: string } | null, today = new Date().toISOString().slice(0, 10)) {
+  if (!renewal) return "";
+  if (renewal.end < today) return `Ended on ${day(renewal.end)}`;
+  return renewal.notice_by < today ? `Ends on ${day(renewal.end)}, too late for notice` : `Give notice by ${day(renewal.notice_by)}`;
+}
+
 export const STATUS: Record<ContractLine["status"], [string, Tone]> = {
   to_send: ["Check and send", "wait"],
   to_confirm: ["Confirm the terms", "wait"],
