@@ -4,7 +4,7 @@
     python evals/run.py --provider openai                # shows the estimated cost and stops
     python evals/run.py --provider openai --yes          # makes the paid calls
 
-The 12 contracts in evals/unseen have other names, other wording and a layout that the rules were not written for.
+The 12 contracts in evals/unseen were written after the last change of the rules. They have other names, wording and layouts.
 """
 from __future__ import annotations
 

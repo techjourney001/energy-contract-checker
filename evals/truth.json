@@ -1864,5 +1864,845 @@
     ]
    }
   }
+ ],
+ "unseen": [
+  {
+   "id": "U01",
+   "file": "evals/unseen/U01.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "GRACE SUMMERS"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dafydd Pugh"
+    },
+    {
+     "type": "PERSON",
+     "text": "JOY PRICE"
+    },
+    {
+     "type": "EMAIL",
+     "text": "grace.summers@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "dafydd.pugh@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700-900029"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960222"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "19 SALTMARSH, WEXBOURNE, XQ2 3EU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "3 St Oswin's Quay, Tarrant Regis, XQ27 3DY"
+    },
+    {
+     "type": "BANK",
+     "text": "00006202"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4137",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9928716609575",
+      "unit_rate": "27.16",
+      "standing_charge": "128.99"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U02",
+   "file": "evals/unseen/U02.pdf",
+   "scan": false,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Yusuf Karim"
+    },
+    {
+     "type": "PERSON",
+     "text": "Anil Deshmukh"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dafydd Pugh"
+    },
+    {
+     "type": "EMAIL",
+     "text": "yusuf.karim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "anil.deshmukh@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900671"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960743"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 7B, Tannery Business Park, Long Hallam, XQ17 2BW"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Granary, Nether Lees, Long Hallam, XQ16 4FP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-49"
+    },
+    {
+     "type": "BANK",
+     "text": "00007690"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "7 May 1958"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4174",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9993001051459",
+      "unit_rate": "22.77",
+      "standing_charge": "95.84"
+     },
+     {
+      "meter_number": "9937620342157",
+      "unit_rate": "28.62",
+      "standing_charge": "101.46"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U03",
+   "file": "evals/unseen/U03.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "YUSUF KARIM"
+    },
+    {
+     "type": "PERSON",
+     "text": "Joy Price"
+    },
+    {
+     "type": "PERSON",
+     "text": "ROWENA CASTELLANO"
+    },
+    {
+     "type": "EMAIL",
+     "text": "yusuf.karim@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "joy.price@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900897"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960641"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 CEDAR MOUNT, TARRANT REGIS, XQ13 8JP"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Granary, Nether Lees, Tarrant Regis, XQ6 5DS"
+    },
+    {
+     "type": "BANK",
+     "text": "00004493"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4211",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9970461251",
+      "unit_rate": "6.66",
+      "standing_charge": "121.58"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U04",
+   "file": "evals/unseen/U04.pdf",
+   "scan": true,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Xin Yi Lau"
+    },
+    {
+     "type": "PERSON",
+     "text": "Anil Deshmukh"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rowena Castellano"
+    },
+    {
+     "type": "EMAIL",
+     "text": "xin.lau@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "anil.deshmukh@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900905"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960994"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Granary, Nether Lees, Tarrant Regis, XQ17 1HT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Granary, Nether Lees, Long Hallam, XQ24 7EY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-98"
+    },
+    {
+     "type": "BANK",
+     "text": "00005480"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4248",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9906455674143",
+      "unit_rate": "27.63",
+      "standing_charge": "76.94"
+     },
+     {
+      "meter_number": "9969326719730",
+      "unit_rate": "26.45",
+      "standing_charge": "106.64"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U05",
+   "file": "evals/unseen/U05.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "SAOIRSE NI BHRIAIN"
+    },
+    {
+     "type": "PERSON",
+     "text": "Pawel Zielinski"
+    },
+    {
+     "type": "PERSON",
+     "text": "ANIL DESHMUKH"
+    },
+    {
+     "type": "EMAIL",
+     "text": "saoirse.bhriain@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "pawel.zielinski@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700-900786"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960047"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 CEDAR MOUNT, LONG HALLAM, XQ20 7NP"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "240 London Rd, Long Hallam, XQ3 1FX"
+    },
+    {
+     "type": "BANK",
+     "text": "00008462"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "1 February 1967"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4285",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9970371017094",
+      "unit_rate": "24.35",
+      "standing_charge": "40.70"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U06",
+   "file": "evals/unseen/U06.pdf",
+   "scan": true,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Grace Summers"
+    },
+    {
+     "type": "PERSON",
+     "text": "Xin Yi Lau"
+    },
+    {
+     "type": "PERSON",
+     "text": "Dafydd Pugh"
+    },
+    {
+     "type": "EMAIL",
+     "text": "grace.summers@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "xin.lau@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900572"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960334"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 Cedar Mount, Wexbourne, XQ29 1DP"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 Cedar Mount, Inverbrae, XQ4 2DT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-13"
+    },
+    {
+     "type": "BANK",
+     "text": "00005304"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4322",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9968333006330",
+      "unit_rate": "24.33",
+      "standing_charge": "104.89"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U07",
+   "file": "evals/unseen/U07.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "MARK FIELD"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tunde Bakare"
+    },
+    {
+     "type": "PERSON",
+     "text": "DAFYDD PUGH"
+    },
+    {
+     "type": "EMAIL",
+     "text": "mark.field@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tunde.bakare@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44-7700-900885"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960098"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "3 ST OSWIN'S QUAY, LONG HALLAM, XQ26 8DR"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "19 Saltmarsh, Tarrant Regis, XQ25 7LR"
+    },
+    {
+     "type": "BANK",
+     "text": "00004796"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4359",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9996280374",
+      "unit_rate": "6.94",
+      "standing_charge": "51.80"
+     },
+     {
+      "meter_number": "9924192036",
+      "unit_rate": "6.93",
+      "standing_charge": "50.99"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U08",
+   "file": "evals/unseen/U08.pdf",
+   "scan": false,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Pawel Zielinski"
+    },
+    {
+     "type": "PERSON",
+     "text": "Tunde Bakare"
+    },
+    {
+     "type": "PERSON",
+     "text": "Anil Deshmukh"
+    },
+    {
+     "type": "EMAIL",
+     "text": "pawel.zielinski@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "tunde.bakare@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900803"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0827"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "19 Saltmarsh, Inverbrae, XQ11 9GU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 Cedar Mount, Inverbrae, XQ7 2BP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-25"
+    },
+    {
+     "type": "BANK",
+     "text": "00008886"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4396",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9948300473024",
+      "unit_rate": "24.28",
+      "standing_charge": "136.92"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U09",
+   "file": "evals/unseen/U09.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "XIN YI LAU"
+    },
+    {
+     "type": "PERSON",
+     "text": "Joy Price"
+    },
+    {
+     "type": "PERSON",
+     "text": "PAWEL ZIELINSKI"
+    },
+    {
+     "type": "EMAIL",
+     "text": "xin.lau@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "joy.price@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44-7700-900758"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0814"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 CEDAR MOUNT, WEXBOURNE, XQ19 5JX"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "63 Cedar Mount, Inverbrae, XQ26 9NU"
+    },
+    {
+     "type": "BANK",
+     "text": "00007471"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "17 March 1965"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4433",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9904238599289",
+      "unit_rate": "27.88",
+      "standing_charge": "90.78"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U10",
+   "file": "evals/unseen/U10.pdf",
+   "scan": true,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Eleanor Marsh"
+    },
+    {
+     "type": "PERSON",
+     "text": "Saoirse Ni Bhriain"
+    },
+    {
+     "type": "PERSON",
+     "text": "Yusuf Karim"
+    },
+    {
+     "type": "EMAIL",
+     "text": "eleanor.marsh@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "saoirse.bhriain@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900040"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960970"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "3 St Oswin's Quay, Inverbrae, XQ4 3NY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 7B, Tannery Business Park, Long Hallam, XQ16 2HP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-26"
+    },
+    {
+     "type": "BANK",
+     "text": "00003957"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4470",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9984328985582",
+      "unit_rate": "28.27",
+      "standing_charge": "50.07"
+     },
+     {
+      "meter_number": "9928735291851",
+      "unit_rate": "30.83",
+      "standing_charge": "83.68"
+     },
+     {
+      "meter_number": "9912219413860",
+      "unit_rate": "29.83",
+      "standing_charge": "51.79"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U11",
+   "file": "evals/unseen/U11.pdf",
+   "scan": false,
+   "layout": "E",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "SAOIRSE NI BHRIAIN"
+    },
+    {
+     "type": "PERSON",
+     "text": "Pawel Zielinski"
+    },
+    {
+     "type": "PERSON",
+     "text": "TUNDE BAKARE"
+    },
+    {
+     "type": "EMAIL",
+     "text": "saoirse.bhriain@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "pawel.zielinski@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700-900676"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960105"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "UNIT 7B, TANNERY BUSINESS PARK, LONG HALLAM, XQ8 7AW"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Granary, Nether Lees, Wexbourne, XQ17 3FX"
+    },
+    {
+     "type": "BANK",
+     "text": "00006521"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "16 December 1985"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4507",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9948661485",
+      "unit_rate": "8.18",
+      "standing_charge": "119.75"
+     }
+    ]
+   }
+  },
+  {
+   "id": "U12",
+   "file": "evals/unseen/U12.pdf",
+   "scan": false,
+   "layout": "F",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Saoirse Ni Bhriain"
+    },
+    {
+     "type": "PERSON",
+     "text": "Pawel Zielinski"
+    },
+    {
+     "type": "PERSON",
+     "text": "Joy Price"
+    },
+    {
+     "type": "EMAIL",
+     "text": "saoirse.bhriain@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "pawel.zielinski@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900393"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960021"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "3 St Oswin's Quay, Wexbourne, XQ22 4AY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "240 London Rd, Inverbrae, XQ21 8HP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-62"
+    },
+    {
+     "type": "BANK",
+     "text": "00001677"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4544",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9908970211014",
+      "unit_rate": "24.27",
+      "standing_charge": "79.99"
+     },
+     {
+      "meter_number": "9914047888739",
+      "unit_rate": "30.66",
+      "standing_charge": "82.75"
+     }
+    ]
+   }
+  }
  ]
 }
