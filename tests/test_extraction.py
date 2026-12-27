@@ -53,9 +53,36 @@ def test_a_wrong_meter_price_or_number(right):
     assert {"meters.0.unit_rate", "meters.0.meter_number"} <= set(found)
 
 
+@pytest.mark.parametrize("quote, value, right", [
+    ("[ ] Yes [X] No", False, True), ("[X] Yes [ ] No", True, True), ("[X] Yes [ ] No", False, False), ("Micro enterprise N", False, True),
+    ("Micro enterprise Y", True, True), ("is_micro_business false", False, True), ("is_micro_business false", True, False),
+])
+def test_yes_or_no_in_forms(quote, value, right):
+    from energy_checker.extraction import _has_yes_or_no
+    from energy_checker.schemas import YesNoTerm
+    assert _has_yes_or_no(YesNoTerm(page=1, quote=quote, value=value)) == right
+
+
+@pytest.mark.parametrize("quote, value, right", [
+    ("9964953933243 0.2851 0.9031", 28.51, True), ("£0.2851", 28.51, True), ("£ 0.30", 30, True), ("28.51p", 28.51, True), ("28.51p", 2851, False),
+    ("0.2851", 2.851, False),
+])
+def test_prices_in_pence_and_in_pounds(quote, value, right):
+    from energy_checker.extraction import _has_price
+    from energy_checker.schemas import NumberTerm
+    assert _has_price(NumberTerm(page=1, quote=quote, value=value)) == right
+
+
 def test_the_end_must_follow_the_start(right):
     right["start_date"], right["end_date"] = right["end_date"], right["start_date"]
     assert "after the start" in problems(right)["end_date"]
+
+
+def test_the_full_stop_of_a_sentence_is_not_part_of_the_supplier(right):
+    page = PAGE.replace("Energy Ltd", "Energy Ltd.")
+    right["supplier"] |= {"value": "Quorvane Energy Ltd.", "quote": "Quorvane Energy Ltd."}
+    terms, left = read_terms(lambda *_: Terms.model_validate(copy.deepcopy(right)), [page])
+    assert terms.supplier.value == "Quorvane Energy Ltd" and not left
 
 
 def test_the_model_gets_one_chance_to_correct_itself(right):

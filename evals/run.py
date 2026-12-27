@@ -28,6 +28,8 @@ from energy_checker.reading import read_pdf
 
 RESULTS = ROOT / "evals" / "results"
 TRUTH = json.loads((ROOT / "evals" / "truth.json").read_text(encoding="utf-8"))
+LIMIT_USD = 1.90          # no new call after this, for one run
+spent: list[float] = []
 SETS = tuple(k for k in TRUTH if k != "bills")
 
 
@@ -127,8 +129,15 @@ def read_contract(case: dict, pages: list[str], model) -> dict:
 
     def ask(system, user, schema):
         nonlocal cost, calls
+        if sum(spent) > LIMIT_USD:
+            raise ModelError("the limit for one evaluation was reached")
         calls += 1
-        answer, used = model.generate(system, user, schema)
+        try:
+            answer, used = model.generate(system, user, schema)
+        except ModelError as error:
+            spent.append(error.usage.cost_usd if error.usage else 0)
+            raise
+        spent.append(used.cost_usd)
         cost += used.cost_usd
         return answer
 
@@ -142,6 +151,13 @@ def read_contract(case: dict, pages: list[str], model) -> dict:
     return {"id": case["id"], "right": sum(got.get(k) == v for k, v in want.items()), "of": len(want), "wrong": wrong, "problems": problems,
             "wrong_without_a_warning": [k for k in wrong if got.get(k) is not None and not problems], "calls": calls, "cost_usd": round(cost, 6),
             "seconds": round(time.perf_counter() - start, 1), "terms": values(terms.model_dump())}
+
+
+def false_warnings(row: dict) -> list[str]:
+    """Too many of them, and people stop reading warnings."""
+    numbers = [m["meter_number"] for m in row.get("terms", {}).get("meters", [])]
+    names = [re.sub(r"meters\.(\d+)\.", lambda m: numbers[int(m[1])] + " ", name) for name in row.get("problems", {})]
+    return [name for name in names if name not in row["wrong"]]
 
 
 # ---------- 3. Bills ----------
@@ -208,10 +224,11 @@ def main() -> None:
     if options.provider == "offline":
         for r in rows:
             r["seconds"] = 0
-    result = {"model": model, "cost_usd": round(sum(r["cost_usd"] for r in rows), 4), "median_seconds": statistics.median(r["seconds"] for r in rows)}
+    result = {"model": model, "cost_usd": round(sum(spent), 4), "median_seconds": statistics.median(r["seconds"] for r in rows)}
     for kind in SETS:
         part = [r for r, c in zip(rows, cases, strict=True) if c in TRUTH[kind]]
         result[kind] = {"right": sum(r["right"] for r in part), "of": sum(r["of"] for r in part),
+                        "right_but_with_a_warning": sum(len(false_warnings(r)) for r in part),
                         "wrong_without_a_warning": sum(len(r.get("wrong_without_a_warning", [])) for r in part)}
     result["bills"] = measure_bills([r["terms"] for r, c in zip(rows, cases, strict=True) if c in TRUTH["samples"] and "terms" in r])
     if options.check and (result["samples"]["right"] < result["samples"]["of"] or result["bills"]["missed"] or result["bills"]["false_alarms"]):

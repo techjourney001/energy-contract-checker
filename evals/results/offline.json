@@ -5,26 +5,31 @@
  "samples": {
   "right": 120,
   "of": 120,
+  "right_but_with_a_warning": 0,
   "wrong_without_a_warning": 0
  },
  "round-1": {
   "right": 75,
   "of": 120,
+  "right_but_with_a_warning": 0,
   "wrong_without_a_warning": 0
  },
  "round-2": {
   "right": 58,
   "of": 120,
+  "right_but_with_a_warning": 0,
   "wrong_without_a_warning": 0
  },
  "round-3": {
   "right": 38,
   "of": 120,
+  "right_but_with_a_warning": 0,
   "wrong_without_a_warning": 0
  },
  "round-4": {
   "right": 60,
   "of": 120,
+  "right_but_with_a_warning": 0,
   "wrong_without_a_warning": 0
  },
  "bills": {

@@ -139,10 +139,21 @@ Each contract has 10 values on average, such as supplier, dates, prices and mete
 | Model | 12 samples | 48 contracts from the four rounds | Cost |
 |---|---|---|---|
 | Offline rules | 120 of 120 | 231 of 480 | $0 |
-| OpenAI `gpt-6.1-terra` | Not run yet | | |
+| **OpenAI `gpt-6.1-terra`** | **120 of 120** | **478 of 480** | **$0.21** |
 | Claude `claude-opus-5-6` | Not run yet | | |
 
+With OpenAI, a contract costs about $0.004 and takes 5 seconds (median). All prices, dates and meter numbers were right. The two missing
+values are notice periods: the model left them empty, and the page asks the person to fill them in. No wrong value was given.
 The offline rules know only the wording of the sample contracts. Their low score on new contracts shows why a language model is needed.
+
+This is the third run. The first one read 581 of 600 values correctly. Reading every answer, not only the score, showed three problems:
+
+- 11 contract numbers were left empty, because the contract called them "Our ref." or "quote_id". The instructions now name such words.
+- Six supplier names ended with the full stop of the sentence. The claim would not have found the supplier in the records.
+- **35 right values had a warning.** My checks did not understand `0.2851` in a column with GBP/kWh, or `[ ] Yes [X] No`. People stop reading
+  warnings that are usually wrong. Now there are none.
+
+The instructions and checks were improved with these contracts, so expect a lower score on real ones. The first run is a fairer estimate.
 
 ### 3. Are the mistakes on the bills found?
 
@@ -172,7 +183,7 @@ Approved emails wait at `GET /api/outbox`, with the id of the claim. In this dem
 
 | Layer | Used here | Can switch to | How | Status |
 |---|---|---|---|---|
-| Language model | OpenAI, or the offline rules without a key | Claude | `LLM_PROVIDER` in `.env` | Both tested against a local server |
+| Language model | OpenAI, or the offline rules without a key | Claude | `LLM_PROVIDER` in `.env` | OpenAI evaluated. Claude tested against a local server |
 | Another model | – | Any provider with structured output, also on your own server | One class with one method in `llm.py` | Interface ready |
 | Name finder | spaCy `en_core_web_lg` | Another spaCy model | `NAME_MODEL` | Not tested |
 | Database | PostgreSQL in Docker | SQLite | `DATABASE_URL` | Same tests on both |
@@ -199,7 +210,7 @@ src/energy_checker/
 web/src/             React and TypeScript interface
 evals/               evaluation, rounds of new contracts and recorded results
 docs/                discovery brief, handover guide
-tests/               96 Python tests, no account needed
+tests/               110 Python tests, no account needed
 data/                simulated contracts, bills and meters
 ```
 
