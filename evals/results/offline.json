@@ -1,0 +1,978 @@
+{
+ "model": "offline-rules",
+ "cost_usd": 0.0,
+ "median_seconds": 0.0,
+ "samples": {
+  "right": 120,
+  "of": 120,
+  "wrong_without_a_warning": 0
+ },
+ "second": {
+  "right": 75,
+  "of": 120,
+  "wrong_without_a_warning": 0
+ },
+ "bills": {
+  "bills": 161,
+  "with_a_mistake": 39,
+  "found": 39,
+  "right_amount": 39,
+  "missed": [],
+  "false_alarms": [],
+  "claim_gbp": "52472.87",
+  "right_claim_gbp": "52472.87"
+ },
+ "contracts": [
+  {
+   "id": "C01",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4137",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 90.0,
+    "meters": [
+     {
+      "meter_number": "9900851237710",
+      "unit_rate": 29.18,
+      "standing_charge": 44.91
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4174",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9964953933243",
+      "unit_rate": 28.51,
+      "standing_charge": 90.31
+     },
+     {
+      "meter_number": "9980761831969",
+      "unit_rate": 25.13,
+      "standing_charge": 59.75
+     }
+    ]
+   }
+  },
+  {
+   "id": "C03",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4211",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60.0,
+    "meters": [
+     {
+      "meter_number": "9907560156",
+      "unit_rate": 8.08,
+      "standing_charge": 40.41
+     }
+    ]
+   }
+  },
+  {
+   "id": "C04",
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4248",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9966200058238",
+      "unit_rate": 24.41,
+      "standing_charge": 84.19
+     },
+     {
+      "meter_number": "9929984209650",
+      "unit_rate": 24.23,
+      "standing_charge": 73.83
+     }
+    ]
+   }
+  },
+  {
+   "id": "C05",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4285",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 60.0,
+    "meters": [
+     {
+      "meter_number": "9958384502710",
+      "unit_rate": 23.17,
+      "standing_charge": 61.85
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4322",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9906661084900",
+      "unit_rate": 29.27,
+      "standing_charge": 128.78
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4359",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60.0,
+    "meters": [
+     {
+      "meter_number": "9991281691",
+      "unit_rate": 6.14,
+      "standing_charge": 71.84
+     },
+     {
+      "meter_number": "9990572711",
+      "unit_rate": 5.94,
+      "standing_charge": 111.77
+     }
+    ]
+   }
+  },
+  {
+   "id": "C08",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4396",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 90.0,
+    "meters": [
+     {
+      "meter_number": "9938494993094",
+      "unit_rate": 29.98,
+      "standing_charge": 97.38
+     }
+    ]
+   }
+  },
+  {
+   "id": "C09",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4433",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9920904241455",
+      "unit_rate": 22.14,
+      "standing_charge": 93.52
+     }
+    ]
+   }
+  },
+  {
+   "id": "C10",
+   "right": 13,
+   "of": 13,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4470",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9931330103926",
+      "unit_rate": 24.09,
+      "standing_charge": 48.24
+     },
+     {
+      "meter_number": "9988088438460",
+      "unit_rate": 23.26,
+      "standing_charge": 58.97
+     },
+     {
+      "meter_number": "9995093608781",
+      "unit_rate": 23.27,
+      "standing_charge": 39.49
+     }
+    ]
+   }
+  },
+  {
+   "id": "C11",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4507",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 90.0,
+    "meters": [
+     {
+      "meter_number": "9978197513",
+      "unit_rate": 6.1,
+      "standing_charge": 55.24
+     }
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4544",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90.0,
+    "meters": [
+     {
+      "meter_number": "9960011262483",
+      "unit_rate": 30.47,
+      "standing_charge": 121.26
+     },
+     {
+      "meter_number": "9946690552989",
+      "unit_rate": 24.67,
+      "standing_charge": 71.83
+     }
+    ]
+   }
+  },
+  {
+   "id": "S01",
+   "right": 4,
+   "of": 9,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-04-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-03-31"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4137",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9904920611070",
+      "unit_rate": 29.87,
+      "standing_charge": 137.77
+     }
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "right": 6,
+   "of": 11,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-07-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2028-06-30"
+    },
+    "micro_business": {
+     "read": null,
+     "right": true
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4174",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9947447859405",
+      "unit_rate": 27.2,
+      "standing_charge": 139.5
+     },
+     {
+      "meter_number": "9920979213807",
+      "unit_rate": 24.75,
+      "standing_charge": 62.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "right": 4,
+   "of": 9,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "gas"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-10-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-09-30"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4211",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9992131986",
+      "unit_rate": 7.06,
+      "standing_charge": 103.64
+     }
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "right": 6,
+   "of": 11,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-01-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-12-31"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 30
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4248",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9913944427275",
+      "unit_rate": 28.19,
+      "standing_charge": 40.85
+     },
+     {
+      "meter_number": "9959505242133",
+      "unit_rate": 23.03,
+      "standing_charge": 46.76
+     }
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "right": 4,
+   "of": 9,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-04-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-03-31"
+    },
+    "micro_business": {
+     "read": null,
+     "right": true
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4285",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9910092510278",
+      "unit_rate": 23.36,
+      "standing_charge": 126.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "right": 4,
+   "of": 9,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-07-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2028-06-30"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4322",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9933077406859",
+      "unit_rate": 25.09,
+      "standing_charge": 118.98
+     }
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4359",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60.0,
+    "meters": [
+     {
+      "meter_number": "9921013283",
+      "unit_rate": 7.79,
+      "standing_charge": 118.28
+     },
+     {
+      "meter_number": "9945746580",
+      "unit_rate": 6.78,
+      "standing_charge": 85.69
+     }
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4396",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 90.0,
+    "meters": [
+     {
+      "meter_number": "9969100418987",
+      "unit_rate": 25.45,
+      "standing_charge": 71.53
+     }
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "right": 9,
+   "of": 9,
+   "wrong": {},
+   "problems": {},
+   "wrong_without_a_warning": [],
+   "calls": 1,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "QUO-2025-4433",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30.0,
+    "meters": [
+     {
+      "meter_number": "9986059832273",
+      "unit_rate": 26.95,
+      "standing_charge": 116.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "right": 8,
+   "of": 13,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-07-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2028-06-30"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 30
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "OST-2025-4470",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9957779170999",
+      "unit_rate": 30.79,
+      "standing_charge": 59.82
+     },
+     {
+      "meter_number": "9976900405324",
+      "unit_rate": 30.84,
+      "standing_charge": 102.39
+     },
+     {
+      "meter_number": "9922425459795",
+      "unit_rate": 22.09,
+      "standing_charge": 137.87
+     }
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "right": 4,
+   "of": 9,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "gas"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-10-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-09-30"
+    },
+    "micro_business": {
+     "read": null,
+     "right": true
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "TID-2025-4507",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9988584612",
+      "unit_rate": 7.93,
+      "standing_charge": 118.38
+     }
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "right": 6,
+   "of": 11,
+   "wrong": {
+    "fuel": {
+     "read": null,
+     "right": "electricity"
+    },
+    "start_date": {
+     "read": null,
+     "right": "2025-01-01"
+    },
+    "end_date": {
+     "read": null,
+     "right": "2027-12-31"
+    },
+    "micro_business": {
+     "read": null,
+     "right": false
+    },
+    "notice_days": {
+     "read": null,
+     "right": 90
+    }
+   },
+   "problems": {
+    "fuel": "Not found in the contract",
+    "start_date": "Not found in the contract",
+    "end_date": "Not found in the contract",
+    "micro_business": "Not found in the contract",
+    "notice_days": "Not found in the contract"
+   },
+   "wrong_without_a_warning": [],
+   "calls": 2,
+   "cost_usd": 0.0,
+   "seconds": 0,
+   "terms": {
+    "contract_number": "HAL-2025-4544",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": null,
+    "start_date": null,
+    "end_date": null,
+    "micro_business": null,
+    "notice_days": null,
+    "meters": [
+     {
+      "meter_number": "9920828906388",
+      "unit_rate": 25.7,
+      "standing_charge": 54.44
+     },
+     {
+      "meter_number": "9911656478491",
+      "unit_rate": 23.39,
+      "standing_charge": 87.39
+     }
+    ]
+   }
+  }
+ ]
+}

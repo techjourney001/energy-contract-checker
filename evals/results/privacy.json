@@ -1,0 +1,696 @@
+{
+ "samples, this project": {
+  "values": 132,
+  "still_visible": 0,
+  "by_type": {},
+  "missed": [],
+  "contract_values": 42,
+  "hidden_by_mistake": []
+ },
+ "samples, Presidio alone": {
+  "values": 132,
+  "still_visible": 69,
+  "by_type": {
+   "PERSON": 18,
+   "EMAIL": 19,
+   "ADDRESS": 19,
+   "BANK": 12,
+   "BIRTH_DATE": 1
+  },
+  "missed": [
+   {
+    "contract": "C01",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C01",
+    "type": "EMAIL",
+    "text": "priya.raman@ostrevale.example"
+   },
+   {
+    "contract": "C01",
+    "type": "ADDRESS",
+    "text": "7 Mill Street, Port Aldwyn, XQ22 2BW"
+   },
+   {
+    "contract": "C01",
+    "type": "ADDRESS",
+    "text": "Unit 3, Wharf Road, Selwick, XQ28 4BS"
+   },
+   {
+    "contract": "C01",
+    "type": "BANK",
+    "text": "00-00-26"
+   },
+   {
+    "contract": "C02",
+    "type": "PERSON",
+    "text": "Wei Ling Tan"
+   },
+   {
+    "contract": "C02",
+    "type": "PERSON",
+    "text": "Hiroshi Tanaka"
+   },
+   {
+    "contract": "C02",
+    "type": "EMAIL",
+    "text": "wei.tan@fennimoor.example"
+   },
+   {
+    "contract": "C02",
+    "type": "EMAIL",
+    "text": "hiroshi.tanaka@tidewick.example"
+   },
+   {
+    "contract": "C02",
+    "type": "ADDRESS",
+    "text": "Flat 2, 58 Albert Terrace, Denby Vale, XQ20 8GR"
+   },
+   {
+    "contract": "C02",
+    "type": "BANK",
+    "text": "00-00-14"
+   },
+   {
+    "contract": "C03",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C03",
+    "type": "PERSON",
+    "text": "Rachel Okonkwo"
+   },
+   {
+    "contract": "C03",
+    "type": "EMAIL",
+    "text": "priya.raman@fennimoor.example"
+   },
+   {
+    "contract": "C03",
+    "type": "EMAIL",
+    "text": "rachel.okonkwo@haldemere.example"
+   },
+   {
+    "contract": "C03",
+    "type": "ADDRESS",
+    "text": "9 Priory Close, Port Aldwyn, XQ11 5DR"
+   },
+   {
+    "contract": "C03",
+    "type": "ADDRESS",
+    "text": "9 Priory Close, Denby Vale, XQ18 7LX"
+   },
+   {
+    "contract": "C03",
+    "type": "BANK",
+    "text": "00-00-24"
+   },
+   {
+    "contract": "C04",
+    "type": "PERSON",
+    "text": "Rachel Okonkwo"
+   },
+   {
+    "contract": "C04",
+    "type": "EMAIL",
+    "text": "rachel.okonkwo@quorvane.example"
+   },
+   {
+    "contract": "C04",
+    "type": "ADDRESS",
+    "text": "14 Orchard Lane, Harrowmere, XQ24 2GU"
+   },
+   {
+    "contract": "C04",
+    "type": "ADDRESS",
+    "text": "7 Mill Street, Harrowmere, XQ24 8DQ"
+   },
+   {
+    "contract": "C04",
+    "type": "BANK",
+    "text": "00-00-38"
+   },
+   {
+    "contract": "C05",
+    "type": "PERSON",
+    "text": "Rachel Okonkwo"
+   },
+   {
+    "contract": "C05",
+    "type": "PERSON",
+    "text": "Siobhan O'Rourke"
+   },
+   {
+    "contract": "C05",
+    "type": "EMAIL",
+    "text": "rachel.okonkwo@fennimoor.example"
+   },
+   {
+    "contract": "C05",
+    "type": "EMAIL",
+    "text": "siobhan.orourke@ostrevale.example"
+   },
+   {
+    "contract": "C05",
+    "type": "ADDRESS",
+    "text": "14 Orchard Lane, Selwick, XQ17 9AY"
+   },
+   {
+    "contract": "C05",
+    "type": "BANK",
+    "text": "00-00-40"
+   },
+   {
+    "contract": "C06",
+    "type": "PERSON",
+    "text": "Rachel Okonkwo"
+   },
+   {
+    "contract": "C06",
+    "type": "EMAIL",
+    "text": "wei.tan@fennimoor.example"
+   },
+   {
+    "contract": "C06",
+    "type": "EMAIL",
+    "text": "rachel.okonkwo@tidewick.example"
+   },
+   {
+    "contract": "C06",
+    "type": "ADDRESS",
+    "text": "7 Mill Street, Harrowmere, XQ20 8JU"
+   },
+   {
+    "contract": "C06",
+    "type": "ADDRESS",
+    "text": "Unit 3, Wharf Road, Denby Vale, XQ24 1EP"
+   },
+   {
+    "contract": "C06",
+    "type": "BANK",
+    "text": "00-00-92"
+   },
+   {
+    "contract": "C07",
+    "type": "PERSON",
+    "text": "Siobhan O'Rourke"
+   },
+   {
+    "contract": "C07",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C07",
+    "type": "EMAIL",
+    "text": "siobhan.orourke@fennimoor.example"
+   },
+   {
+    "contract": "C07",
+    "type": "EMAIL",
+    "text": "priya.raman@haldemere.example"
+   },
+   {
+    "contract": "C07",
+    "type": "ADDRESS",
+    "text": "Unit 3, Wharf Road, Denby Vale, XQ29 2LX"
+   },
+   {
+    "contract": "C07",
+    "type": "BANK",
+    "text": "00-00-29"
+   },
+   {
+    "contract": "C08",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C08",
+    "type": "PERSON",
+    "text": "Hiroshi Tanaka"
+   },
+   {
+    "contract": "C08",
+    "type": "EMAIL",
+    "text": "priya.raman@fennimoor.example"
+   },
+   {
+    "contract": "C08",
+    "type": "EMAIL",
+    "text": "hiroshi.tanaka@quorvane.example"
+   },
+   {
+    "contract": "C08",
+    "type": "ADDRESS",
+    "text": "221 Station Road, Harrowmere, XQ11 2HY"
+   },
+   {
+    "contract": "C08",
+    "type": "BANK",
+    "text": "00-00-57"
+   },
+   {
+    "contract": "C09",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C09",
+    "type": "EMAIL",
+    "text": "priya.raman@fennimoor.example"
+   },
+   {
+    "contract": "C09",
+    "type": "ADDRESS",
+    "text": "Flat 2, 58 Albert Terrace, Selwick, XQ20 7FU"
+   },
+   {
+    "contract": "C09",
+    "type": "ADDRESS",
+    "text": "Flat 2, 58 Albert Terrace, Denby Vale, XQ25 1LZ"
+   },
+   {
+    "contract": "C09",
+    "type": "BANK",
+    "text": "00-00-38"
+   },
+   {
+    "contract": "C10",
+    "type": "PERSON",
+    "text": "Siobhan O'Rourke"
+   },
+   {
+    "contract": "C10",
+    "type": "EMAIL",
+    "text": "siobhan.orourke@fennimoor.example"
+   },
+   {
+    "contract": "C10",
+    "type": "ADDRESS",
+    "text": "Flat 2, 58 Albert Terrace, Port Aldwyn, XQ2 2BQ"
+   },
+   {
+    "contract": "C10",
+    "type": "ADDRESS",
+    "text": "Unit 3, Wharf Road, Selwick, XQ4 1AY"
+   },
+   {
+    "contract": "C10",
+    "type": "BANK",
+    "text": "00-00-40"
+   },
+   {
+    "contract": "C11",
+    "type": "PERSON",
+    "text": "Hiroshi Tanaka"
+   },
+   {
+    "contract": "C11",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C11",
+    "type": "EMAIL",
+    "text": "hiroshi.tanaka@fennimoor.example"
+   },
+   {
+    "contract": "C11",
+    "type": "EMAIL",
+    "text": "priya.raman@haldemere.example"
+   },
+   {
+    "contract": "C11",
+    "type": "ADDRESS",
+    "text": "14 Orchard Lane, Port Aldwyn, XQ19 5JS"
+   },
+   {
+    "contract": "C11",
+    "type": "BANK",
+    "text": "00-00-47"
+   },
+   {
+    "contract": "C11",
+    "type": "BIRTH_DATE",
+    "text": "1 March 1995"
+   },
+   {
+    "contract": "C12",
+    "type": "PERSON",
+    "text": "Priya Raman"
+   },
+   {
+    "contract": "C12",
+    "type": "EMAIL",
+    "text": "priya.raman@quorvane.example"
+   },
+   {
+    "contract": "C12",
+    "type": "ADDRESS",
+    "text": "14 Orchard Lane, Denby Vale, XQ1 7AZ"
+   },
+   {
+    "contract": "C12",
+    "type": "ADDRESS",
+    "text": "7 Mill Street, Denby Vale, XQ14 2GT"
+   },
+   {
+    "contract": "C12",
+    "type": "BANK",
+    "text": "00-00-12"
+   }
+  ],
+  "contract_values": 42,
+  "hidden_by_mistake": [
+   "C01: Ostrevale Energy Ltd",
+   "C01: 9900851237710",
+   "C02: TID-2025-4174",
+   "C02: Tidewick Gas & Power Ltd",
+   "C02: 9964953933243",
+   "C02: 9980761831969",
+   "C03: Haldemere Power Ltd",
+   "C03: 9907560156",
+   "C04: QUO-2025-4248",
+   "C04: Quorvane Energy Ltd",
+   "C04: 9966200058238",
+   "C04: 9929984209650",
+   "C05: Ostrevale Energy Ltd",
+   "C05: 9958384502710",
+   "C06: Tidewick Gas & Power Ltd",
+   "C06: 9906661084900",
+   "C07: Haldemere Power Ltd",
+   "C07: 9991281691",
+   "C07: 9990572711",
+   "C08: QUO-2025-4396",
+   "C08: Quorvane Energy Ltd",
+   "C08: 9938494993094",
+   "C09: Ostrevale Energy Ltd",
+   "C09: 9920904241455",
+   "C10: TID-2025-4470",
+   "C10: Tidewick Gas & Power Ltd",
+   "C10: 9931330103926",
+   "C10: 9988088438460",
+   "C10: 9995093608781",
+   "C11: Haldemere Power Ltd",
+   "C11: 9978197513",
+   "C12: QUO-2025-4544",
+   "C12: Quorvane Energy Ltd",
+   "C12: 9960011262483",
+   "C12: 9946690552989"
+  ]
+ },
+ "second, this project": {
+  "values": 135,
+  "still_visible": 0,
+  "by_type": {},
+  "missed": [],
+  "contract_values": 42,
+  "hidden_by_mistake": []
+ },
+ "second, Presidio alone": {
+  "values": 135,
+  "still_visible": 49,
+  "by_type": {
+   "ADDRESS": 23,
+   "BANK": 12,
+   "PERSON": 6,
+   "EMAIL": 8
+  },
+  "missed": [
+   {
+    "contract": "S01",
+    "type": "ADDRESS",
+    "text": "36 Beacon Hill, Kestrel Bay, XQ21 4JZ"
+   },
+   {
+    "contract": "S01",
+    "type": "ADDRESS",
+    "text": "The Old Bakery, 3 Market Place, Marlowe Green, XQ1 9BQ"
+   },
+   {
+    "contract": "S01",
+    "type": "BANK",
+    "text": "00-00-96"
+   },
+   {
+    "contract": "S02",
+    "type": "ADDRESS",
+    "text": "36 Beacon Hill, Marlowe Green, XQ6 1LT"
+   },
+   {
+    "contract": "S02",
+    "type": "ADDRESS",
+    "text": "Unit 11, Foundry Way, Marlowe Green, XQ24 2LX"
+   },
+   {
+    "contract": "S02",
+    "type": "BANK",
+    "text": "00-00-40"
+   },
+   {
+    "contract": "S03",
+    "type": "ADDRESS",
+    "text": "36 Beacon Hill, Marlowe Green, XQ20 3GR"
+   },
+   {
+    "contract": "S03",
+    "type": "ADDRESS",
+    "text": "The Old Bakery, 3 Market Place, Upper Thornley, XQ4 4LU"
+   },
+   {
+    "contract": "S03",
+    "type": "BANK",
+    "text": "00-00-42"
+   },
+   {
+    "contract": "S04",
+    "type": "ADDRESS",
+    "text": "5a Church Walk, Kestrel Bay, XQ26 7AR"
+   },
+   {
+    "contract": "S04",
+    "type": "ADDRESS",
+    "text": "102 Kingsway, Upper Thornley, XQ24 9NU"
+   },
+   {
+    "contract": "S04",
+    "type": "BANK",
+    "text": "00-00-94"
+   },
+   {
+    "contract": "S05",
+    "type": "PERSON",
+    "text": "Ngozi Eze"
+   },
+   {
+    "contract": "S05",
+    "type": "EMAIL",
+    "text": "ngozi.eze@quorvane.example"
+   },
+   {
+    "contract": "S05",
+    "type": "ADDRESS",
+    "text": "Unit 11, Foundry Way, Marlowe Green, XQ7 8DZ"
+   },
+   {
+    "contract": "S05",
+    "type": "ADDRESS",
+    "text": "5a Church Walk, Marlowe Green, XQ4 2DT"
+   },
+   {
+    "contract": "S05",
+    "type": "BANK",
+    "text": "00-00-93"
+   },
+   {
+    "contract": "S06",
+    "type": "ADDRESS",
+    "text": "The Old Bakery, 3 Market Place, Kestrel Bay, XQ11 2GT"
+   },
+   {
+    "contract": "S06",
+    "type": "ADDRESS",
+    "text": "Unit 11, Foundry Way, Upper Thornley, XQ9 5AX"
+   },
+   {
+    "contract": "S06",
+    "type": "BANK",
+    "text": "00-00-55"
+   },
+   {
+    "contract": "S07",
+    "type": "PERSON",
+    "text": "Ngozi Eze"
+   },
+   {
+    "contract": "S07",
+    "type": "EMAIL",
+    "text": "ngozi.eze@fennimoor.example"
+   },
+   {
+    "contract": "S07",
+    "type": "ADDRESS",
+    "text": "36 Beacon Hill, Kestrel Bay, XQ24 6NT"
+   },
+   {
+    "contract": "S07",
+    "type": "ADDRESS",
+    "text": "The Old Bakery, 3 Market Place, Upper Thornley, XQ4 4AP"
+   },
+   {
+    "contract": "S07",
+    "type": "BANK",
+    "text": "00-00-88"
+   },
+   {
+    "contract": "S08",
+    "type": "EMAIL",
+    "text": "mei.zhou@fennimoor.example"
+   },
+   {
+    "contract": "S08",
+    "type": "ADDRESS",
+    "text": "5a Church Walk, Upper Thornley, XQ28 9EX"
+   },
+   {
+    "contract": "S08",
+    "type": "BANK",
+    "text": "00-00-46"
+   },
+   {
+    "contract": "S09",
+    "type": "PERSON",
+    "text": "Beatrice Fairclough"
+   },
+   {
+    "contract": "S09",
+    "type": "EMAIL",
+    "text": "beatrice.fairclough@fennimoor.example"
+   },
+   {
+    "contract": "S09",
+    "type": "EMAIL",
+    "text": "mei.zhou@quorvane.example"
+   },
+   {
+    "contract": "S09",
+    "type": "ADDRESS",
+    "text": "5a Church Walk, Ashcombe, XQ27 8BY"
+   },
+   {
+    "contract": "S09",
+    "type": "ADDRESS",
+    "text": "88 Larch Avenue, Kestrel Bay, XQ7 1FS"
+   },
+   {
+    "contract": "S09",
+    "type": "BANK",
+    "text": "00-00-30"
+   },
+   {
+    "contract": "S10",
+    "type": "ADDRESS",
+    "text": "102 Kingsway, Upper Thornley, XQ5 4EP"
+   },
+   {
+    "contract": "S10",
+    "type": "ADDRESS",
+    "text": "The Old Bakery, 3 Market Place, Ashcombe, XQ7 1ER"
+   },
+   {
+    "contract": "S10",
+    "type": "BANK",
+    "text": "00-00-59"
+   },
+   {
+    "contract": "S11",
+    "type": "PERSON",
+    "text": "Harriet Blythe-Jones"
+   },
+   {
+    "contract": "S11",
+    "type": "EMAIL",
+    "text": "harriet.blythe-jones@fennimoor.example"
+   },
+   {
+    "contract": "S11",
+    "type": "ADDRESS",
+    "text": "88 Larch Avenue, Ashcombe, XQ17 3NZ"
+   },
+   {
+    "contract": "S11",
+    "type": "ADDRESS",
+    "text": "36 Beacon Hill, Kestrel Bay, XQ4 1DR"
+   },
+   {
+    "contract": "S11",
+    "type": "BANK",
+    "text": "00-00-88"
+   },
+   {
+    "contract": "S12",
+    "type": "PERSON",
+    "text": "Beatrice Fairclough"
+   },
+   {
+    "contract": "S12",
+    "type": "PERSON",
+    "text": "Harriet Blythe-Jones"
+   },
+   {
+    "contract": "S12",
+    "type": "EMAIL",
+    "text": "beatrice.fairclough@fennimoor.example"
+   },
+   {
+    "contract": "S12",
+    "type": "EMAIL",
+    "text": "harriet.blythe-jones@haldemere.example"
+   },
+   {
+    "contract": "S12",
+    "type": "ADDRESS",
+    "text": "102 Kingsway, Upper Thornley, XQ23 2AU"
+   },
+   {
+    "contract": "S12",
+    "type": "ADDRESS",
+    "text": "88 Larch Avenue, Ashcombe, XQ22 6LW"
+   },
+   {
+    "contract": "S12",
+    "type": "BANK",
+    "text": "00-00-44"
+   }
+  ],
+  "contract_values": 42,
+  "hidden_by_mistake": [
+   "S01: Quorvane Energy Ltd",
+   "S02: Ostrevale Energy Ltd",
+   "S03: Tidewick Gas & Power Ltd",
+   "S03: 9992131986",
+   "S04: HAL-2025-4248",
+   "S04: Haldemere Power Ltd",
+   "S05: Quorvane Energy Ltd",
+   "S06: Ostrevale Energy Ltd",
+   "S07: TID-2025-4359",
+   "S07: Tidewick Gas & Power Ltd",
+   "S07: 9921013283",
+   "S07: 9945746580",
+   "S08: Haldemere Power Ltd",
+   "S08: 9969100418987",
+   "S09: Quorvane Energy Ltd",
+   "S09: 9986059832273",
+   "S10: Ostrevale Energy Ltd",
+   "S10: 9957779170999",
+   "S11: Tidewick Gas & Power Ltd",
+   "S11: 9988584612",
+   "S12: Haldemere Power Ltd",
+   "S12: 9911656478491"
+  ]
+ }
+}

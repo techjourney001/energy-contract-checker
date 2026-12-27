@@ -1,0 +1,1868 @@
+{
+ "samples": [
+  {
+   "id": "C01",
+   "file": "data/contracts/C01.pdf",
+   "scan": false,
+   "layout": "A",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Olumide Adeyemi"
+    },
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Fatima Al-Sayed"
+    },
+    {
+     "type": "EMAIL",
+     "text": "olumide.adeyemi@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900800"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960340"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "7 Mill Street, Port Aldwyn, XQ22 2BW"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 3, Wharf Road, Selwick, XQ28 4BS"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-26"
+    },
+    {
+     "type": "BANK",
+     "text": "00006564"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4137",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9900851237710",
+      "unit_rate": "29.18",
+      "standing_charge": "44.91"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "file": "data/contracts/C02.pdf",
+   "scan": false,
+   "layout": "B",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Wei Ling Tan"
+    },
+    {
+     "type": "PERSON",
+     "text": "Hiroshi Tanaka"
+    },
+    {
+     "type": "PERSON",
+     "text": "Gareth Llewellyn"
+    },
+    {
+     "type": "EMAIL",
+     "text": "wei.tan@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "hiroshi.tanaka@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900394"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0680"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Flat 2, 58 Albert Terrace, Denby Vale, XQ20 8GR"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-14"
+    },
+    {
+     "type": "BANK",
+     "text": "00002397"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "10 March 1990"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4174",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9964953933243",
+      "unit_rate": "28.51",
+      "standing_charge": "90.31"
+     },
+     {
+      "meter_number": "9980761831969",
+      "unit_rate": "25.13",
+      "standing_charge": "59.75"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C03",
+   "file": "data/contracts/C03.pdf",
+   "scan": false,
+   "layout": "C",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rachel Okonkwo"
+    },
+    {
+     "type": "PERSON",
+     "text": "Olumide Adeyemi"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "rachel.okonkwo@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900663"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960740"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "9 Priory Close, Port Aldwyn, XQ11 5DR"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "9 Priory Close, Denby Vale, XQ18 7LX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-24"
+    },
+    {
+     "type": "BANK",
+     "text": "00001690"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4211",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9907560156",
+      "unit_rate": "8.08",
+      "standing_charge": "40.41"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C04",
+   "file": "data/contracts/C04.pdf",
+   "scan": true,
+   "layout": "A",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Olumide Adeyemi"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rachel Okonkwo"
+    },
+    {
+     "type": "PERSON",
+     "text": "Chloe Baptiste"
+    },
+    {
+     "type": "EMAIL",
+     "text": "olumide.adeyemi@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "rachel.okonkwo@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900955"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960362"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "14 Orchard Lane, Harrowmere, XQ24 2GU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "7 Mill Street, Harrowmere, XQ24 8DQ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-38"
+    },
+    {
+     "type": "BANK",
+     "text": "00006697"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4248",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9966200058238",
+      "unit_rate": "24.41",
+      "standing_charge": "84.19"
+     },
+     {
+      "meter_number": "9929984209650",
+      "unit_rate": "24.23",
+      "standing_charge": "73.83"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C05",
+   "file": "data/contracts/C05.pdf",
+   "scan": false,
+   "layout": "B",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Rachel Okonkwo"
+    },
+    {
+     "type": "PERSON",
+     "text": "Siobhan O'Rourke"
+    },
+    {
+     "type": "PERSON",
+     "text": "Thomas Ashdown"
+    },
+    {
+     "type": "EMAIL",
+     "text": "rachel.okonkwo@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "siobhan.orourke@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900871"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960209"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "14 Orchard Lane, Selwick, XQ17 9AY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-40"
+    },
+    {
+     "type": "BANK",
+     "text": "00005936"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "21 September 1961"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4285",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9958384502710",
+      "unit_rate": "23.17",
+      "standing_charge": "61.85"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "file": "data/contracts/C06.pdf",
+   "scan": true,
+   "layout": "C",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Wei Ling Tan"
+    },
+    {
+     "type": "PERSON",
+     "text": "Rachel Okonkwo"
+    },
+    {
+     "type": "PERSON",
+     "text": "Olumide Adeyemi"
+    },
+    {
+     "type": "EMAIL",
+     "text": "wei.tan@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "rachel.okonkwo@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900165"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960950"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "7 Mill Street, Harrowmere, XQ20 8JU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 3, Wharf Road, Denby Vale, XQ24 1EP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-92"
+    },
+    {
+     "type": "BANK",
+     "text": "00001941"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4322",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9906661084900",
+      "unit_rate": "29.27",
+      "standing_charge": "128.78"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "file": "data/contracts/C07.pdf",
+   "scan": false,
+   "layout": "A",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Siobhan O'Rourke"
+    },
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Wei Ling Tan"
+    },
+    {
+     "type": "EMAIL",
+     "text": "siobhan.orourke@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900091"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960741"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "9 Priory Close, Harrowmere, XQ29 2LP"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 3, Wharf Road, Denby Vale, XQ29 2LX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-29"
+    },
+    {
+     "type": "BANK",
+     "text": "00002420"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4359",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9991281691",
+      "unit_rate": "6.14",
+      "standing_charge": "71.84"
+     },
+     {
+      "meter_number": "9990572711",
+      "unit_rate": "5.94",
+      "standing_charge": "111.77"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C08",
+   "file": "data/contracts/C08.pdf",
+   "scan": false,
+   "layout": "B",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Hiroshi Tanaka"
+    },
+    {
+     "type": "PERSON",
+     "text": "Jakub Nowakowski"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "hiroshi.tanaka@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900430"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960856"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "221 Station Road, Harrowmere, XQ11 2HY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-57"
+    },
+    {
+     "type": "BANK",
+     "text": "00004629"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4396",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9938494993094",
+      "unit_rate": "29.98",
+      "standing_charge": "97.38"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C09",
+   "file": "data/contracts/C09.pdf",
+   "scan": false,
+   "layout": "C",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Thomas Ashdown"
+    },
+    {
+     "type": "PERSON",
+     "text": "Jakub Nowakowski"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "thomas.ashdown@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900626"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0959"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Flat 2, 58 Albert Terrace, Selwick, XQ20 7FU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Flat 2, 58 Albert Terrace, Denby Vale, XQ25 1LZ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-38"
+    },
+    {
+     "type": "BANK",
+     "text": "00004497"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "3 October 1959"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4433",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9920904241455",
+      "unit_rate": "22.14",
+      "standing_charge": "93.52"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C10",
+   "file": "data/contracts/C10.pdf",
+   "scan": true,
+   "layout": "A",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Siobhan O'Rourke"
+    },
+    {
+     "type": "PERSON",
+     "text": "Margaret Pennington"
+    },
+    {
+     "type": "PERSON",
+     "text": "Hiroshi Tanaka"
+    },
+    {
+     "type": "EMAIL",
+     "text": "siobhan.orourke@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "margaret.pennington@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900937"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960906"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Flat 2, 58 Albert Terrace, Port Aldwyn, XQ2 2BQ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 3, Wharf Road, Selwick, XQ4 1AY"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-40"
+    },
+    {
+     "type": "BANK",
+     "text": "00004281"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4470",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9931330103926",
+      "unit_rate": "24.09",
+      "standing_charge": "48.24"
+     },
+     {
+      "meter_number": "9988088438460",
+      "unit_rate": "23.26",
+      "standing_charge": "58.97"
+     },
+     {
+      "meter_number": "9995093608781",
+      "unit_rate": "23.27",
+      "standing_charge": "39.49"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C11",
+   "file": "data/contracts/C11.pdf",
+   "scan": false,
+   "layout": "B",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Hiroshi Tanaka"
+    },
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Jakub Nowakowski"
+    },
+    {
+     "type": "EMAIL",
+     "text": "hiroshi.tanaka@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900113"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0876"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "14 Orchard Lane, Port Aldwyn, XQ19 5JS"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-47"
+    },
+    {
+     "type": "BANK",
+     "text": "00008821"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "1 March 1995"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4507",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9978197513",
+      "unit_rate": "6.10",
+      "standing_charge": "55.24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "file": "data/contracts/C12.pdf",
+   "scan": false,
+   "layout": "C",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Chloe Baptiste"
+    },
+    {
+     "type": "PERSON",
+     "text": "Priya Raman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Gareth Llewellyn"
+    },
+    {
+     "type": "EMAIL",
+     "text": "chloe.baptiste@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "priya.raman@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900358"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0659"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "14 Orchard Lane, Denby Vale, XQ1 7AZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "7 Mill Street, Denby Vale, XQ14 2GT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-12"
+    },
+    {
+     "type": "BANK",
+     "text": "00002640"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4544",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9960011262483",
+      "unit_rate": "30.47",
+      "standing_charge": "121.26"
+     },
+     {
+      "meter_number": "9946690552989",
+      "unit_rate": "24.67",
+      "standing_charge": "71.83"
+     }
+    ]
+   }
+  }
+ ],
+ "bills": {
+  "B260385": {
+   "code": "unit_rate",
+   "amount": "158.09"
+  },
+  "B260511": {
+   "code": "unit_rate",
+   "amount": "172.89"
+  },
+  "B260637": {
+   "code": "unit_rate",
+   "amount": "169.85"
+  },
+  "B260763": {
+   "code": "unit_rate",
+   "amount": "144.50"
+  },
+  "B260742": {
+   "code": "unit_rate",
+   "amount": "212.88"
+  },
+  "B260868": {
+   "code": "unit_rate",
+   "amount": "221.86"
+  },
+  "B260322": {
+   "code": "unit_rate",
+   "amount": "-198.06"
+  },
+  "B260518": {
+   "code": "standing_charge",
+   "amount": "15.44"
+  },
+  "B260644": {
+   "code": "standing_charge",
+   "amount": "15.44"
+  },
+  "B260770": {
+   "code": "standing_charge",
+   "amount": "14.94"
+  },
+  "B260224": {
+   "code": "days",
+   "amount": "21.50"
+  },
+  "B260777": {
+   "code": "days",
+   "amount": "0.49"
+  },
+  "B260420": {
+   "code": "usage",
+   "amount": "537.65"
+  },
+  "B260336": {
+   "code": "usage",
+   "amount": "40860.88"
+  },
+  "B260105": {
+   "code": "ccl_rate",
+   "amount": "8.28"
+  },
+  "B260315": {
+   "code": "ccl_rate",
+   "amount": "5.98"
+  },
+  "B260441": {
+   "code": "ccl_rate",
+   "amount": "6.32"
+  },
+  "B260595": {
+   "code": "vat_rate",
+   "amount": "39.56"
+  },
+  "B260721": {
+   "code": "vat_rate",
+   "amount": "40.96"
+  },
+  "B260910": {
+   "code": "vat_rate",
+   "amount": "9.25"
+  },
+  "B261036": {
+   "code": "vat_rate",
+   "amount": "7.98"
+  },
+  "B260560": {
+   "code": "arithmetic",
+   "amount": "90.00"
+  },
+  "B260623": {
+   "code": "readings",
+   "amount": "242.38"
+  },
+  "B260413": {
+   "code": "removed_meter",
+   "amount": "23.26"
+  },
+  "B260539": {
+   "code": "removed_meter",
+   "amount": "24.03"
+  },
+  "B260665": {
+   "code": "removed_meter",
+   "amount": "24.03"
+  },
+  "B260791": {
+   "code": "removed_meter",
+   "amount": "23.26"
+  },
+  "B260917": {
+   "code": "removed_meter",
+   "amount": "22.89"
+  },
+  "B260756": {
+   "code": "removed_meter",
+   "amount": "12.85"
+  },
+  "B260882": {
+   "code": "removed_meter",
+   "amount": "12.44"
+  },
+  "B261008": {
+   "code": "removed_meter",
+   "amount": "12.24"
+  },
+  "B260805": {
+   "code": "after_contract_end",
+   "amount": "5614.02"
+  },
+  "B260931": {
+   "code": "after_contract_end",
+   "amount": "6347.67"
+  },
+  "B261050": {
+   "code": "after_contract_end",
+   "amount": "6846.79"
+  },
+  "B261099": {
+   "code": "duplicate",
+   "amount": "6054.16"
+  },
+  "B261106": {
+   "code": "duplicate",
+   "amount": "3266.59"
+  },
+  "B261113": {
+   "code": "overlap",
+   "amount": null
+  },
+  "B261120": {
+   "code": "back_billing",
+   "amount": null
+  },
+  "B261127": {
+   "code": "no_contract",
+   "amount": null
+  }
+ },
+ "second": [
+  {
+   "id": "S01",
+   "file": "evals/second/S01.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Zofia Wisniewska"
+    },
+    {
+     "type": "PERSON",
+     "text": "Leila Haddad"
+    },
+    {
+     "type": "PERSON",
+     "text": "Desmond Achebe"
+    },
+    {
+     "type": "EMAIL",
+     "text": "zofia.wisniewska@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "leila.haddad@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900770"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960438"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "36 Beacon Hill, Kestrel Bay, XQ21 4JZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Bakery, 3 Market Place, Marlowe Green, XQ1 9BQ"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-96"
+    },
+    {
+     "type": "BANK",
+     "text": "00006544"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4137",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9904920611070",
+      "unit_rate": "29.87",
+      "standing_charge": "137.77"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "file": "evals/second/S02.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Niamh Gallagher"
+    },
+    {
+     "type": "PERSON",
+     "text": "Ngozi Eze"
+    },
+    {
+     "type": "PERSON",
+     "text": "Callum Drummond"
+    },
+    {
+     "type": "EMAIL",
+     "text": "niamh.gallagher@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ngozi.eze@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900333"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960693"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "36 Beacon Hill, Marlowe Green, XQ6 1LT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 11, Foundry Way, Marlowe Green, XQ24 2LX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-40"
+    },
+    {
+     "type": "BANK",
+     "text": "00003731"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "9 November 1992"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4174",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9947447859405",
+      "unit_rate": "27.20",
+      "standing_charge": "139.50"
+     },
+     {
+      "meter_number": "9920979213807",
+      "unit_rate": "24.75",
+      "standing_charge": "62.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "file": "evals/second/S03.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Viktor Lindqvist"
+    },
+    {
+     "type": "PERSON",
+     "text": "Leila Haddad"
+    },
+    {
+     "type": "PERSON",
+     "text": "Desmond Achebe"
+    },
+    {
+     "type": "EMAIL",
+     "text": "viktor.lindqvist@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "leila.haddad@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900210"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960197"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "36 Beacon Hill, Marlowe Green, XQ20 3GR"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Bakery, 3 Market Place, Upper Thornley, XQ4 4LU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-42"
+    },
+    {
+     "type": "BANK",
+     "text": "00005053"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4211",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9992131986",
+      "unit_rate": "7.06",
+      "standing_charge": "103.64"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "file": "evals/second/S04.pdf",
+   "scan": true,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ieuan Prosser"
+    },
+    {
+     "type": "PERSON",
+     "text": "Desmond Achebe"
+    },
+    {
+     "type": "PERSON",
+     "text": "Callum Drummond"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ieuan.prosser@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "desmond.achebe@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700900877"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960177"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "5a Church Walk, Kestrel Bay, XQ26 7AR"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "102 Kingsway, Upper Thornley, XQ24 9NU"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-94"
+    },
+    {
+     "type": "BANK",
+     "text": "00006764"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4248",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9913944427275",
+      "unit_rate": "28.19",
+      "standing_charge": "40.85"
+     },
+     {
+      "meter_number": "9959505242133",
+      "unit_rate": "23.03",
+      "standing_charge": "46.76"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "file": "evals/second/S05.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Zofia Wisniewska"
+    },
+    {
+     "type": "PERSON",
+     "text": "Ngozi Eze"
+    },
+    {
+     "type": "PERSON",
+     "text": "Mei Hua Zhou"
+    },
+    {
+     "type": "EMAIL",
+     "text": "zofia.wisniewska@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ngozi.eze@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900810"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0815"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 11, Foundry Way, Marlowe Green, XQ7 8DZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "5a Church Walk, Marlowe Green, XQ4 2DT"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-93"
+    },
+    {
+     "type": "BANK",
+     "text": "00001924"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "20 August 1980"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4285",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9910092510278",
+      "unit_rate": "23.36",
+      "standing_charge": "126.60"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "file": "evals/second/S06.pdf",
+   "scan": true,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Beatrice Fairclough"
+    },
+    {
+     "type": "PERSON",
+     "text": "Viktor Lindqvist"
+    },
+    {
+     "type": "PERSON",
+     "text": "Harriet Blythe-Jones"
+    },
+    {
+     "type": "EMAIL",
+     "text": "beatrice.fairclough@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "viktor.lindqvist@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900890"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960647"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Bakery, 3 Market Place, Kestrel Bay, XQ11 2GT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "Unit 11, Foundry Way, Upper Thornley, XQ9 5AX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-55"
+    },
+    {
+     "type": "BANK",
+     "text": "00002242"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4322",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9933077406859",
+      "unit_rate": "25.09",
+      "standing_charge": "118.98"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "file": "evals/second/S07.pdf",
+   "scan": false,
+   "layout": "A",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Ngozi Eze"
+    },
+    {
+     "type": "PERSON",
+     "text": "Viktor Lindqvist"
+    },
+    {
+     "type": "PERSON",
+     "text": "Callum Drummond"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ngozi.eze@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "viktor.lindqvist@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900587"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960640"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "36 Beacon Hill, Kestrel Bay, XQ24 6NT"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Bakery, 3 Market Place, Upper Thornley, XQ4 4AP"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-88"
+    },
+    {
+     "type": "BANK",
+     "text": "00006386"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4359",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": false,
+    "notice_days": 60,
+    "meters": [
+     {
+      "meter_number": "9921013283",
+      "unit_rate": "7.79",
+      "standing_charge": "118.28"
+     },
+     {
+      "meter_number": "9945746580",
+      "unit_rate": "6.78",
+      "standing_charge": "85.69"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "file": "evals/second/S08.pdf",
+   "scan": false,
+   "layout": "B",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Mei Hua Zhou"
+    },
+    {
+     "type": "PERSON",
+     "text": "Viktor Lindqvist"
+    },
+    {
+     "type": "PERSON",
+     "text": "Desmond Achebe"
+    },
+    {
+     "type": "EMAIL",
+     "text": "mei.zhou@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "viktor.lindqvist@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900643"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960164"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "5a Church Walk, Upper Thornley, XQ28 9EX"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-46"
+    },
+    {
+     "type": "BANK",
+     "text": "00002921"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4396",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-09-01",
+    "end_date": "2026-08-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9969100418987",
+      "unit_rate": "25.45",
+      "standing_charge": "71.53"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "file": "evals/second/S09.pdf",
+   "scan": false,
+   "layout": "C",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Beatrice Fairclough"
+    },
+    {
+     "type": "PERSON",
+     "text": "Mei Hua Zhou"
+    },
+    {
+     "type": "PERSON",
+     "text": "Niamh Gallagher"
+    },
+    {
+     "type": "EMAIL",
+     "text": "beatrice.fairclough@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "mei.zhou@quorvane.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900467"
+    },
+    {
+     "type": "PHONE",
+     "text": "(01632) 960734"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "5a Church Walk, Ashcombe, XQ27 8BY"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "88 Larch Avenue, Kestrel Bay, XQ7 1FS"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-30"
+    },
+    {
+     "type": "BANK",
+     "text": "00001968"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "5 July 1995"
+    }
+   ],
+   "terms": {
+    "contract_number": "QUO-2025-4433",
+    "supplier": "Quorvane Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "micro_business": true,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9986059832273",
+      "unit_rate": "26.95",
+      "standing_charge": "116.50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "file": "evals/second/S10.pdf",
+   "scan": true,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Beatrice Fairclough"
+    },
+    {
+     "type": "PERSON",
+     "text": "Ngozi Eze"
+    },
+    {
+     "type": "PERSON",
+     "text": "Callum Drummond"
+    },
+    {
+     "type": "EMAIL",
+     "text": "beatrice.fairclough@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "ngozi.eze@ostrevale.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "07700 900346"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 1632 960986"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "102 Kingsway, Upper Thornley, XQ5 4EP"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "The Old Bakery, 3 Market Place, Ashcombe, XQ7 1ER"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-59"
+    },
+    {
+     "type": "BANK",
+     "text": "00005407"
+    }
+   ],
+   "terms": {
+    "contract_number": "OST-2025-4470",
+    "supplier": "Ostrevale Energy Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-07-01",
+    "end_date": "2028-06-30",
+    "micro_business": false,
+    "notice_days": 30,
+    "meters": [
+     {
+      "meter_number": "9957779170999",
+      "unit_rate": "30.79",
+      "standing_charge": "59.82"
+     },
+     {
+      "meter_number": "9976900405324",
+      "unit_rate": "30.84",
+      "standing_charge": "102.39"
+     },
+     {
+      "meter_number": "9922425459795",
+      "unit_rate": "22.09",
+      "standing_charge": "137.87"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "file": "evals/second/S11.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Harriet Blythe-Jones"
+    },
+    {
+     "type": "PERSON",
+     "text": "Arjun Venkataraman"
+    },
+    {
+     "type": "PERSON",
+     "text": "Ieuan Prosser"
+    },
+    {
+     "type": "EMAIL",
+     "text": "harriet.blythe-jones@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "arjun.venkataraman@tidewick.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900310"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0512"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "88 Larch Avenue, Ashcombe, XQ17 3NZ"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "36 Beacon Hill, Kestrel Bay, XQ4 1DR"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-88"
+    },
+    {
+     "type": "BANK",
+     "text": "00006192"
+    },
+    {
+     "type": "BIRTH_DATE",
+     "text": "23 August 1978"
+    }
+   ],
+   "terms": {
+    "contract_number": "TID-2025-4507",
+    "supplier": "Tidewick Gas & Power Ltd",
+    "fuel": "gas",
+    "start_date": "2025-10-01",
+    "end_date": "2027-09-30",
+    "micro_business": true,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9988584612",
+      "unit_rate": "7.93",
+      "standing_charge": "118.38"
+     }
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "file": "evals/second/S12.pdf",
+   "scan": false,
+   "layout": "D",
+   "personal": [
+    {
+     "type": "PERSON",
+     "text": "Beatrice Fairclough"
+    },
+    {
+     "type": "PERSON",
+     "text": "Harriet Blythe-Jones"
+    },
+    {
+     "type": "PERSON",
+     "text": "Viktor Lindqvist"
+    },
+    {
+     "type": "EMAIL",
+     "text": "beatrice.fairclough@fennimoor.example"
+    },
+    {
+     "type": "EMAIL",
+     "text": "harriet.blythe-jones@haldemere.example"
+    },
+    {
+     "type": "PHONE",
+     "text": "+44 7700 900903"
+    },
+    {
+     "type": "PHONE",
+     "text": "020 7946 0298"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "102 Kingsway, Upper Thornley, XQ23 2AU"
+    },
+    {
+     "type": "ADDRESS",
+     "text": "88 Larch Avenue, Ashcombe, XQ22 6LW"
+    },
+    {
+     "type": "BANK",
+     "text": "00-00-44"
+    },
+    {
+     "type": "BANK",
+     "text": "00009736"
+    }
+   ],
+   "terms": {
+    "contract_number": "HAL-2025-4544",
+    "supplier": "Haldemere Power Ltd",
+    "fuel": "electricity",
+    "start_date": "2025-01-01",
+    "end_date": "2027-12-31",
+    "micro_business": false,
+    "notice_days": 90,
+    "meters": [
+     {
+      "meter_number": "9920828906388",
+      "unit_rate": "25.70",
+      "standing_charge": "54.44"
+     },
+     {
+      "meter_number": "9911656478491",
+      "unit_rate": "23.39",
+      "standing_charge": "87.39"
+     }
+    ]
+   }
+  }
+ ]
+}
