@@ -267,7 +267,8 @@ class Service:
     def contract(self, contract_id: int) -> dict:
         with self.store.engine.connect() as db:
             found = self._contract(db, contract_id)
-        return found | {"renewal": _renewal(found["terms"])}
+        marks = [redaction.marks(page) for page in found["pages"]] if found["status"] == "to_send" else []
+        return found | {"renewal": _renewal(found["terms"]), "marks": marks}
 
     def numbers(self) -> dict:
         return {"spent_today_usd": round(self.store.spent_today(), 4), "daily_limit_usd": config.DAILY_LIMIT_USD, "model": self.model.model,
